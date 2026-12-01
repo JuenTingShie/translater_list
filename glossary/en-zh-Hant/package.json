@@ -1,0 +1,9 @@
+{
+  "name": "translater-list-glossary-en-zh-hant",
+  "private": true,
+  "type": "module",
+  "description": "English to Traditional Chinese glossaries for the translater Firefox add-on",
+  "scripts": {
+    "test": "node check.mjs"
+  }
+}
