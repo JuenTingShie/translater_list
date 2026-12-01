@@ -1,0 +1,4609 @@
+{
+  "name": "資訊科技用語（Wikipedia CGroup/IT）",
+  "description": "改編自中文維基百科 Module:CGroup/IT（revision 95902538），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/IT",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "三維電影",
+      "replace": "3D電影",
+      "when": "3-D film"
+    },
+    {
+      "find": "360搜尋",
+      "replace": "360搜索",
+      "when": "360 Search"
+    },
+    {
+      "find": "三維計算機",
+      "replace": "3D電腦",
+      "when": "3D computer"
+    },
+    {
+      "find": "三維計算機圖形",
+      "replace": "3D電腦圖形",
+      "when": "3D computer graphics"
+    },
+    {
+      "find": "訪問權",
+      "replace": "存取權",
+      "when": "access"
+    },
+    {
+      "find": "訪問許可權",
+      "replace": "存取權限",
+      "when": "access"
+    },
+    {
+      "find": "訪問控制表",
+      "replace": "存取控制列表",
+      "when": "access control list"
+    },
+    {
+      "find": "接入複用器",
+      "replace": "接取多工器",
+      "when": "access Multiplexer"
+    },
+    {
+      "find": "接入點",
+      "replace": "存取點",
+      "when": "access Point"
+    },
+    {
+      "find": "啟用函式",
+      "replace": "啟用功能",
+      "when": "activation function"
+    },
+    {
+      "find": "介面卡",
+      "replace": "配接器",
+      "when": "adapter"
+    },
+    {
+      "find": "位址列",
+      "replace": "網址列",
+      "when": "address bar"
+    },
+    {
+      "find": "高階",
+      "replace": "進階",
+      "when": "advanced"
+    },
+    {
+      "find": "廣告位",
+      "replace": "廣告區",
+      "when": "advertising area"
+    },
+    {
+      "find": "面向代理程式設計",
+      "replace": "代理人導向程式設計",
+      "when": "agent-oriented programming"
+    },
+    {
+      "find": "阿里雲端計算",
+      "replace": "阿里雲計算",
+      "when": "Alibaba Cloud"
+    },
+    {
+      "find": "阿里巴巴網路",
+      "replace": "阿里巴巴網絡",
+      "when": "Alibaba.com Ltd."
+    },
+    {
+      "find": "谷翔資訊科技",
+      "replace": "谷翔信息技術",
+      "when": "Alibaba.com Ltd."
+    },
+    {
+      "find": "分配單元",
+      "replace": "單位配置",
+      "when": "allocation unit"
+    },
+    {
+      "find": "息屏顯示",
+      "replace": "隨顯螢幕",
+      "when": "always on display"
+    },
+    {
+      "find": "熄屏顯示",
+      "replace": "隨顯螢幕",
+      "when": "always on display"
+    },
+    {
+      "find": "模擬",
+      "replace": "類比",
+      "when": "analog"
+    },
+    {
+      "find": "模擬廣播",
+      "replace": "類比廣播",
+      "when": "analog broadcasting"
+    },
+    {
+      "find": "模擬電視",
+      "replace": "類比電視",
+      "when": "analog television"
+    },
+    {
+      "find": "壓縮包",
+      "replace": "壓縮檔",
+      "when": "archive"
+    },
+    {
+      "find": "人工神經",
+      "replace": "類神經",
+      "when": "Artificial Neural"
+    },
+    {
+      "find": "彙編",
+      "replace": "組譯",
+      "when": "assembler"
+    },
+    {
+      "find": "助記符",
+      "replace": "輔助記憶碼",
+      "when": "assembly mnemonic"
+    },
+    {
+      "find": "賦值運算子",
+      "replace": "設定運算子",
+      "when": "assignment operator"
+    },
+    {
+      "find": "音訊檔案",
+      "replace": "音訊檔",
+      "when": "audio file"
+    },
+    {
+      "find": "音訊文件",
+      "replace": "音訊檔",
+      "when": "audio file"
+    },
+    {
+      "find": "情景模式",
+      "replace": "音訊設定檔",
+      "when": "audio profiles"
+    },
+    {
+      "find": "增強現實",
+      "replace": "擴增實境",
+      "when": "augmented reality"
+    },
+    {
+      "find": "平均位元速率",
+      "replace": "平均位元率",
+      "when": "average bitrate"
+    },
+    {
+      "find": "反連結",
+      "replace": "反鏈結",
+      "when": "back chaining"
+    },
+    {
+      "find": "後臺程序",
+      "replace": "背景處理程序",
+      "when": "background processes"
+    },
+    {
+      "find": "後臺流量",
+      "replace": "背景流量",
+      "when": "background traffic"
+    },
+    {
+      "find": "向後相容",
+      "replace": "向下相容",
+      "when": "backward compatible"
+    },
+    {
+      "find": "壞道",
+      "replace": "壞軌",
+      "when": "bad sector"
+    },
+    {
+      "find": "百度相簿",
+      "replace": "百度相冊",
+      "when": "Baidu Album"
+    },
+    {
+      "find": "百度雲端計算",
+      "replace": "百度雲計算",
+      "when": "Baidu Cloud"
+    },
+    {
+      "find": "百度影片",
+      "replace": "百度視頻",
+      "when": "Baidu Video"
+    },
+    {
+      "find": "基類",
+      "replace": "基礎類別",
+      "when": "base class"
+    },
+    {
+      "find": "檔案主名",
+      "replace": "主檔名",
+      "when": "base name"
+    },
+    {
+      "find": "基型別",
+      "replace": "基本類型",
+      "when": "base type"
+    },
+    {
+      "find": "基帶",
+      "replace": "基頻",
+      "when": "baseband"
+    },
+    {
+      "find": "批處理",
+      "replace": "批次處理",
+      "when": "batch"
+    },
+    {
+      "find": "批處理檔案",
+      "replace": "批次檔",
+      "when": "batch file"
+    },
+    {
+      "find": "批處理程序",
+      "replace": "批次程式",
+      "when": "batch programs"
+    },
+    {
+      "find": "伯克利軟體套件",
+      "replace": "柏克萊軟體套件",
+      "when": "Berkeley Software Distribution"
+    },
+    {
+      "find": "大數據",
+      "replace": "巨量資料",
+      "when": "big data"
+    },
+    {
+      "find": "蓋茨",
+      "replace": "蓋茲",
+      "when": "Bill Gates"
+    },
+    {
+      "find": "二叉",
+      "replace": "二元",
+      "when": "binary"
+    },
+    {
+      "find": "雙參函式",
+      "replace": "二元函數",
+      "when": "binary function"
+    },
+    {
+      "find": "二叉堆",
+      "replace": "二元堆積",
+      "when": "binary heap"
+    },
+    {
+      "find": "二叉連結串列",
+      "replace": "二元連結串列",
+      "when": "binary linked list"
+    },
+    {
+      "find": "二分查詢",
+      "replace": "二分搜尋",
+      "when": "binary search"
+    },
+    {
+      "find": "二叉查詢樹",
+      "replace": "二元搜尋樹",
+      "when": "binary search tree"
+    },
+    {
+      "find": "二叉搜尋樹",
+      "replace": "二元搜尋樹",
+      "when": "binary search tree"
+    },
+    {
+      "find": "二叉樹",
+      "replace": "二元樹",
+      "when": "binary tree"
+    },
+    {
+      "find": "二進位制位",
+      "replace": "位元",
+      "when": "bit"
+    },
+    {
+      "find": "12位",
+      "replace": "12位元",
+      "when": "bit (12-bit)"
+    },
+    {
+      "find": "128位",
+      "replace": "128位元",
+      "when": "bit (128-bit)"
+    },
+    {
+      "find": "16位",
+      "replace": "16位元",
+      "when": "bit (16-bit)"
+    },
+    {
+      "find": "18位",
+      "replace": "18位元",
+      "when": "bit (18-bit)"
+    },
+    {
+      "find": "24位",
+      "replace": "24位元",
+      "when": "bit (24-bit)"
+    },
+    {
+      "find": "31位",
+      "replace": "31位元",
+      "when": "bit (31-bit)"
+    },
+    {
+      "find": "32位",
+      "replace": "32位元",
+      "when": "bit (32-bit)"
+    },
+    {
+      "find": "36位",
+      "replace": "36位元",
+      "when": "bit (36-bit)"
+    },
+    {
+      "find": "4位",
+      "replace": "4位元",
+      "when": "bit (4-bit)"
+    },
+    {
+      "find": "48位",
+      "replace": "48位元",
+      "when": "bit (48-bit)"
+    },
+    {
+      "find": "60位",
+      "replace": "60位元",
+      "when": "bit (60-bit)"
+    },
+    {
+      "find": "64位",
+      "replace": "64位元",
+      "when": "bit (64-bit)"
+    },
+    {
+      "find": "8位",
+      "replace": "8位元",
+      "when": "bit (8-bit)"
+    },
+    {
+      "find": "80位",
+      "replace": "80位元",
+      "when": "bit (80-bit)"
+    },
+    {
+      "find": "位元誤位元速率",
+      "replace": "位元錯誤率",
+      "when": "bit error rate"
+    },
+    {
+      "find": "誤位元率",
+      "replace": "位元錯誤率",
+      "when": "bit error rate"
+    },
+    {
+      "find": "位段",
+      "replace": "位元欄",
+      "when": "bit field"
+    },
+    {
+      "find": "位模式",
+      "replace": "位元型樣",
+      "when": "bit pattern"
+    },
+    {
+      "find": "位串",
+      "replace": "位元串",
+      "when": "bit string"
+    },
+    {
+      "find": "位元分",
+      "replace": "比特分",
+      "when": "bitcent"
+    },
+    {
+      "find": "位元彗星",
+      "replace": "比特彗星",
+      "when": "BitComet"
+    },
+    {
+      "find": "柵格圖",
+      "replace": "點陣圖",
+      "when": "Bitmap"
+    },
+    {
+      "find": "位元速率",
+      "replace": "位元率",
+      "when": "bitrate"
+    },
+    {
+      "find": "荷位元速率",
+      "replace": "位元率",
+      "when": "bitrate"
+    },
+    {
+      "find": "位元精靈",
+      "replace": "比特精靈",
+      "when": "BitSpirit"
+    },
+    {
+      "find": "按位",
+      "replace": "按位元",
+      "when": "bitwise"
+    },
+    {
+      "find": "位操作",
+      "replace": "位元運算",
+      "when": "bitwise operation"
+    },
+    {
+      "find": "位運算",
+      "replace": "位元運算",
+      "when": "bitwise operation"
+    },
+    {
+      "find": "黑盒測試",
+      "replace": "黑箱測試",
+      "when": "black box testing"
+    },
+    {
+      "find": "黑屏",
+      "replace": "黑畫面",
+      "when": "blank screen"
+    },
+    {
+      "find": "遮蔽",
+      "replace": "封鎖",
+      "when": "block"
+    },
+    {
+      "find": "完全遮蔽",
+      "replace": "完全屏蔽",
+      "when": "block"
+    },
+    {
+      "find": "組連結",
+      "replace": "塊鏈結",
+      "when": "block chaining"
+    },
+    {
+      "find": "區塊連結",
+      "replace": "區塊鏈結",
+      "when": "block chaining"
+    },
+    {
+      "find": "分組密碼",
+      "replace": "區塊加密法",
+      "when": "block cipher"
+    },
+    {
+      "find": "框圖",
+      "replace": "方塊圖",
+      "when": "block diagram"
+    },
+    {
+      "find": "藍色畫面",
+      "replace": "藍白畫面",
+      "when": "Blue Screen"
+    },
+    {
+      "find": "藍色畫面宕機",
+      "replace": "藍白當機",
+      "when": "Blue Screen of Death"
+    },
+    {
+      "find": "藍芽",
+      "replace": "藍牙",
+      "when": "bluetooth"
+    },
+    {
+      "find": "部落格來",
+      "replace": "博客來",
+      "when": "bookstw"
+    },
+    {
+      "find": "布林邏輯",
+      "replace": "布林運算",
+      "when": "boolean algebra"
+    },
+    {
+      "find": "啟動轉換",
+      "replace": "啟動切換",
+      "when": "Boot Camp"
+    },
+    {
+      "find": "啟動盤",
+      "replace": "啟動磁碟",
+      "when": "boot disk"
+    },
+    {
+      "find": "自底向上",
+      "replace": "由下而上",
+      "when": "bottom-up"
+    },
+    {
+      "find": "BC範式",
+      "replace": "BC正規形式",
+      "when": "Boyce-Codd normal form"
+    },
+    {
+      "find": "腦機介面",
+      "replace": "人機介面",
+      "when": "brain-machine interface"
+    },
+    {
+      "find": "氣泡排序",
+      "replace": "泡沫排序",
+      "when": "Bubble sort"
+    },
+    {
+      "find": "緩衝器",
+      "replace": "緩衝區",
+      "when": "buffer"
+    },
+    {
+      "find": "快取溢位",
+      "replace": "緩衝區溢位",
+      "when": "buffer overflow"
+    },
+    {
+      "find": "隱錯",
+      "replace": "錯誤",
+      "when": "bug"
+    },
+    {
+      "find": "自帶",
+      "replace": "內建",
+      "when": "Built-in"
+    },
+    {
+      "find": "商業模型",
+      "replace": "商業模式",
+      "when": "Business Model"
+    },
+    {
+      "find": "中共中央網路安全和資訊化領導小組辦公室",
+      "replace": "中共中央網絡安全和信息化領導小組辦公室",
+      "when": "CAC"
+    },
+    {
+      "find": "緩衝儲存器",
+      "replace": "快取記憶體",
+      "when": "cache memory"
+    },
+    {
+      "find": "快取器",
+      "replace": "快取記憶體",
+      "when": "cache memory"
+    },
+    {
+      "find": "高速緩衝儲存器",
+      "replace": "高速緩衝記憶體",
+      "when": "cache memory"
+    },
+    {
+      "find": "快取記憶體",
+      "replace": "高速緩衝記憶體",
+      "when": "cache memory"
+    },
+    {
+      "find": "網頁快照",
+      "replace": "頁庫存檔",
+      "when": "cached webpage"
+    },
+    {
+      "find": "計算器",
+      "replace": "計算機",
+      "when": "calculator"
+    },
+    {
+      "find": "計數機",
+      "replace": "計算機",
+      "when": "calculator"
+    },
+    {
+      "find": "日曆程式",
+      "replace": "行事曆程式",
+      "when": "calendar program"
+    },
+    {
+      "find": "呼叫層介面",
+      "replace": "呼叫層級介面",
+      "when": "Call Level Interface (CLI)"
+    },
+    {
+      "find": "回撥",
+      "replace": "回呼",
+      "when": "callback"
+    },
+    {
+      "find": "攝像機",
+      "replace": "攝錄影機",
+      "when": "camcorder"
+    },
+    {
+      "find": "校園網",
+      "replace": "校園網路",
+      "when": "campus network"
+    },
+    {
+      "find": "園區網路",
+      "replace": "校園網路",
+      "when": "campus network"
+    },
+    {
+      "find": "捕獲",
+      "replace": "擷取",
+      "when": "capture"
+    },
+    {
+      "find": "讀卡器",
+      "replace": "讀卡機",
+      "when": "card reader"
+    },
+    {
+      "find": "回車符",
+      "replace": "回車字元",
+      "when": "carriage return character"
+    },
+    {
+      "find": "內容分發網路",
+      "replace": "內容傳遞網路",
+      "when": "CDN"
+    },
+    {
+      "find": "單元格",
+      "replace": "儲存格",
+      "when": "Cell"
+    },
+    {
+      "find": "蜂窩資料",
+      "replace": "蜂巢式資料",
+      "when": "Cellular data"
+    },
+    {
+      "find": "蜂窩網路",
+      "replace": "蜂巢式網路",
+      "when": "Cellular network"
+    },
+    {
+      "find": "證書",
+      "replace": "憑證",
+      "when": "certificate"
+    },
+    {
+      "find": "連結反向",
+      "replace": "鏈結反向",
+      "when": "chaining backward"
+    },
+    {
+      "find": "連結正向",
+      "replace": "鏈結正向",
+      "when": "chaining forward"
+    },
+    {
+      "find": "命令連結",
+      "replace": "命令鏈結",
+      "when": "chaining of commands"
+    },
+    {
+      "find": "連結搜尋",
+      "replace": "鏈結搜尋",
+      "when": "chaining search"
+    },
+    {
+      "find": "渠道",
+      "replace": "管道",
+      "when": "channel"
+    },
+    {
+      "find": "字元生成器",
+      "replace": "字元產生器",
+      "when": "character generator"
+    },
+    {
+      "find": "字元印表機",
+      "replace": "字元列印機",
+      "when": "character printer"
+    },
+    {
+      "find": "檢驗位",
+      "replace": "核對位元",
+      "when": "check bit"
+    },
+    {
+      "find": "檢驗和",
+      "replace": "核對和",
+      "when": "checksum"
+    },
+    {
+      "find": "首席產品官",
+      "replace": "產品長",
+      "when": "Chief Product Officer (CPO)"
+    },
+    {
+      "find": "類的建構函式",
+      "replace": "類別的建構函數",
+      "when": "class constructor"
+    },
+    {
+      "find": "類宣告",
+      "replace": "類別宣告",
+      "when": "class declaration"
+    },
+    {
+      "find": "類定義",
+      "replace": "類別定義",
+      "when": "class definition"
+    },
+    {
+      "find": "類的解構函式",
+      "replace": "類別的破壞函數",
+      "when": "class destructor"
+    },
+    {
+      "find": "類的例項",
+      "replace": "類別的實例",
+      "when": "class instance"
+    },
+    {
+      "find": "類例項",
+      "replace": "類別實例",
+      "when": "class instance"
+    },
+    {
+      "find": "類庫",
+      "replace": "類別館",
+      "when": "class library"
+    },
+    {
+      "find": "類成員",
+      "replace": "類別成員",
+      "when": "class member"
+    },
+    {
+      "find": "類方法",
+      "replace": "類別方法",
+      "when": "class method"
+    },
+    {
+      "find": "C++類",
+      "replace": "C++類別",
+      "when": "class of C++"
+    },
+    {
+      "find": "C++的類",
+      "replace": "C++的類別",
+      "when": "class of C++"
+    },
+    {
+      "find": "Java類",
+      "replace": "Java類別",
+      "when": "class of Java"
+    },
+    {
+      "find": "Java的類",
+      "replace": "Java的類別",
+      "when": "class of Java"
+    },
+    {
+      "find": "類别範本",
+      "replace": "類別模板",
+      "when": "class template"
+    },
+    {
+      "find": "類變數",
+      "replace": "類別變數",
+      "when": "class variable"
+    },
+    {
+      "find": "基於類",
+      "replace": "類別為基",
+      "when": "class-based"
+    },
+    {
+      "find": "基於類的程式設計",
+      "replace": "類別為基的程式設計",
+      "when": "class-based programming"
+    },
+    {
+      "find": "面向類",
+      "replace": "類別導向",
+      "when": "class-orientation"
+    },
+    {
+      "find": "類載入器",
+      "replace": "類別載入器",
+      "when": "classloader"
+    },
+    {
+      "find": "時鐘訊號",
+      "replace": "時脈訊號",
+      "when": "clock signal"
+    },
+    {
+      "find": "閉路電視",
+      "replace": "監視器",
+      "when": "Closed-circuit television"
+    },
+    {
+      "find": "雲端計算",
+      "replace": "雲端運算",
+      "when": "cloud computing"
+    },
+    {
+      "find": "雲資料",
+      "replace": "雲端資料",
+      "when": "cloud data"
+    },
+    {
+      "find": "國家網際網路應急中心",
+      "replace": "國家互聯網應急中心",
+      "when": "CNCERT"
+    },
+    {
+      "find": "網際網路應急中心",
+      "replace": "互聯網應急中心",
+      "when": "CNCERT"
+    },
+    {
+      "find": "中國網際網路資訊中心",
+      "replace": "中國互聯網絡信息中心",
+      "when": "CNNIC"
+    },
+    {
+      "find": "網際網路資訊中心",
+      "replace": "互聯網絡信息中心",
+      "when": "CNNIC"
+    },
+    {
+      "find": "程式碼生成器",
+      "replace": "碼產生器",
+      "when": "code generator"
+    },
+    {
+      "find": "程式碼表",
+      "replace": "代碼表",
+      "when": "code list"
+    },
+    {
+      "find": "內碼表",
+      "replace": "頁碼",
+      "when": "code page"
+    },
+    {
+      "find": "協作",
+      "replace": "協同運作",
+      "when": "collaboration"
+    },
+    {
+      "find": "彩屏",
+      "replace": "彩色螢幕",
+      "when": "color monitor"
+    },
+    {
+      "find": "組合框",
+      "replace": "組合方塊",
+      "when": "combobox"
+    },
+    {
+      "find": "通訊順序程序",
+      "replace": "交談循序程式",
+      "when": "Communicating sequential processes"
+    },
+    {
+      "find": "光碟驅動器",
+      "replace": "光碟機",
+      "when": "Compact Disc Driver"
+    },
+    {
+      "find": "相相容",
+      "replace": "相容",
+      "when": "compatible"
+    },
+    {
+      "find": "複雜性類",
+      "replace": "複雜性類別",
+      "when": "complexity class"
+    },
+    {
+      "find": "複雜度類",
+      "replace": "複雜度類別",
+      "when": "complexity class"
+    },
+    {
+      "find": "計算機",
+      "replace": "電腦",
+      "when": "computer"
+    },
+    {
+      "find": "電子計算機",
+      "replace": "電腦",
+      "when": "computer"
+    },
+    {
+      "find": "計算機體系結構",
+      "replace": "電腦架構",
+      "when": "computer architecture"
+    },
+    {
+      "find": "電腦產生影像",
+      "replace": "電腦合成影像",
+      "when": "computer-generated imagery"
+    },
+    {
+      "find": "併發",
+      "replace": "並行",
+      "when": "concurrency"
+    },
+    {
+      "find": "面向併發",
+      "replace": "平行導向",
+      "when": "concurrency-oriented"
+    },
+    {
+      "find": "併發計算",
+      "replace": "並行計算",
+      "when": "concurrent computing"
+    },
+    {
+      "find": "配置檔案",
+      "replace": "組態檔",
+      "when": "configuration files"
+    },
+    {
+      "find": "配置",
+      "replace": "組態",
+      "when": "configure/configuration"
+    },
+    {
+      "find": "常量",
+      "replace": "常數",
+      "when": "constant"
+    },
+    {
+      "find": "固定位元速率",
+      "replace": "固定位元率",
+      "when": "constant bitrate"
+    },
+    {
+      "find": "內容可定址儲存器",
+      "replace": "可定址內容記憶體",
+      "when": "content-addressable memory"
+    },
+    {
+      "find": "結合儲存",
+      "replace": "可定址內容記憶體",
+      "when": "content-addressable memory"
+    },
+    {
+      "find": "上下文切換",
+      "replace": "上下文交換",
+      "when": "context switch"
+    },
+    {
+      "find": "連續互通",
+      "replace": "接續互通",
+      "when": "Continuity"
+    },
+    {
+      "find": "控制元件",
+      "replace": "控制項",
+      "when": "control"
+    },
+    {
+      "find": "覆銅板",
+      "replace": "銅箔基板",
+      "when": "copper clad laminate"
+    },
+    {
+      "find": "價效比",
+      "replace": "CP值",
+      "when": "cost-effective"
+    },
+    {
+      "find": "潰客",
+      "replace": "劊客",
+      "when": "cracker"
+    },
+    {
+      "find": "宕機",
+      "replace": "當機",
+      "when": "crash"
+    },
+    {
+      "find": "建立新",
+      "replace": "新增",
+      "when": "create new"
+    },
+    {
+      "find": "國際線上",
+      "replace": "國際在線",
+      "when": "CRI Online"
+    },
+    {
+      "find": "映象管",
+      "replace": "映像管",
+      "when": "CRT"
+    },
+    {
+      "find": "當前版本",
+      "replace": "目前版本",
+      "when": "current version"
+    },
+    {
+      "find": "自定義",
+      "replace": "自訂",
+      "when": "custom"
+    },
+    {
+      "find": "自定",
+      "replace": "自訂",
+      "when": "custom"
+    },
+    {
+      "find": "定製",
+      "replace": "客製化",
+      "when": "customization"
+    },
+    {
+      "find": "資訊物理系統",
+      "replace": "網宇實體系統",
+      "when": "Cyber-Physical System"
+    },
+    {
+      "find": "網路欺凌",
+      "replace": "網路霸凌",
+      "when": "cyberbullying"
+    },
+    {
+      "find": "守護程序",
+      "replace": "常駐程式",
+      "when": "daemon"
+    },
+    {
+      "find": "菊花連結",
+      "replace": "菊式鏈結",
+      "when": "daisy chaining"
+    },
+    {
+      "find": "資料鏈接",
+      "replace": "資料鏈結",
+      "when": "data chaining"
+    },
+    {
+      "find": "資料清洗",
+      "replace": "資料淨化",
+      "when": "data cleansing"
+    },
+    {
+      "find": "資料捕撈",
+      "replace": "資料挖掘",
+      "when": "data dredging"
+    },
+    {
+      "find": "資料執行保護",
+      "replace": "系統記憶體保護",
+      "when": "data execution protection"
+    },
+    {
+      "find": "資料幀",
+      "replace": "資料訊框",
+      "when": "data frame"
+    },
+    {
+      "find": "資料集市",
+      "replace": "資料市集",
+      "when": "data mart"
+    },
+    {
+      "find": "資料包",
+      "replace": "封包",
+      "when": "data packet"
+    },
+    {
+      "find": "資料型別",
+      "replace": "資料類型",
+      "when": "data type"
+    },
+    {
+      "find": "資料包文",
+      "replace": "資料報",
+      "when": "datagram"
+    },
+    {
+      "find": "死鎖",
+      "replace": "死結",
+      "when": "deadlock"
+    },
+    {
+      "find": "宣告語句",
+      "replace": "宣告",
+      "when": "declaration"
+    },
+    {
+      "find": "譯碼",
+      "replace": "解碼",
+      "when": "decode"
+    },
+    {
+      "find": "清晰度",
+      "replace": "解析度",
+      "when": "definition"
+    },
+    {
+      "find": "磁碟碎片整理",
+      "replace": "磁碟重組",
+      "when": "defragmentation"
+    },
+    {
+      "find": "磁碟碎片整理程式",
+      "replace": "磁碟重組工具",
+      "when": "defragmentation program"
+    },
+    {
+      "find": "拒絕服務",
+      "replace": "阻斷服務",
+      "when": "denial-of-service (DoS)"
+    },
+    {
+      "find": "反規範化",
+      "replace": "解除規格化",
+      "when": "denormalization"
+    },
+    {
+      "find": "依賴型別",
+      "replace": "依值型別",
+      "when": "dependent type"
+    },
+    {
+      "find": "解引用",
+      "replace": "解除參照",
+      "when": "dereference"
+    },
+    {
+      "find": "繼承列表",
+      "replace": "衍化列",
+      "when": "derivation list"
+    },
+    {
+      "find": "派生",
+      "replace": "衍生",
+      "when": "derive"
+    },
+    {
+      "find": "派生類",
+      "replace": "衍生類別",
+      "when": "derived class"
+    },
+    {
+      "find": "派生型別",
+      "replace": "衍生類型",
+      "when": "derived type"
+    },
+    {
+      "find": "臺機",
+      "replace": "桌機",
+      "when": "desktop computer"
+    },
+    {
+      "find": "桌上電腦",
+      "replace": "桌上型電腦",
+      "when": "desktop computer"
+    },
+    {
+      "find": "臺式機",
+      "replace": "桌上型電腦",
+      "when": "desktop computer"
+    },
+    {
+      "find": "臺式計算機",
+      "replace": "桌上型電腦",
+      "when": "desktop computer"
+    },
+    {
+      "find": "臺式電腦",
+      "replace": "桌上型電腦",
+      "when": "desktop computer"
+    },
+    {
+      "find": "桌上計算機",
+      "replace": "桌上型電腦",
+      "when": "desktop computer"
+    },
+    {
+      "find": "桌面版",
+      "replace": "電腦版",
+      "when": "desktop version"
+    },
+    {
+      "find": "析構",
+      "replace": "解構",
+      "when": "destruct"
+    },
+    {
+      "find": "數碼",
+      "replace": "數位",
+      "when": "digital"
+    },
+    {
+      "find": "數字影像",
+      "replace": "數位影像",
+      "when": "digital"
+    },
+    {
+      "find": "數字資產",
+      "replace": "數位資產",
+      "when": "digital asset"
+    },
+    {
+      "find": "數字廣播",
+      "replace": "數位廣播",
+      "when": "digital broadcasting"
+    },
+    {
+      "find": "數碼相機",
+      "replace": "數位相機",
+      "when": "digital camera"
+    },
+    {
+      "find": "數字證書",
+      "replace": "數位憑證",
+      "when": "digital certificates"
+    },
+    {
+      "find": "數字發行",
+      "replace": "數位發行",
+      "when": "digital distribution"
+    },
+    {
+      "find": "數字分發",
+      "replace": "數位分發",
+      "when": "digital distribution"
+    },
+    {
+      "find": "數字身份",
+      "replace": "數位身分",
+      "when": "digital identity"
+    },
+    {
+      "find": "數字測圖",
+      "replace": "數位製圖",
+      "when": "digital mapping"
+    },
+    {
+      "find": "數字媒體",
+      "replace": "數位媒體",
+      "when": "digital media"
+    },
+    {
+      "find": "數字千年版權法",
+      "replace": "數位千禧年著作權法",
+      "when": "Digital Millennium Copyright Act"
+    },
+    {
+      "find": "數字移動",
+      "replace": "數位行動",
+      "when": "digital mobile"
+    },
+    {
+      "find": "數字模式",
+      "replace": "數位模式",
+      "when": "digital mode"
+    },
+    {
+      "find": "數字多媒體",
+      "replace": "數位多媒體",
+      "when": "digital multimedia"
+    },
+    {
+      "find": "數字照片",
+      "replace": "數位相片",
+      "when": "digital photo"
+    },
+    {
+      "find": "數字版權",
+      "replace": "數位版權",
+      "when": "digital right"
+    },
+    {
+      "find": "數字簽名",
+      "replace": "數位簽章",
+      "when": "digital signature"
+    },
+    {
+      "find": "數碼簽署",
+      "replace": "數位簽章",
+      "when": "digital signature"
+    },
+    {
+      "find": "數字電視",
+      "replace": "數位電視",
+      "when": "digital television"
+    },
+    {
+      "find": "數字地面電視",
+      "replace": "無線數位電視",
+      "when": "digital terrestrial television"
+    },
+    {
+      "find": "地面數字電視",
+      "replace": "數位無線電視",
+      "when": "digital terrestrial television"
+    },
+    {
+      "find": "無線數字電視",
+      "replace": "數位無線電視",
+      "when": "digital terrestrial television"
+    },
+    {
+      "find": "數字影片",
+      "replace": "數位影片",
+      "when": "digital video"
+    },
+    {
+      "find": "視像",
+      "replace": "視訊",
+      "when": "digital video"
+    },
+    {
+      "find": "監控",
+      "replace": "監視",
+      "when": "digital video"
+    },
+    {
+      "find": "數字水印",
+      "replace": "數位浮水印",
+      "when": "digital watermarking"
+    },
+    {
+      "find": "數字化",
+      "replace": "數位化",
+      "when": "digitalisation"
+    },
+    {
+      "find": "檔案描述符",
+      "replace": "檔案描述子",
+      "when": "dile descriptor"
+    },
+    {
+      "find": "顯示屏",
+      "replace": "顯示器",
+      "when": "display device"
+    },
+    {
+      "find": "請勿追蹤",
+      "replace": "停止追蹤",
+      "when": "do Not Track"
+    },
+    {
+      "find": "面向文件",
+      "replace": "文件導向",
+      "when": "document-oriented"
+    },
+    {
+      "find": "DK範式",
+      "replace": "DK規格化",
+      "when": "domain-key normal form"
+    },
+    {
+      "find": "人肉搜尋",
+      "replace": "人肉搜索",
+      "when": "doxing"
+    },
+    {
+      "find": "人肉",
+      "replace": "人肉搜索",
+      "when": "doxing"
+    },
+    {
+      "find": "開盒",
+      "replace": "人肉搜索",
+      "when": "doxing"
+    },
+    {
+      "find": "人肉開盒",
+      "replace": "人肉搜索",
+      "when": "doxing"
+    },
+    {
+      "find": "開盒掛人",
+      "replace": "人肉搜索",
+      "when": "doxing"
+    },
+    {
+      "find": "掛人",
+      "replace": "人肉搜索",
+      "when": "doxing"
+    },
+    {
+      "find": "磁碟驅動器",
+      "replace": "磁碟機",
+      "when": "drive"
+    },
+    {
+      "find": "A盤",
+      "replace": "本機磁碟(A)",
+      "when": "drive - A drive"
+    },
+    {
+      "find": "B盤",
+      "replace": "本機磁碟(B)",
+      "when": "drive - B drive"
+    },
+    {
+      "find": "C盤",
+      "replace": "本機磁碟(C)",
+      "when": "drive - C drive"
+    },
+    {
+      "find": "D盤",
+      "replace": "本機磁碟(D)",
+      "when": "drive - D drive"
+    },
+    {
+      "find": "E盤",
+      "replace": "本機磁碟(E)",
+      "when": "drive - E drive"
+    },
+    {
+      "find": "F盤",
+      "replace": "本機磁碟(F)",
+      "when": "drive - F drive"
+    },
+    {
+      "find": "G盤",
+      "replace": "本機磁碟(G)",
+      "when": "drive - G drive"
+    },
+    {
+      "find": "H盤",
+      "replace": "本機磁碟(H)",
+      "when": "drive - H drive"
+    },
+    {
+      "find": "I盤",
+      "replace": "本機磁碟(I)",
+      "when": "drive - I drive"
+    },
+    {
+      "find": "J盤",
+      "replace": "本機磁碟(J)",
+      "when": "drive - J drive"
+    },
+    {
+      "find": "K盤",
+      "replace": "本機磁碟(K)",
+      "when": "drive - K drive"
+    },
+    {
+      "find": "L盤",
+      "replace": "本機磁碟(L)",
+      "when": "drive - L drive"
+    },
+    {
+      "find": "M盤",
+      "replace": "本機磁碟(M)",
+      "when": "drive - M drive"
+    },
+    {
+      "find": "N盤",
+      "replace": "本機磁碟(N)",
+      "when": "drive - N drive"
+    },
+    {
+      "find": "O盤",
+      "replace": "本機磁碟(O)",
+      "when": "drive - O drive"
+    },
+    {
+      "find": "P盤",
+      "replace": "本機磁碟(P)",
+      "when": "drive - P drive"
+    },
+    {
+      "find": "Q盤",
+      "replace": "本機磁碟(Q)",
+      "when": "drive - Q drive"
+    },
+    {
+      "find": "R盤",
+      "replace": "本機磁碟(R)",
+      "when": "drive - R drive"
+    },
+    {
+      "find": "S盤",
+      "replace": "本機磁碟(S)",
+      "when": "drive - S drive"
+    },
+    {
+      "find": "系統盤",
+      "replace": "系統磁碟",
+      "when": "drive - system drive"
+    },
+    {
+      "find": "T盤",
+      "replace": "本機磁碟(T)",
+      "when": "drive - T drive"
+    },
+    {
+      "find": "U磁碟機",
+      "replace": "USB磁碟機",
+      "when": "drive - U drive"
+    },
+    {
+      "find": "U槽",
+      "replace": "USB磁碟機",
+      "when": "drive - U drive"
+    },
+    {
+      "find": "V盤",
+      "replace": "本機磁碟(V)",
+      "when": "drive - V drive"
+    },
+    {
+      "find": "W盤",
+      "replace": "本機磁碟(W)",
+      "when": "drive - W drive"
+    },
+    {
+      "find": "X盤",
+      "replace": "本機磁碟(X)",
+      "when": "drive - X drive"
+    },
+    {
+      "find": "Y盤",
+      "replace": "本機磁碟(Y)",
+      "when": "drive - Y drive"
+    },
+    {
+      "find": "Z盤",
+      "replace": "本機磁碟(Z)",
+      "when": "drive - Z drive"
+    },
+    {
+      "find": "下拉選單",
+      "replace": "下拉式選單",
+      "when": "drop-down menu"
+    },
+    {
+      "find": "雙通道",
+      "replace": "雙連結",
+      "when": "Dual-link"
+    },
+    {
+      "find": "編輯欄",
+      "replace": "編輯列",
+      "when": "edit bar"
+    },
+    {
+      "find": "電郵",
+      "replace": "電子郵件",
+      "when": "email"
+    },
+    {
+      "find": "電子信件",
+      "replace": "電子郵件",
+      "when": "email"
+    },
+    {
+      "find": "郵箱",
+      "replace": "電子信箱",
+      "when": "email (mailbox)"
+    },
+    {
+      "find": "電子郵箱",
+      "replace": "電子信箱",
+      "when": "email (mailbox)"
+    },
+    {
+      "find": "帶圈",
+      "replace": "圍繞",
+      "when": "enclosed"
+    },
+    {
+      "find": "帶圈字元",
+      "replace": "圍繞字元",
+      "when": "enclosed character"
+    },
+    {
+      "find": "終端使用者許可協議",
+      "replace": "終端使用者授權協定",
+      "when": "end-user license agreements"
+    },
+    {
+      "find": "回車",
+      "replace": "Enter",
+      "when": "enter"
+    },
+    {
+      "find": "回車鍵",
+      "replace": "確認鍵",
+      "when": "enter key"
+    },
+    {
+      "find": "企業移動管理",
+      "replace": "企業行動管理",
+      "when": "enterprise mobility management"
+    },
+    {
+      "find": "列舉器",
+      "replace": "列舉元",
+      "when": "enumerators"
+    },
+    {
+      "find": "列舉成員",
+      "replace": "列舉元",
+      "when": "enumerators"
+    },
+    {
+      "find": "轉義",
+      "replace": "跳脫",
+      "when": "escape"
+    },
+    {
+      "find": "終端使用者許可協議",
+      "replace": "終端使用者授權合約",
+      "when": "EULA"
+    },
+    {
+      "find": "異常處理",
+      "replace": "例外處理",
+      "when": "exception handling"
+    },
+    {
+      "find": "異或",
+      "replace": "互斥或",
+      "when": "exclusive or"
+    },
+    {
+      "find": "執行檔",
+      "replace": "可執行檔",
+      "when": "executable file"
+    },
+    {
+      "find": "退出",
+      "replace": "結束",
+      "when": "exit/quit"
+    },
+    {
+      "find": "退出程式",
+      "replace": "結束程式",
+      "when": "exit/quit application"
+    },
+    {
+      "find": "退出應用程式",
+      "replace": "結束應用程式",
+      "when": "exit/quit application"
+    },
+    {
+      "find": "擴充套件",
+      "replace": "擴充",
+      "when": "expand"
+    },
+    {
+      "find": "擴充套件區",
+      "replace": "擴充區",
+      "when": "extended block"
+    },
+    {
+      "find": "擴充套件漢字",
+      "replace": "擴充漢字",
+      "when": "extended Chinese character"
+    },
+    {
+      "find": "擴充套件現實",
+      "replace": "延展實境",
+      "when": "extended reality"
+    },
+    {
+      "find": "可擴充套件",
+      "replace": "可延伸",
+      "when": "extensible"
+    },
+    {
+      "find": "可擴充套件商業報告語言",
+      "replace": "可延伸商用報告語言",
+      "when": "extensible business reporting language"
+    },
+    {
+      "find": "可擴充套件韌體介面",
+      "replace": "可延伸韌體介面",
+      "when": "extensible firmware interface"
+    },
+    {
+      "find": "可擴充套件置標語言",
+      "replace": "可延伸標示語言",
+      "when": "extensible markup language"
+    },
+    {
+      "find": "擴充套件A區",
+      "replace": "擴充A區",
+      "when": "extension A"
+    },
+    {
+      "find": "擴充套件B區",
+      "replace": "擴充B區",
+      "when": "extension B"
+    },
+    {
+      "find": "擴充套件C區",
+      "replace": "擴充C區",
+      "when": "extension C"
+    },
+    {
+      "find": "擴充套件D區",
+      "replace": "擴充D區",
+      "when": "extension D"
+    },
+    {
+      "find": "擴充套件E區",
+      "replace": "擴充E區",
+      "when": "extension E"
+    },
+    {
+      "find": "擴充套件F區",
+      "replace": "擴充F區",
+      "when": "extension F"
+    },
+    {
+      "find": "擴充套件G區",
+      "replace": "擴充G區",
+      "when": "extension G"
+    },
+    {
+      "find": "外鏈",
+      "replace": "外部連結",
+      "when": "external link"
+    },
+    {
+      "find": "臉譜",
+      "replace": "臉書",
+      "when": "Facebook"
+    },
+    {
+      "find": "人臉識別",
+      "replace": "臉部辨識",
+      "when": "facial recognition"
+    },
+    {
+      "find": "人臉辨識",
+      "replace": "臉部辨識",
+      "when": "facial recognition"
+    },
+    {
+      "find": "飛兆半導體",
+      "replace": "快捷半導體",
+      "when": "fairchild semiconductor"
+    },
+    {
+      "find": "功能手機",
+      "replace": "功能型手機",
+      "when": "feature phone"
+    },
+    {
+      "find": "反饋",
+      "replace": "回饋",
+      "when": "feedback"
+    },
+    {
+      "find": "第五範式",
+      "replace": "第五規格化",
+      "when": "fifth normal form"
+    },
+    {
+      "find": "檔案名稱空間",
+      "replace": "檔案命名空間",
+      "when": "File namespace"
+    },
+    {
+      "find": "檔名稱",
+      "replace": "檔案名稱",
+      "when": "filename"
+    },
+    {
+      "find": "檔名字",
+      "replace": "檔案名字",
+      "when": "filename"
+    },
+    {
+      "find": "影片流",
+      "replace": "影片串流",
+      "when": "film streaming"
+    },
+    {
+      "find": "查詢",
+      "replace": "尋找",
+      "when": "find"
+    },
+    {
+      "find": "第一範式",
+      "replace": "第一規格化",
+      "when": "first normal form"
+    },
+    {
+      "find": "軟盤",
+      "replace": "軟碟",
+      "when": "floppy disk"
+    },
+    {
+      "find": "軟盤驅動器",
+      "replace": "軟碟機",
+      "when": "floppy disk drive"
+    },
+    {
+      "find": "腳註",
+      "replace": "註腳",
+      "when": "footnote"
+    },
+    {
+      "find": "尾註",
+      "replace": "章節附註",
+      "when": "footnote"
+    },
+    {
+      "find": "外部索引鍵",
+      "replace": "外來鍵",
+      "when": "foreign key"
+    },
+    {
+      "find": "窗體",
+      "replace": "表單",
+      "when": "form"
+    },
+    {
+      "find": "前向連結",
+      "replace": "正向鏈結",
+      "when": "forward chaining"
+    },
+    {
+      "find": "前向糾錯",
+      "replace": "正向錯誤校正",
+      "when": "forward error correction"
+    },
+    {
+      "find": "第四範式",
+      "replace": "第四規格化",
+      "when": "fourth normal form"
+    },
+    {
+      "find": "幀指標",
+      "replace": "影格指標",
+      "when": "frame pointer"
+    },
+    {
+      "find": "幀率",
+      "replace": "影格率",
+      "when": "frame rate"
+    },
+    {
+      "find": "幀同步",
+      "replace": "影格同步化",
+      "when": "frame synchronization"
+    },
+    {
+      "find": "全高畫質",
+      "replace": "超高畫質",
+      "when": "full high definition (full HD)"
+    },
+    {
+      "find": "全屏",
+      "replace": "全螢幕",
+      "when": "full screen"
+    },
+    {
+      "find": "全面屏",
+      "replace": "全螢幕",
+      "when": "full screen"
+    },
+    {
+      "find": "全面屏手機",
+      "replace": "全螢幕手機",
+      "when": "full-size smartphone"
+    },
+    {
+      "find": "函式式",
+      "replace": "函數式",
+      "when": "functional"
+    },
+    {
+      "find": "函數語言程式設計",
+      "replace": "函數式程式設計",
+      "when": "functional programming"
+    },
+    {
+      "find": "函式語言程式設計",
+      "replace": "函數式程式設計",
+      "when": "functional programming"
+    },
+    {
+      "find": "函式程式語言",
+      "replace": "函數式程式語言",
+      "when": "functional programming language"
+    },
+    {
+      "find": "遊戲電腦",
+      "replace": "電競電腦",
+      "when": "Gaming computer"
+    },
+    {
+      "find": "無用資訊",
+      "replace": "多餘的資料",
+      "when": "garbage"
+    },
+    {
+      "find": "捷威",
+      "replace": "桀威",
+      "when": "Gateway, Inc."
+    },
+    {
+      "find": "獲取",
+      "replace": "取得",
+      "when": "get"
+    },
+    {
+      "find": "吉位元乙太網路",
+      "replace": "十億位元乙太網路",
+      "when": "gigabit ethernet"
+    },
+    {
+      "find": "吉咖位元組",
+      "replace": "吉位元組",
+      "when": "Gigabyte"
+    },
+    {
+      "find": "全域性",
+      "replace": "全域",
+      "when": "global"
+    },
+    {
+      "find": "全域性變數",
+      "replace": "總體變數",
+      "when": "global variable"
+    },
+    {
+      "find": "谷歌",
+      "replace": "Google",
+      "when": "Google"
+    },
+    {
+      "find": "谷歌瀏覽器內嵌框架",
+      "replace": "Google Chrome內嵌瀏覽框",
+      "when": "Google Chrome Frame"
+    },
+    {
+      "find": "Google Chrome內嵌框架",
+      "replace": "Google Chrome內嵌瀏覽框",
+      "when": "Google Chrome Frame"
+    },
+    {
+      "find": "Google雲訊息傳遞",
+      "replace": "Google雲端通訊",
+      "when": "Google Cloud Messaging"
+    },
+    {
+      "find": "Google雲端推送",
+      "replace": "Google雲端通訊",
+      "when": "Google Cloud Messaging"
+    },
+    {
+      "find": "Google移動服務",
+      "replace": "Google行動服務",
+      "when": "Google Mobile Services"
+    },
+    {
+      "find": "Google 移動服務",
+      "replace": "Google 行動服務",
+      "when": "Google Mobile Services"
+    },
+    {
+      "find": "Google工具條",
+      "replace": "Google工具列",
+      "when": "Google Toolbar"
+    },
+    {
+      "find": "Google 工具條",
+      "replace": "Google 工具列",
+      "when": "Google Toolbar"
+    },
+    {
+      "find": "圖形學",
+      "replace": "圖學",
+      "when": "graphics"
+    },
+    {
+      "find": "圖形計算器",
+      "replace": "繪圖計算機",
+      "when": "graphing calculator"
+    },
+    {
+      "find": "貪心演算法",
+      "replace": "貪婪演算法",
+      "when": "greedy algorithm"
+    },
+    {
+      "find": "貪心法",
+      "replace": "貪婪法",
+      "when": "greedy algorithm"
+    },
+    {
+      "find": "綠屏",
+      "replace": "綠白畫面",
+      "when": "Green Screen"
+    },
+    {
+      "find": "綠屏宕機",
+      "replace": "綠白當機",
+      "when": "Green Screen of Death"
+    },
+    {
+      "find": "網格線",
+      "replace": "格線",
+      "when": "gridlines"
+    },
+    {
+      "find": "組群",
+      "replace": "群組",
+      "when": "group"
+    },
+    {
+      "find": "組提示",
+      "replace": "群組提示",
+      "when": "group notice"
+    },
+    {
+      "find": "GSM移動",
+      "replace": "GSM行動",
+      "when": "GSM mobile"
+    },
+    {
+      "find": "圖形使用者介面",
+      "replace": "圖形化使用者介面",
+      "when": "GUI"
+    },
+    {
+      "find": "全域性唯一標識分割槽表",
+      "replace": "GUID磁碟分割表",
+      "when": "GUID Partition Table"
+    },
+    {
+      "find": "駭客松",
+      "replace": "黑客松",
+      "when": "hackathon"
+    },
+    {
+      "find": "處理函式",
+      "replace": "處理常式",
+      "when": "handler"
+    },
+    {
+      "find": "硬碟驅動器",
+      "replace": "硬碟機",
+      "when": "hard disk drive (HDD)"
+    },
+    {
+      "find": "硬編碼",
+      "replace": "寫死",
+      "when": "hard-coded"
+    },
+    {
+      "find": "磁頭劃碰",
+      "replace": "磁頭損壞",
+      "when": "head crash"
+    },
+    {
+      "find": "標頭",
+      "replace": "檔頭",
+      "when": "header"
+    },
+    {
+      "find": "標頭檔案",
+      "replace": "標頭檔",
+      "when": "header file"
+    },
+    {
+      "find": "堆排序",
+      "replace": "堆積排序",
+      "when": "heapsort"
+    },
+    {
+      "find": "幫助與支援",
+      "replace": "說明與支援",
+      "when": "Help and Support"
+    },
+    {
+      "find": "幫助文件",
+      "replace": "說明文件",
+      "when": "help document"
+    },
+    {
+      "find": "分層檢視",
+      "replace": "多層次樹狀介面",
+      "when": "Hierarchical View"
+    },
+    {
+      "find": "分層樹形檢視",
+      "replace": "多層次樹狀介面",
+      "when": "Hierarchical View"
+    },
+    {
+      "find": "層次結構",
+      "replace": "階層",
+      "when": "hierarchy"
+    },
+    {
+      "find": "高畫質晰",
+      "replace": "高解析",
+      "when": "high definition (HD)"
+    },
+    {
+      "find": "高畫質音訊",
+      "replace": "高音質音訊",
+      "when": "high-resolution audio"
+    },
+    {
+      "find": "高畫質音質",
+      "replace": "高音質",
+      "when": "high-resolution sound quality"
+    },
+    {
+      "find": "高亮",
+      "replace": "突顯",
+      "when": "highlight"
+    },
+    {
+      "find": "高亮顯示",
+      "replace": "突出顯示",
+      "when": "highlight"
+    },
+    {
+      "find": "全息",
+      "replace": "全像",
+      "when": "holographic"
+    },
+    {
+      "find": "主頁",
+      "replace": "首頁",
+      "when": "home page"
+    },
+    {
+      "find": "香港增補字元集",
+      "replace": "香港增補字符集",
+      "when": "Hong Kong Supplementary Character Set"
+    },
+    {
+      "find": "鉤子",
+      "replace": "勾點",
+      "when": "hook"
+    },
+    {
+      "find": "託管",
+      "replace": "代管",
+      "when": "hosting"
+    },
+    {
+      "find": "超文本標記語言",
+      "replace": "超文件標示語言",
+      "when": "HyperText Markup Language"
+    },
+    {
+      "find": "超文本置標語言",
+      "replace": "超文件標示語言",
+      "when": "HyperText Markup Language"
+    },
+    {
+      "find": "我支援",
+      "replace": "我支持",
+      "when": "I support"
+    },
+    {
+      "find": "識別符號",
+      "replace": "識別碼",
+      "when": "identifier"
+    },
+    {
+      "find": "身份",
+      "replace": "身分",
+      "when": "identity (ID)"
+    },
+    {
+      "find": "當且僅當",
+      "replace": "若且唯若",
+      "when": "if and only if"
+    },
+    {
+      "find": "影像檔案",
+      "replace": "圖檔",
+      "when": "image file"
+    },
+    {
+      "find": "梗圖",
+      "replace": "哏圖",
+      "when": "image macro"
+    },
+    {
+      "find": "隱身模式",
+      "replace": "無痕模式",
+      "when": "incognito mode"
+    },
+    {
+      "find": "工業和資訊化",
+      "replace": "工業和信息化",
+      "when": "Industry and Information Technology"
+    },
+    {
+      "find": "資訊和通訊技術",
+      "replace": "資訊及通訊科技",
+      "when": "Information and Communication Technology"
+    },
+    {
+      "find": "資訊與通訊技術",
+      "replace": "資訊及通訊科技",
+      "when": "Information and Communication Technology"
+    },
+    {
+      "find": "資訊接觸",
+      "replace": "資訊參與",
+      "when": "information engagement"
+    },
+    {
+      "find": "資訊產業",
+      "replace": "資訊工業",
+      "when": "information industry"
+    },
+    {
+      "find": "資訊過載",
+      "replace": "資訊超載",
+      "when": "information overload"
+    },
+    {
+      "find": "資訊科學",
+      "replace": "資訊學",
+      "when": "information science"
+    },
+    {
+      "find": "內聯",
+      "replace": "行內",
+      "when": "inline"
+    },
+    {
+      "find": "安裝包",
+      "replace": "安裝套件",
+      "when": "installation package"
+    },
+    {
+      "find": "整合開發環境",
+      "replace": "整合式開發環境",
+      "when": "integrated development environment (IDE)"
+    },
+    {
+      "find": "核芯顯示卡",
+      "replace": "內建顯示卡",
+      "when": "integrated graphics processing unit (iGPU)"
+    },
+    {
+      "find": "核顯",
+      "replace": "內顯",
+      "when": "integrated graphics processing unit (iGPU)"
+    },
+    {
+      "find": "程序間",
+      "replace": "行程間",
+      "when": "Inter-Process"
+    },
+    {
+      "find": "程序間通訊",
+      "replace": "行程間通訊",
+      "when": "Inter-Process Communication"
+    },
+    {
+      "find": "內鏈",
+      "replace": "內部連結",
+      "when": "internal link"
+    },
+    {
+      "find": "英特網",
+      "replace": "網際網路",
+      "when": "Internet"
+    },
+    {
+      "find": "因特網",
+      "replace": "網際網路",
+      "when": "Internet"
+    },
+    {
+      "find": "國際網際網路",
+      "replace": "網際網路",
+      "when": "Internet"
+    },
+    {
+      "find": "網際網路內容提供商",
+      "replace": "線上內容提供者",
+      "when": "Internet Content Provider (ICP)"
+    },
+    {
+      "find": "網上論壇",
+      "replace": "網路論壇",
+      "when": "Internet forum"
+    },
+    {
+      "find": "網上討論區",
+      "replace": "網路論壇",
+      "when": "Internet forum"
+    },
+    {
+      "find": "因特網金鑰交換",
+      "replace": "網際網路金鑰交換",
+      "when": "Internet Key Exchange"
+    },
+    {
+      "find": "網際網路服務提供商",
+      "replace": "網際網路服務提供者",
+      "when": "Internet Service Provider (ISP)"
+    },
+    {
+      "find": "解釋型語言",
+      "replace": "直譯語言",
+      "when": "Interpreted language"
+    },
+    {
+      "find": "內聯網",
+      "replace": "內部網路",
+      "when": "Intranet"
+    },
+    {
+      "find": "內部網",
+      "replace": "內部網路",
+      "when": "Intranet"
+    },
+    {
+      "find": "評測系統",
+      "replace": "解題系統",
+      "when": "judge"
+    },
+    {
+      "find": "鍵盤佈局",
+      "replace": "鍵盤配置",
+      "when": "keyboard layout"
+    },
+    {
+      "find": "橫屏",
+      "replace": "橫螢幕",
+      "when": "landscape"
+    },
+    {
+      "find": "語言包",
+      "replace": "語言套件",
+      "when": "language package"
+    },
+    {
+      "find": "面向語言的程式設計",
+      "replace": "語言導向程式設計",
+      "when": "Language-Oriented Programming"
+    },
+    {
+      "find": "膝上型電腦",
+      "replace": "筆記型電腦",
+      "when": "laptop/notebook computer"
+    },
+    {
+      "find": "雷射視盤",
+      "replace": "雷射影碟",
+      "when": "LaserDisc"
+    },
+    {
+      "find": "啟動欄",
+      "replace": "啟動列",
+      "when": "launch bar"
+    },
+    {
+      "find": "樂視雲端計算",
+      "replace": "樂視雲計算",
+      "when": "LeCloud"
+    },
+    {
+      "find": "點贊",
+      "replace": "按讚",
+      "when": "like"
+    },
+    {
+      "find": "連結",
+      "replace": "鏈結",
+      "when": "link"
+    },
+    {
+      "find": "連結串列",
+      "replace": "鏈結串列",
+      "when": "linked list"
+    },
+    {
+      "find": "活鎖",
+      "replace": "活結",
+      "when": "livelock"
+    },
+    {
+      "find": "區域網",
+      "replace": "區域網路",
+      "when": "Local Area Network"
+    },
+    {
+      "find": "本地化",
+      "replace": "在地化",
+      "when": "localization"
+    },
+    {
+      "find": "日誌",
+      "replace": "紀錄檔",
+      "when": "log"
+    },
+    {
+      "find": "邏輯器件",
+      "replace": "邏輯裝置",
+      "when": "logic device"
+    },
+    {
+      "find": "邏輯卷管理",
+      "replace": "邏輯捲軸管理",
+      "when": "Logical volume management"
+    },
+    {
+      "find": "無損",
+      "replace": "無失真",
+      "when": "lossless"
+    },
+    {
+      "find": "有失真壓縮",
+      "replace": "失真壓縮",
+      "when": "lossy compression"
+    },
+    {
+      "find": "丟失",
+      "replace": "遺失",
+      "when": "lost"
+    },
+    {
+      "find": "低清",
+      "replace": "低畫質",
+      "when": "low definition"
+    },
+    {
+      "find": "低端",
+      "replace": "低階",
+      "when": "low level"
+    },
+    {
+      "find": "澳門增補字元集",
+      "replace": "澳門增補字符集",
+      "when": "Macao Supplementary Character Set"
+    },
+    {
+      "find": "機器程式碼",
+      "replace": "機器碼",
+      "when": "machine code"
+    },
+    {
+      "find": "宏病毒",
+      "replace": "巨集病毒",
+      "when": "macro virus"
+    },
+    {
+      "find": "宏塊",
+      "replace": "大區塊",
+      "when": "macroblock"
+    },
+    {
+      "find": "宏區塊",
+      "replace": "大區塊",
+      "when": "macroblock"
+    },
+    {
+      "find": "郵件列表",
+      "replace": "郵寄清單",
+      "when": "mailing list"
+    },
+    {
+      "find": "主儲存器",
+      "replace": "主記憶體",
+      "when": "main memory"
+    },
+    {
+      "find": "主存",
+      "replace": "主記憶體",
+      "when": "main memory"
+    },
+    {
+      "find": "記憶體儲器",
+      "replace": "主記憶體",
+      "when": "main memory"
+    },
+    {
+      "find": "記憶體",
+      "replace": "主記憶體",
+      "when": "main memory"
+    },
+    {
+      "find": "大型機",
+      "replace": "大型電腦",
+      "when": "mainframe"
+    },
+    {
+      "find": "託管程式碼",
+      "replace": "受控代碼",
+      "when": "managed code"
+    },
+    {
+      "find": "地圖示示",
+      "replace": "地圖標示",
+      "when": "map marker"
+    },
+    {
+      "find": "營銷",
+      "replace": "行銷",
+      "when": "marketing"
+    },
+    {
+      "find": "置標語言",
+      "replace": "標示語言",
+      "when": "markup language"
+    },
+    {
+      "find": "標記語言",
+      "replace": "標示語言",
+      "when": "markup language"
+    },
+    {
+      "find": "掩碼",
+      "replace": "遮罩",
+      "when": "mask"
+    },
+    {
+      "find": "主開機記錄",
+      "replace": "主開機紀錄",
+      "when": "master boot record"
+    },
+    {
+      "find": "匹配",
+      "replace": "符合",
+      "when": "match"
+    },
+    {
+      "find": "介質",
+      "replace": "媒介",
+      "when": "medium"
+    },
+    {
+      "find": "媒質",
+      "replace": "媒介",
+      "when": "medium"
+    },
+    {
+      "find": "介質相關介面",
+      "replace": "媒體相依介面",
+      "when": "medium dependent interface"
+    },
+    {
+      "find": "兆位元組",
+      "replace": "百萬位元組",
+      "when": "megabyte"
+    },
+    {
+      "find": "儲存器",
+      "replace": "記憶體",
+      "when": "memory"
+    },
+    {
+      "find": "儲存卡",
+      "replace": "記憶卡",
+      "when": "memory card"
+    },
+    {
+      "find": "儲存晶片",
+      "replace": "記憶晶片",
+      "when": "memory chip"
+    },
+    {
+      "find": "記憶體洩漏",
+      "replace": "記憶體漏失",
+      "when": "memory leak"
+    },
+    {
+      "find": "歸併",
+      "replace": "合併",
+      "when": "merge"
+    },
+    {
+      "find": "訊息認證碼",
+      "replace": "訊息鑑別碼",
+      "when": "message authentication code"
+    },
+    {
+      "find": "訊息框",
+      "replace": "訊息方塊",
+      "when": "message box"
+    },
+    {
+      "find": "面向訊息",
+      "replace": "訊息導向",
+      "when": "message-oriented"
+    },
+    {
+      "find": "面向訊息的中介軟體",
+      "replace": "訊息導向中介層",
+      "when": "message-oriented middleware"
+    },
+    {
+      "find": "超程式設計",
+      "replace": "元程式設計",
+      "when": "meta-programming"
+    },
+    {
+      "find": "後設資料",
+      "replace": "元資料",
+      "when": "metadata"
+    },
+    {
+      "find": "微位元",
+      "replace": "微比特",
+      "when": "micro-bitcoin"
+    },
+    {
+      "find": "微控制器",
+      "replace": "單晶片",
+      "when": "microcontroller"
+    },
+    {
+      "find": "移動資訊裝置配置檔案",
+      "replace": "行動資訊裝置設定檔",
+      "when": "MIDP"
+    },
+    {
+      "find": "中級",
+      "replace": "中階",
+      "when": "midrange"
+    },
+    {
+      "find": "中端",
+      "replace": "中階",
+      "when": "midrange"
+    },
+    {
+      "find": "毫位元",
+      "replace": "毫比特",
+      "when": "milli-bitcoin"
+    },
+    {
+      "find": "掃雷",
+      "replace": "踩地雷",
+      "when": "minesweeper"
+    },
+    {
+      "find": "混合現實",
+      "replace": "混合實境",
+      "when": "mixed reality"
+    },
+    {
+      "find": "移動代理",
+      "replace": "行動代理",
+      "when": "mobile agent"
+    },
+    {
+      "find": "移動應用",
+      "replace": "行動應用",
+      "when": "mobile app"
+    },
+    {
+      "find": "移動廣播",
+      "replace": "行動廣播",
+      "when": "mobile broadcasting"
+    },
+    {
+      "find": "移動瀏覽器",
+      "replace": "行動瀏覽器",
+      "when": "mobile browser"
+    },
+    {
+      "find": "移動客戶端",
+      "replace": "行動用戶端",
+      "when": "mobile client"
+    },
+    {
+      "find": "移動程式碼",
+      "replace": "行動程式碼",
+      "when": "mobile code"
+    },
+    {
+      "find": "移動商務",
+      "replace": "行動商務",
+      "when": "mobile commerce"
+    },
+    {
+      "find": "移動公司",
+      "replace": "電信公司",
+      "when": "mobile company"
+    },
+    {
+      "find": "移動計算機",
+      "replace": "行動電腦",
+      "when": "mobile computer"
+    },
+    {
+      "find": "移動電腦",
+      "replace": "行動電腦",
+      "when": "mobile computer"
+    },
+    {
+      "find": "移動計算",
+      "replace": "行動運算",
+      "when": "mobile computing"
+    },
+    {
+      "find": "移動內容管理",
+      "replace": "行動內容管理",
+      "when": "Mobile content management"
+    },
+    {
+      "find": "移動裝置",
+      "replace": "行動裝置",
+      "when": "mobile device"
+    },
+    {
+      "find": "流動裝置",
+      "replace": "行動裝置",
+      "when": "mobile device"
+    },
+    {
+      "find": "移動網際網路",
+      "replace": "行動網際網路",
+      "when": "mobile Internet"
+    },
+    {
+      "find": "移動聯網裝置",
+      "replace": "行動網路裝置",
+      "when": "mobile Internet Device"
+    },
+    {
+      "find": "行動網路運營商",
+      "replace": "行動網路業者",
+      "when": "mobile network operator"
+    },
+    {
+      "find": "移動作業系統",
+      "replace": "行動作業系統",
+      "when": "mobile operating system"
+    },
+    {
+      "find": "移動運營商",
+      "replace": "行動業者",
+      "when": "mobile operator"
+    },
+    {
+      "find": "移動支付",
+      "replace": "行動支付",
+      "when": "mobile pay"
+    },
+    {
+      "find": "移動平臺",
+      "replace": "行動平台",
+      "when": "mobile platform"
+    },
+    {
+      "find": "移動產品",
+      "replace": "行動產品",
+      "when": "mobile product"
+    },
+    {
+      "find": "移動軟體",
+      "replace": "行動軟體",
+      "when": "mobile software"
+    },
+    {
+      "find": "移動科技",
+      "replace": "行動科技",
+      "when": "mobile technology"
+    },
+    {
+      "find": "移動技術",
+      "replace": "行動技術",
+      "when": "mobile technology"
+    },
+    {
+      "find": "移動電信",
+      "replace": "行動電信",
+      "when": "mobile telecom"
+    },
+    {
+      "find": "移動電信運營商",
+      "replace": "行動電信業者",
+      "when": "mobile telecom operator"
+    },
+    {
+      "find": "移動電視",
+      "replace": "行動電視",
+      "when": "mobile television"
+    },
+    {
+      "find": "移動終端",
+      "replace": "行動終端",
+      "when": "mobile terminal"
+    },
+    {
+      "find": "移動端",
+      "replace": "行動端",
+      "when": "mobile terminal"
+    },
+    {
+      "find": "移動版",
+      "replace": "行動版",
+      "when": "mobile version"
+    },
+    {
+      "find": "移動性",
+      "replace": "行動性",
+      "when": "mobility"
+    },
+    {
+      "find": "修飾符",
+      "replace": "修飾詞",
+      "when": "modifier"
+    },
+    {
+      "find": "最底層派生類",
+      "replace": "最末層衍生類別",
+      "when": "most derived class"
+    },
+    {
+      "find": "多頻道網路",
+      "replace": "多頻道聯播網",
+      "when": "multi-channel network"
+    },
+    {
+      "find": "分卷壓縮",
+      "replace": "分割壓縮",
+      "when": "multi-part archive"
+    },
+    {
+      "find": "多主體系統",
+      "replace": "多代理系統",
+      "when": "multiagent system"
+    },
+    {
+      "find": "多宿主",
+      "replace": "內送流量備援容錯機制",
+      "when": "multihoming"
+    },
+    {
+      "find": "彩信",
+      "replace": "多媒體簡訊",
+      "when": "Multimedia Messaging Service"
+    },
+    {
+      "find": "互資訊",
+      "replace": "相互資訊",
+      "when": "mutual information"
+    },
+    {
+      "find": "互動資訊",
+      "replace": "相互資訊",
+      "when": "mutual information"
+    },
+    {
+      "find": "名稱空間",
+      "replace": "命名空間",
+      "when": "namespace"
+    },
+    {
+      "find": "名字空間",
+      "replace": "命名空間",
+      "when": "namespace"
+    },
+    {
+      "find": "窄帶",
+      "replace": "窄頻",
+      "when": "narrowband"
+    },
+    {
+      "find": "國家測繪地理資訊局",
+      "replace": "國家測繪地理信息局",
+      "when": "National Administration of Surveying, Mapping and Geoinformation"
+    },
+    {
+      "find": "固有",
+      "replace": "原生",
+      "when": "native"
+    },
+    {
+      "find": "導航條",
+      "replace": "導覽列",
+      "when": "navigation bar"
+    },
+    {
+      "find": "網盤",
+      "replace": "網路硬碟",
+      "when": "Net disk"
+    },
+    {
+      "find": "上網本",
+      "replace": "小筆電",
+      "when": "Netbook"
+    },
+    {
+      "find": "網易相簿",
+      "replace": "網易相冊",
+      "when": "Netease Album"
+    },
+    {
+      "find": "網易部落格",
+      "replace": "網易博客",
+      "when": "Netease Blog"
+    },
+    {
+      "find": "網易影片",
+      "replace": "網易視頻",
+      "when": "Netease Video"
+    },
+    {
+      "find": "網民",
+      "replace": "網友",
+      "when": "Netizen"
+    },
+    {
+      "find": "網景導航者",
+      "replace": "網景領航員",
+      "when": "Netscape Navigator"
+    },
+    {
+      "find": "網狀資料庫",
+      "replace": "網狀式資料庫",
+      "when": "network database"
+    },
+    {
+      "find": "網路運營商",
+      "replace": "網路業者",
+      "when": "Network operator"
+    },
+    {
+      "find": "規範化",
+      "replace": "規格化",
+      "when": "normalization"
+    },
+    {
+      "find": "諾頓克隆精靈",
+      "replace": "諾頓魅影系統",
+      "when": "Norton Ghost"
+    },
+    {
+      "find": "國家安全域性",
+      "replace": "國家安全局",
+      "when": "NSB"
+    },
+    {
+      "find": "空列表",
+      "replace": "空串列",
+      "when": "null list"
+    },
+    {
+      "find": "空串",
+      "replace": "空字串",
+      "when": "null string"
+    },
+    {
+      "find": "目標檔案",
+      "replace": "目的檔",
+      "when": "object file"
+    },
+    {
+      "find": "八叉樹",
+      "replace": "八元樹",
+      "when": "octree"
+    },
+    {
+      "find": "快捷工具欄",
+      "replace": "快捷列",
+      "when": "Office Shortcut Bar"
+    },
+    {
+      "find": "聯機分析處理",
+      "replace": "連線分析處理",
+      "when": "On-Line Analytical Processing"
+    },
+    {
+      "find": "聯機交易處理",
+      "replace": "線上異動處理",
+      "when": "On-Line Transaction Processing"
+    },
+    {
+      "find": "聯機",
+      "replace": "連線",
+      "when": "online"
+    },
+    {
+      "find": "網上購物",
+      "replace": "網路購物",
+      "when": "online shopping"
+    },
+    {
+      "find": "線上影片",
+      "replace": "網路影片",
+      "when": "online video"
+    },
+    {
+      "find": "開放手持裝置聯盟",
+      "replace": "開放手機聯盟",
+      "when": "Open Handset Alliance"
+    },
+    {
+      "find": "開放移動聯盟",
+      "replace": "開放行動聯盟",
+      "when": "Open Mobile Alliance"
+    },
+    {
+      "find": "操作物件",
+      "replace": "運算物件",
+      "when": "operation object"
+    },
+    {
+      "find": "操作子",
+      "replace": "運算子",
+      "when": "operator"
+    },
+    {
+      "find": "運算子號",
+      "replace": "運算符號",
+      "when": "operator"
+    },
+    {
+      "find": "光網路終端",
+      "replace": "光纖網路終端",
+      "when": "Optical Network Terminals"
+    },
+    {
+      "find": "最優",
+      "replace": "最佳",
+      "when": "optimal"
+    },
+    {
+      "find": "最優二叉搜尋樹",
+      "replace": "最佳化二元搜尋樹",
+      "when": "optimal binary search tree"
+    },
+    {
+      "find": "最最佳化",
+      "replace": "最佳化",
+      "when": "optimization"
+    },
+    {
+      "find": "過載",
+      "replace": "多載",
+      "when": "overload"
+    },
+    {
+      "find": "改寫",
+      "replace": "覆寫",
+      "when": "override"
+    },
+    {
+      "find": "軟體包管理系統",
+      "replace": "軟體套件管理系統",
+      "when": "package management system"
+    },
+    {
+      "find": "軟體包",
+      "replace": "軟體套件",
+      "when": "package of software"
+    },
+    {
+      "find": "分組交換",
+      "replace": "封包交換",
+      "when": "packet switch"
+    },
+    {
+      "find": "訪問量",
+      "replace": "瀏覽量",
+      "when": "page view"
+    },
+    {
+      "find": "範型",
+      "replace": "範式",
+      "when": "paradigm"
+    },
+    {
+      "find": "並行",
+      "replace": "並列",
+      "when": "parallel"
+    },
+    {
+      "find": "並行埠",
+      "replace": "並列埠",
+      "when": "parallel port"
+    },
+    {
+      "find": "並口",
+      "replace": "並列埠",
+      "when": "parallel port"
+    },
+    {
+      "find": "並行介面",
+      "replace": "並列埠",
+      "when": "parallel port"
+    },
+    {
+      "find": "引數列表",
+      "replace": "參數列",
+      "when": "parameter list"
+    },
+    {
+      "find": "父類",
+      "replace": "父類別",
+      "when": "parent class"
+    },
+    {
+      "find": "分析器",
+      "replace": "剖析器",
+      "when": "parser"
+    },
+    {
+      "find": "分割槽",
+      "replace": "分割區",
+      "when": "partition"
+    },
+    {
+      "find": "密碼認證協議",
+      "replace": "通行碼鑑別協定",
+      "when": "Password Authentication Protocol"
+    },
+    {
+      "find": "補丁",
+      "replace": "修補程式",
+      "when": "patch"
+    },
+    {
+      "find": "模式",
+      "replace": "範式",
+      "when": "pattern"
+    },
+    {
+      "find": "點對點",
+      "replace": "對等",
+      "when": "Peer-to-Peer"
+    },
+    {
+      "find": "個人網",
+      "replace": "個人區域網路",
+      "when": "Personal Area Network"
+    },
+    {
+      "find": "個人數碼助理",
+      "replace": "個人數位助理",
+      "when": "personal digital assistant"
+    },
+    {
+      "find": "私信",
+      "replace": "私訊",
+      "when": "Personal message"
+    },
+    {
+      "find": "照片",
+      "replace": "相片",
+      "when": "photo"
+    },
+    {
+      "find": "實體地址",
+      "replace": "實體位址",
+      "when": "physical address"
+    },
+    {
+      "find": "物理層",
+      "replace": "實體層",
+      "when": "physical layer"
+    },
+    {
+      "find": "影像瀏覽器",
+      "replace": "圖片檢視器",
+      "when": "picture viewer"
+    },
+    {
+      "find": "流水線",
+      "replace": "管線",
+      "when": "pipeline"
+    },
+    {
+      "find": "流水線",
+      "replace": "管線",
+      "when": "pipelining"
+    },
+    {
+      "find": "佔位符",
+      "replace": "預留位置",
+      "when": "placeholder"
+    },
+    {
+      "find": "即插即用",
+      "replace": "隨插即用",
+      "when": "Plug and Play"
+    },
+    {
+      "find": "外掛",
+      "replace": "外掛程式",
+      "when": "plug-in"
+    },
+    {
+      "find": "彈出視窗",
+      "replace": "彈出式視窗",
+      "when": "Popups"
+    },
+    {
+      "find": "介面",
+      "replace": "埠",
+      "when": "port"
+    },
+    {
+      "find": "埠轉發",
+      "replace": "通訊埠轉發",
+      "when": "port forwarding"
+    },
+    {
+      "find": "行動式",
+      "replace": "可攜式",
+      "when": "portable"
+    },
+    {
+      "find": "便攜",
+      "replace": "可攜式",
+      "when": "portable"
+    },
+    {
+      "find": "綠色軟體",
+      "replace": "可攜式軟體",
+      "when": "portable application"
+    },
+    {
+      "find": "便攜軟體",
+      "replace": "可攜式軟體",
+      "when": "portable application"
+    },
+    {
+      "find": "可移植文件格式",
+      "replace": "可攜式文件格式",
+      "when": "Portable Document Format"
+    },
+    {
+      "find": "便攜版",
+      "replace": "可攜式版本",
+      "when": "portable edition"
+    },
+    {
+      "find": "門戶系統",
+      "replace": "入口系統",
+      "when": "portal"
+    },
+    {
+      "find": "帖子",
+      "replace": "貼文",
+      "when": "post"
+    },
+    {
+      "find": "移動電源",
+      "replace": "行動電源",
+      "when": "power bank"
+    },
+    {
+      "find": "PP影片",
+      "replace": "PP視頻",
+      "when": "PPTV"
+    },
+    {
+      "find": "預置",
+      "replace": "偏好設定",
+      "when": "preference"
+    },
+    {
+      "find": "首選項",
+      "replace": "偏好設定",
+      "when": "preference settings"
+    },
+    {
+      "find": "演示稿",
+      "replace": "簡報",
+      "when": "presentation"
+    },
+    {
+      "find": "列印預覽",
+      "replace": "預覽列印",
+      "when": "print preview"
+    },
+    {
+      "find": "過程式",
+      "replace": "程序式",
+      "when": "procedural programming"
+    },
+    {
+      "find": "過程化",
+      "replace": "程序化",
+      "when": "procedural programming"
+    },
+    {
+      "find": "程序",
+      "replace": "行程",
+      "when": "process"
+    },
+    {
+      "find": "程序控制塊",
+      "replace": "過程控制段",
+      "when": "process control block"
+    },
+    {
+      "find": "程序組",
+      "replace": "行程群組",
+      "when": "process group"
+    },
+    {
+      "find": "配置檔案",
+      "replace": "設定檔",
+      "when": "profile"
+    },
+    {
+      "find": "可程式設計",
+      "replace": "可程式化",
+      "when": "programmable"
+    },
+    {
+      "find": "程式編寫員",
+      "replace": "程式設計師",
+      "when": "programmer"
+    },
+    {
+      "find": "程式設計範型",
+      "replace": "程式設計範式",
+      "when": "Programming paradigm"
+    },
+    {
+      "find": "工程",
+      "replace": "專案",
+      "when": "project"
+    },
+    {
+      "find": "專案頁",
+      "replace": "計畫頁",
+      "when": "project page"
+    },
+    {
+      "find": "協議",
+      "replace": "協定",
+      "when": "protocol"
+    },
+    {
+      "find": "協議裡",
+      "replace": "協定裡",
+      "when": "protocol"
+    },
+    {
+      "find": "基於原型的程式設計",
+      "replace": "原型程式設計",
+      "when": "prototype-based programming"
+    },
+    {
+      "find": "接近感測器",
+      "replace": "鄰近感測器",
+      "when": "proximity sensor"
+    },
+    {
+      "find": "公共陸基移動網",
+      "replace": "公用陸上行動網路",
+      "when": "Public land mobile network"
+    },
+    {
+      "find": "重新整理快取",
+      "replace": "清除快取",
+      "when": "purge"
+    },
+    {
+      "find": "清理快取",
+      "replace": "清除快取",
+      "when": "purge"
+    },
+    {
+      "find": "推送",
+      "replace": "推播",
+      "when": "push"
+    },
+    {
+      "find": "四叉樹",
+      "replace": "四元樹",
+      "when": "quadtree"
+    },
+    {
+      "find": "質量",
+      "replace": "品質",
+      "when": "quality"
+    },
+    {
+      "find": "質素",
+      "replace": "品質",
+      "when": "quality"
+    },
+    {
+      "find": "單選按鈕",
+      "replace": "無線電鈕",
+      "when": "radio button"
+    },
+    {
+      "find": "射頻識別",
+      "replace": "無線射頻辨識",
+      "when": "radio-frequency identification"
+    },
+    {
+      "find": "隨機數",
+      "replace": "亂數",
+      "when": "random number"
+    },
+    {
+      "find": "隨機儲存器",
+      "replace": "隨機存取記憶體",
+      "when": "random-access memory"
+    },
+    {
+      "find": "重位元速率",
+      "replace": "重碼率",
+      "when": "rate of coincident code"
+    },
+    {
+      "find": "只讀",
+      "replace": "唯讀",
+      "when": "read-only"
+    },
+    {
+      "find": "只讀儲存器",
+      "replace": "唯讀記憶體",
+      "when": "read-only memory"
+    },
+    {
+      "find": "自述檔案",
+      "replace": "讀我檔案",
+      "when": "readme"
+    },
+    {
+      "find": "真真實模式",
+      "replace": "真實模式",
+      "when": "real mode"
+    },
+    {
+      "find": "重啟",
+      "replace": "重新啟動",
+      "when": "reboot"
+    },
+    {
+      "find": "識別",
+      "replace": "辨識",
+      "when": "recognition"
+    },
+    {
+      "find": "恢復光碟",
+      "replace": "還原光碟",
+      "when": "recovery disc"
+    },
+    {
+      "find": "回收站",
+      "replace": "資源回收筒",
+      "when": "Recycle Bin"
+    },
+    {
+      "find": "紅屏",
+      "replace": "紅白畫面",
+      "when": "Red Screen"
+    },
+    {
+      "find": "紅屏宕機",
+      "replace": "紅白當機",
+      "when": "Red Screen of Death"
+    },
+    {
+      "find": "紅屏當機",
+      "replace": "紅白當機",
+      "when": "Red Screen of Death"
+    },
+    {
+      "find": "重定向",
+      "replace": "重新導向",
+      "when": "redirect"
+    },
+    {
+      "find": "重定向頁",
+      "replace": "重新導向頁面",
+      "when": "redirect page"
+    },
+    {
+      "find": "重定向頁面",
+      "replace": "重新導向頁面",
+      "when": "redirect page"
+    },
+    {
+      "find": "引用",
+      "replace": "參照",
+      "when": "reference"
+    },
+    {
+      "find": "重新整理率",
+      "replace": "重新整理頻率",
+      "when": "refresh rate"
+    },
+    {
+      "find": "正則語言",
+      "replace": "正規語言",
+      "when": "regular language"
+    },
+    {
+      "find": "重灌",
+      "replace": "重新安裝",
+      "when": "reinstallation"
+    },
+    {
+      "find": "關係資料",
+      "replace": "關聯資料",
+      "when": "relational data"
+    },
+    {
+      "find": "關係模型",
+      "replace": "關聯模型",
+      "when": "relational model"
+    },
+    {
+      "find": "關係模組",
+      "replace": "關聯模組",
+      "when": "relational module"
+    },
+    {
+      "find": "關係操作",
+      "replace": "關聯操作",
+      "when": "relational operation"
+    },
+    {
+      "find": "發行",
+      "replace": "釋出",
+      "when": "release"
+    },
+    {
+      "find": "遠端桌面協議",
+      "replace": "遠端桌面協定",
+      "when": "remote desktop protocol"
+    },
+    {
+      "find": "遠端過程呼叫",
+      "replace": "遠端程序呼叫",
+      "when": "remote procedure call"
+    },
+    {
+      "find": "可移動",
+      "replace": "抽取式",
+      "when": "removable"
+    },
+    {
+      "find": "重複組",
+      "replace": "重複群",
+      "when": "repeating group"
+    },
+    {
+      "find": "玩家國度",
+      "replace": "玩家共和國",
+      "when": "Republic of Gamers"
+    },
+    {
+      "find": "重置",
+      "replace": "重設",
+      "when": "reset"
+    },
+    {
+      "find": "響應",
+      "replace": "回應",
+      "when": "response"
+    },
+    {
+      "find": "豐富網際網路應用程式",
+      "replace": "多樣化網際網路應用程式",
+      "when": "Rich Internet application"
+    },
+    {
+      "find": "魯棒",
+      "replace": "穩健",
+      "when": "robust"
+    },
+    {
+      "find": "回滾",
+      "replace": "轉返",
+      "when": "rollback"
+    },
+    {
+      "find": "例程",
+      "replace": "常式",
+      "when": "routine"
+    },
+    {
+      "find": "後臺執行",
+      "replace": "背景執行",
+      "when": "running in the background"
+    },
+    {
+      "find": "示例",
+      "replace": "範例",
+      "when": "sample"
+    },
+    {
+      "find": "閃迪",
+      "replace": "新帝",
+      "when": "SanDisk"
+    },
+    {
+      "find": "作用域",
+      "replace": "範疇",
+      "when": "scope"
+    },
+    {
+      "find": "螢幕保護程式",
+      "replace": "螢幕保護裝置",
+      "when": "screensaver"
+    },
+    {
+      "find": "截圖",
+      "replace": "螢幕擷取",
+      "when": "screenshot"
+    },
+    {
+      "find": "指令碼小子",
+      "replace": "腳本小子",
+      "when": "script kiddie"
+    },
+    {
+      "find": "指令碼語言",
+      "replace": "手稿語言",
+      "when": "scripting language"
+    },
+    {
+      "find": "滾動",
+      "replace": "捲動",
+      "when": "scroll"
+    },
+    {
+      "find": "滾動欄",
+      "replace": "捲軸",
+      "when": "scroll bar"
+    },
+    {
+      "find": "滾動框",
+      "replace": "捲動方塊",
+      "when": "scroll box"
+    },
+    {
+      "find": "軟體開發工具包",
+      "replace": "軟體開發套件",
+      "when": "SDK"
+    },
+    {
+      "find": "搜尋框",
+      "replace": "搜尋方塊",
+      "when": "search box"
+    },
+    {
+      "find": "搜尋關鍵字",
+      "replace": "搜尋鍵碼",
+      "when": "search key"
+    },
+    {
+      "find": "第二範式",
+      "replace": "第二正規化",
+      "when": "second normal form"
+    },
+    {
+      "find": "扇區",
+      "replace": "磁區",
+      "when": "sector"
+    },
+    {
+      "find": "安全套接層",
+      "replace": "安全通訊協定",
+      "when": "Secure Sockets Layer"
+    },
+    {
+      "find": "語義網",
+      "replace": "語意網",
+      "when": "Semantic Web"
+    },
+    {
+      "find": "語義",
+      "replace": "語意",
+      "when": "semantics"
+    },
+    {
+      "find": "訊號量",
+      "replace": "號誌",
+      "when": "semaphore"
+    },
+    {
+      "find": "發簡訊",
+      "replace": "傳簡訊",
+      "when": "send SMS"
+    },
+    {
+      "find": "測序",
+      "replace": "定序",
+      "when": "Sequencing"
+    },
+    {
+      "find": "伺服器訊息塊",
+      "replace": "伺服器訊息區塊",
+      "when": "server message block"
+    },
+    {
+      "find": "服務端",
+      "replace": "伺服器端",
+      "when": "server-side"
+    },
+    {
+      "find": "服務框架",
+      "replace": "服務架構",
+      "when": "service framework"
+    },
+    {
+      "find": "會話",
+      "replace": "對談",
+      "when": "session"
+    },
+    {
+      "find": "會話劫持",
+      "replace": "連線劫持",
+      "when": "session hijacking"
+    },
+    {
+      "find": "會話標識",
+      "replace": "交談識別碼",
+      "when": "session ID"
+    },
+    {
+      "find": "會話標識",
+      "replace": "交談識別碼",
+      "when": "Session Identity"
+    },
+    {
+      "find": "機頂盒",
+      "replace": "機上盒",
+      "when": "set-top box"
+    },
+    {
+      "find": "分享資料夾",
+      "replace": "共用資料夾",
+      "when": "shared folder"
+    },
+    {
+      "find": "短影片",
+      "replace": "短影音",
+      "when": "short video"
+    },
+    {
+      "find": "快捷方式",
+      "replace": "捷徑",
+      "when": "shortcut"
+    },
+    {
+      "find": "快捷鍵",
+      "replace": "快速鍵",
+      "when": "shortcut key"
+    },
+    {
+      "find": "簽名",
+      "replace": "簽章",
+      "when": "signature"
+    },
+    {
+      "find": "模擬現實",
+      "replace": "模擬實境",
+      "when": "simulated reality"
+    },
+    {
+      "find": "新浪部落格",
+      "replace": "新浪博客",
+      "when": "Sina Blog"
+    },
+    {
+      "find": "新浪影片",
+      "replace": "新浪視頻",
+      "when": "Sina Video"
+    },
+    {
+      "find": "單通道",
+      "replace": "單連結",
+      "when": "Single Link"
+    },
+    {
+      "find": "單點登入",
+      "replace": "單一登入",
+      "when": "single sign-on"
+    },
+    {
+      "find": "站點標識按鈕",
+      "replace": "網站識別鈕",
+      "when": "Site Identity Button"
+    },
+    {
+      "find": "第六範式",
+      "replace": "第六規格化",
+      "when": "sixth normal form"
+    },
+    {
+      "find": "皮膚",
+      "replace": "外觀",
+      "when": "skin"
+    },
+    {
+      "find": "滑塊",
+      "replace": "滾軸",
+      "when": "slider"
+    },
+    {
+      "find": "智慧音箱",
+      "replace": "智慧型喇叭",
+      "when": "Smart speaker"
+    },
+    {
+      "find": "智慧電視",
+      "replace": "智慧型電視",
+      "when": "smart television"
+    },
+    {
+      "find": "智慧手機",
+      "replace": "智慧型手機",
+      "when": "smartphone"
+    },
+    {
+      "find": "智慧手錶",
+      "replace": "智慧型手錶",
+      "when": "smartwatch"
+    },
+    {
+      "find": "短訊息",
+      "replace": "簡訊",
+      "when": "SMS"
+    },
+    {
+      "find": "簡訊息",
+      "replace": "簡訊",
+      "when": "SMS"
+    },
+    {
+      "find": "斯諾登",
+      "replace": "史諾登",
+      "when": "Snowden"
+    },
+    {
+      "find": "社交賬號",
+      "replace": "社群帳號",
+      "when": "Social account"
+    },
+    {
+      "find": "社交媒體",
+      "replace": "社群媒體",
+      "when": "social media"
+    },
+    {
+      "find": "社交網路",
+      "replace": "社群網路",
+      "when": "social network"
+    },
+    {
+      "find": "社交網站",
+      "replace": "社群網站",
+      "when": "social networking site"
+    },
+    {
+      "find": "社交平臺",
+      "replace": "社群平台",
+      "when": "Social platform"
+    },
+    {
+      "find": "套接字",
+      "replace": "通訊端",
+      "when": "socket"
+    },
+    {
+      "find": "套接層",
+      "replace": "通訊層",
+      "when": "sockets layer"
+    },
+    {
+      "find": "軟體過程",
+      "replace": "軟體流程",
+      "when": "software process"
+    },
+    {
+      "find": "搜狗搜尋",
+      "replace": "搜狗搜索",
+      "when": "Sogou Search"
+    },
+    {
+      "find": "搜狐部落格",
+      "replace": "搜狐博客",
+      "when": "Sohu Blog"
+    },
+    {
+      "find": "搜狐影片",
+      "replace": "搜狐視頻",
+      "when": "Sohu Video"
+    },
+    {
+      "find": "固實壓縮",
+      "replace": "結實壓縮",
+      "when": "solid archive"
+    },
+    {
+      "find": "索尼移動",
+      "replace": "索尼行動",
+      "when": "Sony Mobile"
+    },
+    {
+      "find": "電子表格",
+      "replace": "電子試算表",
+      "when": "spreadsheet"
+    },
+    {
+      "find": "固態盤",
+      "replace": "固態硬碟",
+      "when": "SSD"
+    },
+    {
+      "find": "堆疊幀",
+      "replace": "堆疊框",
+      "when": "stack frame"
+    },
+    {
+      "find": "棧幀",
+      "replace": "堆疊框",
+      "when": "stack frame"
+    },
+    {
+      "find": "面向堆疊",
+      "replace": "堆疊導向",
+      "when": "stack-oriented"
+    },
+    {
+      "find": "標清",
+      "replace": "標準畫質",
+      "when": "standard definition"
+    },
+    {
+      "find": "粘滯鍵",
+      "replace": "相黏鍵",
+      "when": "sticky keys"
+    },
+    {
+      "find": "儲存程式",
+      "replace": "儲存程序",
+      "when": "stored procedure"
+    },
+    {
+      "find": "儲存過程",
+      "replace": "儲存程序",
+      "when": "stored procedure"
+    },
+    {
+      "find": "流式",
+      "replace": "串流",
+      "when": "stream"
+    },
+    {
+      "find": "流密碼",
+      "replace": "串流加密法",
+      "when": "stream cipher"
+    },
+    {
+      "find": "流媒體",
+      "replace": "串流媒體",
+      "when": "streaming media"
+    },
+    {
+      "find": "子網",
+      "replace": "子網路",
+      "when": "subnet"
+    },
+    {
+      "find": "子網掩碼",
+      "replace": "子網路遮罩",
+      "when": "subnet mask"
+    },
+    {
+      "find": "子例程",
+      "replace": "次常式",
+      "when": "subroutine"
+    },
+    {
+      "find": "太陽微系統",
+      "replace": "昇陽電腦",
+      "when": "Sun Microsystems"
+    },
+    {
+      "find": "太陽計算機系統",
+      "replace": "昇陽電腦",
+      "when": "Sun Microsystems"
+    },
+    {
+      "find": "超級計算機",
+      "replace": "超級電腦",
+      "when": "super computer"
+    },
+    {
+      "find": "超智慧",
+      "replace": "超級智慧",
+      "when": "superintelligence"
+    },
+    {
+      "find": "他支援",
+      "replace": "他支持",
+      "when": "support he"
+    },
+    {
+      "find": "支援他",
+      "replace": "支持他",
+      "when": "support he"
+    },
+    {
+      "find": "支援我",
+      "replace": "支持我",
+      "when": "support me"
+    },
+    {
+      "find": "她支援",
+      "replace": "她支持",
+      "when": "support she"
+    },
+    {
+      "find": "支援她",
+      "replace": "支持她",
+      "when": "support she"
+    },
+    {
+      "find": "支援向量",
+      "replace": "支持向量",
+      "when": "support vector"
+    },
+    {
+      "find": "語法高亮",
+      "replace": "語法突顯",
+      "when": "syntax highlighting"
+    },
+    {
+      "find": "語法高亮度",
+      "replace": "語法突顯",
+      "when": "syntax highlighting"
+    },
+    {
+      "find": "制式",
+      "replace": "格式",
+      "when": "system (format)"
+    },
+    {
+      "find": "單片系統",
+      "replace": "單晶片系統",
+      "when": "System on a chip, SoC"
+    },
+    {
+      "find": "標籤頁",
+      "replace": "分頁",
+      "when": "tab"
+    },
+    {
+      "find": "選項卡",
+      "replace": "索引標籤",
+      "when": "tab"
+    },
+    {
+      "find": "資料庫表",
+      "replace": "資料表",
+      "when": "table (database)"
+    },
+    {
+      "find": "尾部遞迴",
+      "replace": "尾端遞迴",
+      "when": "tail recursion"
+    },
+    {
+      "find": "任務切換",
+      "replace": "工作切換",
+      "when": "task switch"
+    },
+    {
+      "find": "樣板",
+      "replace": "模板",
+      "when": "template"
+    },
+    {
+      "find": "騰訊部落格",
+      "replace": "騰訊博客",
+      "when": "Tencent Blog"
+    },
+    {
+      "find": "騰訊雲端計算",
+      "replace": "騰訊雲計算",
+      "when": "Tencent Cloud"
+    },
+    {
+      "find": "騰訊影片",
+      "replace": "騰訊視頻",
+      "when": "Tencent Video"
+    },
+    {
+      "find": "太位元組",
+      "replace": "兆位元組",
+      "when": "Terabyte"
+    },
+    {
+      "find": "終結器",
+      "replace": "終端子",
+      "when": "terminator"
+    },
+    {
+      "find": "三叉連結串列",
+      "replace": "三元連結串列",
+      "when": "ternary linked list"
+    },
+    {
+      "find": "三叉搜尋樹",
+      "replace": "三元搜尋樹",
+      "when": "ternary search tree"
+    },
+    {
+      "find": "三叉查詢樹",
+      "replace": "三元搜尋樹",
+      "when": "ternary search tree"
+    },
+    {
+      "find": "三叉樹",
+      "replace": "三元樹",
+      "when": "ternary tree"
+    },
+    {
+      "find": "地面",
+      "replace": "無線",
+      "when": "terrestrial"
+    },
+    {
+      "find": "地面廣播",
+      "replace": "無線廣播",
+      "when": "terrestrial broadcasting"
+    },
+    {
+      "find": "地面電視",
+      "replace": "無線電視",
+      "when": "terrestrial television"
+    },
+    {
+      "find": "文本",
+      "replace": "文字",
+      "when": "text"
+    },
+    {
+      "find": "文本編輯器",
+      "replace": "文字編輯器",
+      "when": "text editor"
+    },
+    {
+      "find": "文本檔案",
+      "replace": "文字檔案",
+      "when": "text file"
+    },
+    {
+      "find": "文本框",
+      "replace": "文字方塊",
+      "when": "textbox"
+    },
+    {
+      "find": "第三範式",
+      "replace": "第三正規化",
+      "when": "third normal form"
+    },
+    {
+      "find": "抖音短影片",
+      "replace": "抖音短視頻",
+      "when": "Tik Tok"
+    },
+    {
+      "find": "超時",
+      "replace": "逾時",
+      "when": "timeout"
+    },
+    {
+      "find": "標題欄",
+      "replace": "標題列",
+      "when": "title bar"
+    },
+    {
+      "find": "權標",
+      "replace": "符記",
+      "when": "token"
+    },
+    {
+      "find": "令牌",
+      "replace": "權杖",
+      "when": "token"
+    },
+    {
+      "find": "工具欄",
+      "replace": "工具列",
+      "when": "toolbar"
+    },
+    {
+      "find": "觸控",
+      "replace": "輕觸",
+      "when": "touch"
+    },
+    {
+      "find": "觸屏",
+      "replace": "觸控螢幕",
+      "when": "touchscreen"
+    },
+    {
+      "find": "特麗瓏",
+      "replace": "特麗霓虹",
+      "when": "Trinitron"
+    },
+    {
+      "find": "疑難解答",
+      "replace": "疑難排解",
+      "when": "troubleshooting"
+    },
+    {
+      "find": "土豆影片",
+      "replace": "土豆視頻",
+      "when": "Tudou Video"
+    },
+    {
+      "find": "圖靈完全",
+      "replace": "圖靈完備",
+      "when": "Turing completeness"
+    },
+    {
+      "find": "二維碼",
+      "replace": "二維條碼",
+      "when": "two-dimensional code"
+    },
+    {
+      "find": "超極本",
+      "replace": "超極致筆電",
+      "when": "Ultrabook"
+    },
+    {
+      "find": "超級本",
+      "replace": "超極致筆電",
+      "when": "Ultrabook"
+    },
+    {
+      "find": "單參函式",
+      "replace": "一元函式",
+      "when": "unary function"
+    },
+    {
+      "find": "下劃線",
+      "replace": "底線",
+      "when": "underline"
+    },
+    {
+      "find": "撤銷",
+      "replace": "復原",
+      "when": "undo"
+    },
+    {
+      "find": "撤消",
+      "replace": "復原",
+      "when": "undo"
+    },
+    {
+      "find": "統一渲染架構",
+      "replace": "統一著色器架構",
+      "when": "unified shader model"
+    },
+    {
+      "find": "升級",
+      "replace": "更新",
+      "when": "update"
+    },
+    {
+      "find": "上載",
+      "replace": "上傳",
+      "when": "upload"
+    },
+    {
+      "find": "電源保護",
+      "replace": "不斷電系統",
+      "when": "UPS"
+    },
+    {
+      "find": "縮略網址",
+      "replace": "縮網址",
+      "when": "URL shortening"
+    },
+    {
+      "find": "隨身碟",
+      "replace": "USB隨身碟",
+      "when": "USB flash drive"
+    },
+    {
+      "find": "快閃記憶體盤",
+      "replace": "隨身碟",
+      "when": "USB flash drive"
+    },
+    {
+      "find": "優盤",
+      "replace": "隨身碟",
+      "when": "USB flash drive"
+    },
+    {
+      "find": "使用者體驗改進計劃",
+      "replace": "使用者經驗改善計劃",
+      "when": "user experience program"
+    },
+    {
+      "find": "使用者組",
+      "replace": "使用者群組",
+      "when": "user group"
+    },
+    {
+      "find": "使用者頁",
+      "replace": "使用者頁面",
+      "when": "user page"
+    },
+    {
+      "find": "使用者生成內容",
+      "replace": "使用者供應內容",
+      "when": "user-generated content/user-created content"
+    },
+    {
+      "find": "使用者框",
+      "replace": "使用者方塊",
+      "when": "userbox"
+    },
+    {
+      "find": "可變位元速率",
+      "replace": "變動位元率",
+      "when": "variable bitrate"
+    },
+    {
+      "find": "影片介面",
+      "replace": "視訊連接頭",
+      "when": "VGA connector"
+    },
+    {
+      "find": "影片文件",
+      "replace": "視訊檔案",
+      "when": "video document"
+    },
+    {
+      "find": "影片檔案",
+      "replace": "視訊檔",
+      "when": "video file"
+    },
+    {
+      "find": "影片檔",
+      "replace": "視訊檔",
+      "when": "video file"
+    },
+    {
+      "find": "影片遊戲",
+      "replace": "電動遊戲",
+      "when": "video game"
+    },
+    {
+      "find": "影片硬體",
+      "replace": "視訊硬體",
+      "when": "video hardware"
+    },
+    {
+      "find": "影片輸入",
+      "replace": "視訊輸入",
+      "when": "video input"
+    },
+    {
+      "find": "影片輸出",
+      "replace": "視訊輸出",
+      "when": "video output"
+    },
+    {
+      "find": "影片處理器",
+      "replace": "影像處理器",
+      "when": "video processor"
+    },
+    {
+      "find": "影音流",
+      "replace": "影音串流",
+      "when": "video streaming"
+    },
+    {
+      "find": "影片軌",
+      "replace": "視訊軌",
+      "when": "video track"
+    },
+    {
+      "find": "錄相帶",
+      "replace": "錄影帶",
+      "when": "videotape"
+    },
+    {
+      "find": "火山小影片",
+      "replace": "火山小視頻",
+      "when": "Vigo Video"
+    },
+    {
+      "find": "虛擬現實",
+      "replace": "虛擬實境",
+      "when": "virtual reality"
+    },
+    {
+      "find": "訪問連結",
+      "replace": "造訪連結",
+      "when": "visit link"
+    },
+    {
+      "find": "訪問網頁",
+      "replace": "造訪網頁",
+      "when": "visit webpage"
+    },
+    {
+      "find": "訪問網站",
+      "replace": "造訪網站",
+      "when": "visit website"
+    },
+    {
+      "find": "易失性",
+      "replace": "揮發性",
+      "when": "volatile (memory)"
+    },
+    {
+      "find": "馮·諾依曼",
+      "replace": "馮·諾伊曼",
+      "when": "von Neumann"
+    },
+    {
+      "find": "水印",
+      "replace": "浮水印",
+      "when": "watermark"
+    },
+    {
+      "find": "沃森",
+      "replace": "華生",
+      "when": "Watson"
+    },
+    {
+      "find": "網頁快照",
+      "replace": "頁面快取檔",
+      "when": "webcache"
+    },
+    {
+      "find": "攝像頭",
+      "replace": "網路攝影機",
+      "when": "webcam"
+    },
+    {
+      "find": "網路攝像頭",
+      "replace": "網路攝影機",
+      "when": "webcam"
+    },
+    {
+      "find": "西部資料",
+      "replace": "威騰電子",
+      "when": "Western Digital"
+    },
+    {
+      "find": "廣域網",
+      "replace": "廣域網路",
+      "when": "Wide Area Network"
+    },
+    {
+      "find": "寬屏",
+      "replace": "寬螢幕",
+      "when": "wide screen"
+    },
+    {
+      "find": "寬麵屏",
+      "replace": "寬螢幕",
+      "when": "wide screen"
+    },
+    {
+      "find": "寬面屏",
+      "replace": "寬螢幕",
+      "when": "wide screen"
+    },
+    {
+      "find": "維基資料",
+      "replace": "維基數據",
+      "when": "Wikidata"
+    },
+    {
+      "find": "月光部落格",
+      "replace": "月光博客",
+      "when": "Williamlong"
+    },
+    {
+      "find": "風河",
+      "replace": "溫瑞爾",
+      "when": "Wind River"
+    },
+    {
+      "find": "視窗管理器",
+      "replace": "視窗管理員",
+      "when": "window manager"
+    },
+    {
+      "find": "資源管理器",
+      "replace": "檔案總管",
+      "when": "Windows Explorer"
+    },
+    {
+      "find": "嚮導",
+      "replace": "精靈",
+      "when": "wizard"
+    },
+    {
+      "find": "工作組",
+      "replace": "工作群組",
+      "when": "workgroup"
+    },
+    {
+      "find": "世界網際網路大會",
+      "replace": "世界互聯網大會",
+      "when": "World Internet Conference"
+    },
+    {
+      "find": "全球資訊網聯盟",
+      "replace": "全球資訊網協會",
+      "when": "World Wide Web Consortium"
+    },
+    {
+      "find": "只寫",
+      "replace": "唯寫",
+      "when": "write-only"
+    },
+    {
+      "find": "只寫儲存器",
+      "replace": "唯寫記憶體",
+      "when": "write-only memory"
+    },
+    {
+      "find": "施樂",
+      "replace": "全錄",
+      "when": "Xerox"
+    },
+    {
+      "find": "西瓜影片",
+      "replace": "西瓜視頻",
+      "when": "Xigua Video"
+    },
+    {
+      "find": "千年蟲",
+      "replace": "千禧蟲",
+      "when": "y2k"
+    },
+    {
+      "find": "堯位元組",
+      "replace": "佑位元組",
+      "when": "Yottabyte"
+    },
+    {
+      "find": "優酷影片",
+      "replace": "優酷視頻",
+      "when": "Youku Video"
+    },
+    {
+      "find": "澤位元組",
+      "replace": "皆位元組",
+      "when": "Zettabyte"
+    },
+    {
+      "find": "扎克伯格",
+      "replace": "祖克柏",
+      "when": "Zuckerberg"
+    }
+  ]
+}

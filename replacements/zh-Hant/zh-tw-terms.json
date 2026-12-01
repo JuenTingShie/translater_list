@@ -1,0 +1,63 @@
+{
+  "name": "台灣用語補充",
+  "description": "OpenCC 台灣詞彙表沒有涵蓋、但機器翻譯常出現的大陸用語，以 OpenCC 轉換後的繁體字形比對。",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "賬",
+      "replace": "帳"
+    },
+    {
+      "find": "數字貨幣",
+      "replace": "數位貨幣"
+    },
+    {
+      "find": "數字化",
+      "replace": "數位化"
+    },
+    {
+      "find": "谷歌",
+      "replace": "Google"
+    },
+    {
+      "find": "回復",
+      "replace": "回覆"
+    },
+    {
+      "find": "發貨",
+      "replace": "出貨"
+    },
+    {
+      "find": "第一季度",
+      "replace": "第一季"
+    },
+    {
+      "find": "第二季度",
+      "replace": "第二季"
+    },
+    {
+      "find": "第三季度",
+      "replace": "第三季"
+    },
+    {
+      "find": "第四季度",
+      "replace": "第四季"
+    },
+    {
+      "find": "本季度",
+      "replace": "本季"
+    },
+    {
+      "find": "上季度",
+      "replace": "上季"
+    },
+    {
+      "find": "下季度",
+      "replace": "下季"
+    },
+    {
+      "find": "每季度",
+      "replace": "每季"
+    }
+  ]
+}
