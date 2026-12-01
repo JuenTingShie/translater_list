@@ -4,7 +4,7 @@
   "type": "module",
   "description": "Traditional Chinese replacement lists for the translater Firefox add-on",
   "scripts": {
-    "update-it-terms": "node update-it-terms.mjs",
+    "update-cgroup-terms": "node cgroup/update.mjs",
     "test": "node check.mjs"
   },
   "dependencies": {
