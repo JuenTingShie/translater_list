@@ -1,0 +1,18 @@
+translater_list
+
+Unless a file or its folder says otherwise, the lists in this repository are
+licensed under the Creative Commons Attribution 4.0 International license
+(CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+(legal code: https://creativecommons.org/licenses/by/4.0/legalcode)
+
+You may share and adapt them for any purpose, including commercially, as long
+as you give appropriate credit (translater_list,
+https://github.com/JuenTingShie/translater_list), link to the license, and
+indicate if changes were made.
+
+Exceptions: a list that has a different license says so in its "license" field
+and in the README of its folder. Those terms apply to that list instead.
+
+- replacements/zh-Hant/cgroup/: adapted from Module:CGroup/* on Chinese
+  Wikipedia, licensed under CC BY-SA 4.0
+  (https://creativecommons.org/licenses/by-sa/4.0/).

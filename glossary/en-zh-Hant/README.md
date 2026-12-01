@@ -6,7 +6,7 @@
 
 | 檔案 | 內容 |
 |---|---|
-| [hardware.json](hardware.json) | 硬體容量的口語說法，例如 16 gigs of RAM、512 gigs of storage（2 筆），手動維護，沒有授權限制 |
+| [hardware.json](hardware.json) | 硬體容量的口語說法，例如 16 gigs of RAM、512 gigs of storage（2 筆），手動維護，CC BY 4.0 |
 
 訂閱網址是 raw 網址加上檔案路徑：
 
@@ -29,4 +29,4 @@ npm test    # 檢查所有清單（執行 check.mjs）
 
 ## 授權
 
-沒有授權限制。
+預設是 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，見根目錄的 [LICENSE](../../LICENSE)。這個資料夾的清單都屬於這一類；之後有授權不同的清單，會在這裡另外寫出。

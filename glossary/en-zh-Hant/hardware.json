@@ -1,5 +1,6 @@
 {
   "name": "硬體規格（英文 → 繁體中文）",
+  "license": "CC BY 4.0",
   "description": "機器翻譯常把 gigs 誤譯成「吉」的硬體容量說法，例如 16 gigs of RAM。",
   "from": "en",
   "to": "zh-Hant",

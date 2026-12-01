@@ -6,7 +6,7 @@
 
 | 檔案 | 內容 |
 |---|---|
-| [terms.json](terms.json) | OpenCC 台灣詞彙表沒有涵蓋、但機器翻譯常出現的大陸用語（14 筆），手動維護，沒有授權限制 |
+| [terms.json](terms.json) | OpenCC 台灣詞彙表沒有涵蓋、但機器翻譯常出現的大陸用語（14 筆），手動維護，CC BY 4.0 |
 | [cgroup/](cgroup/README.md) | 改編自中文維基百科轉換組的領域用語（資訊科技、數學、醫學等），每個模組一個檔案 |
 
 訂閱網址是 raw 網址加上檔案路徑：
@@ -42,4 +42,4 @@ npm test                      # 檢查所有清單（執行 check.mjs）
 
 ## 授權
 
-`terms.json` 沒有授權限制。`cgroup/` 裡的清單依 CC BY-SA 4.0，見 [cgroup/README.md](cgroup/README.md#授權)。
+預設是 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，見根目錄的 [LICENSE](../../LICENSE)：`terms.json` 屬於這一類。`cgroup/` 裡的清單例外，依 CC BY-SA 4.0，見 [cgroup/README.md](cgroup/README.md#授權)。
