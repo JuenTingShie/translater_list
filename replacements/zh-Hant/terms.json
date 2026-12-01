@@ -5,59 +5,90 @@
   "entries": [
     {
       "find": "賬",
-      "replace": "帳"
+      "replace": "帳",
+      "example": "登入您的賬戶，查看賬單。",
+      "expected": "登入您的帳戶，查看帳單。",
+      "note": "賬戶、賬號、賬單：台灣用「帳」"
     },
     {
       "find": "數字貨幣",
-      "replace": "數位貨幣"
+      "replace": "數位貨幣",
+      "example": "比特幣是一種去中心化的數字貨幣。",
+      "expected": "比特幣是一種去中心化的數位貨幣。"
     },
     {
       "find": "數字化",
-      "replace": "數位化"
+      "replace": "數位化",
+      "example": "企業正在推動數字化轉型。",
+      "expected": "企業正在推動數位化轉型。"
     },
     {
       "find": "谷歌",
-      "replace": "Google"
+      "replace": "Google",
+      "example": "谷歌是一家美國科技公司。",
+      "expected": "Google 是一家美國科技公司。",
+      "note": "換成英文時會自動和中文隔一個空格"
     },
     {
       "find": "回復",
-      "replace": "回覆"
+      "replace": "回覆",
+      "example": "請不要回復此郵件。",
+      "expected": "請不要回覆此郵件。",
+      "note": "簡體「回复」幾乎都是 reply（回覆）；「恢復」簡體寫成「恢复」，不受影響"
     },
     {
       "find": "發貨",
-      "replace": "出貨"
+      "replace": "出貨",
+      "example": "您的訂單已發貨。",
+      "expected": "您的訂單已出貨。"
     },
     {
       "find": "第一季度",
-      "replace": "第一季"
+      "replace": "第一季",
+      "example": "公司公佈了第一季度的利潤。",
+      "expected": "公司公佈了第一季的利潤。"
     },
     {
       "find": "第二季度",
-      "replace": "第二季"
+      "replace": "第二季",
+      "example": "公司公佈了第二季度的利潤。",
+      "expected": "公司公佈了第二季的利潤。"
     },
     {
       "find": "第三季度",
-      "replace": "第三季"
+      "replace": "第三季",
+      "example": "公司公佈了第三季度的利潤。",
+      "expected": "公司公佈了第三季的利潤。"
     },
     {
       "find": "第四季度",
-      "replace": "第四季"
+      "replace": "第四季",
+      "example": "公司公佈了第四季度的利潤。",
+      "expected": "公司公佈了第四季的利潤。"
     },
     {
       "find": "本季度",
-      "replace": "本季"
+      "replace": "本季",
+      "example": "公司公佈了本季度的利潤。",
+      "expected": "公司公佈了本季的利潤。"
     },
     {
       "find": "上季度",
-      "replace": "上季"
+      "replace": "上季",
+      "example": "公司公佈了上季度的利潤。",
+      "expected": "公司公佈了上季的利潤。"
     },
     {
       "find": "下季度",
-      "replace": "下季"
+      "replace": "下季",
+      "example": "公司公佈了下季度的利潤。",
+      "expected": "公司公佈了下季的利潤。"
     },
     {
       "find": "每季度",
-      "replace": "每季"
+      "replace": "每季",
+      "example": "公司公佈了每季度的利潤。",
+      "expected": "公司公佈了每季的利潤。"
     }
   ]
 }
