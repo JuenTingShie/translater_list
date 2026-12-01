@@ -1,0 +1,429 @@
+{
+  "name": "蘋果用語（Wikipedia CGroup/Apple）",
+  "description": "改編自中文維基百科 Module:CGroup/Apple（revision 91760961），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Apple",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "三維觸控",
+      "replace": "3D觸控",
+      "when": "3D Touch"
+    },
+    {
+      "find": "操作按鈕",
+      "replace": "動作按鈕",
+      "when": "Action Button"
+    },
+    {
+      "find": "隔空投送",
+      "replace": "AirDrop",
+      "when": "AirDrop"
+    },
+    {
+      "find": "隔空播放",
+      "replace": "AirPlay",
+      "when": "AirPlay"
+    },
+    {
+      "find": "全天候視網膜顯示屏",
+      "replace": "隨顯 Retina 顯示器",
+      "when": "Always-On Retina display"
+    },
+    {
+      "find": "動話表情",
+      "replace": "Animoji",
+      "when": "Animoji"
+    },
+    {
+      "find": "App資源庫",
+      "replace": "App資料庫",
+      "when": "App Library"
+    },
+    {
+      "find": "Apple智慧",
+      "replace": "Apple Intelligence",
+      "when": "Apple Intelligence"
+    },
+    {
+      "find": "錯誤修復",
+      "replace": "錯誤修正",
+      "when": "Bug fixes"
+    },
+    {
+      "find": "日曆",
+      "replace": "行事曆",
+      "when": "Calendar"
+    },
+    {
+      "find": "CarPlay車載",
+      "replace": "CarPlay",
+      "when": "CarPlay"
+    },
+    {
+      "find": "蜂窩網路",
+      "replace": "行動網路",
+      "when": "Cellular"
+    },
+    {
+      "find": "超瓷晶面板",
+      "replace": "超瓷晶盾面板",
+      "when": "Ceramic Shield front"
+    },
+    {
+      "find": "影院級影片防抖",
+      "replace": "電影級視訊穩定",
+      "when": "Cinematic video stabilization"
+    },
+    {
+      "find": "色彩同步實用工具",
+      "replace": "色彩同步工具程式",
+      "when": "Color Sync Utility"
+    },
+    {
+      "find": "詞典",
+      "replace": "辭典",
+      "when": "Dictionary"
+    },
+    {
+      "find": "數碼測色計",
+      "replace": "數位測色計",
+      "when": "Digital Color Meter"
+    },
+    {
+      "find": "數碼錶冠",
+      "replace": "數位錶冠",
+      "when": "Digital Crown"
+    },
+    {
+      "find": "目錄實用工具",
+      "replace": "目錄工具程式",
+      "when": "Directory Utility"
+    },
+    {
+      "find": "靈動島",
+      "replace": "動態島",
+      "when": "Dynamic Island"
+    },
+    {
+      "find": "快捷交通卡",
+      "replace": "快速卡",
+      "when": "Express Cards"
+    },
+    {
+      "find": "面容ID",
+      "replace": "Face ID",
+      "when": "Face ID"
+    },
+    {
+      "find": "面容 ID",
+      "replace": "Face ID",
+      "when": "Face ID"
+    },
+    {
+      "find": "FaceTime通話",
+      "replace": "FaceTime",
+      "when": "FaceTime"
+    },
+    {
+      "find": "訪達",
+      "replace": "Finder",
+      "when": "Finder"
+    },
+    {
+      "find": "俯瞰",
+      "replace": "飛行俯瞰",
+      "when": "Flyover"
+    },
+    {
+      "find": "庫樂隊",
+      "replace": "GarageBand",
+      "when": "GarageBand"
+    },
+    {
+      "find": "千兆級 LTE",
+      "replace": "Gigabit 等級 LTE",
+      "when": "Gigabit-class LTE"
+    },
+    {
+      "find": "接力",
+      "replace": "Handoff",
+      "when": "Handoff"
+    },
+    {
+      "find": "觸感觸控",
+      "replace": "觸覺回饋觸控",
+      "when": "Haptic Touch"
+    },
+    {
+      "find": "高調單色光",
+      "replace": "高色調燈光黑白",
+      "when": "High-Key Mono"
+    },
+    {
+      "find": "主螢幕按鈕",
+      "replace": "主畫面按鈕",
+      "when": "Home button"
+    },
+    {
+      "find": "影像捕捉",
+      "replace": "影像擷取",
+      "when": "Image Capture"
+    },
+    {
+      "find": "亮黑色",
+      "replace": "曜石黑色",
+      "when": "Jet Black"
+    },
+    {
+      "find": "雷射雷達掃描器",
+      "replace": "光學雷達掃描儀",
+      "when": "LiDAR Scanner"
+    },
+    {
+      "find": "閃電",
+      "replace": "Lightning",
+      "when": "Lightning"
+    },
+    {
+      "find": "閃電介面",
+      "replace": "Lightning",
+      "when": "Lightning connector"
+    },
+    {
+      "find": "閃電接頭",
+      "replace": "Lightning",
+      "when": "Lightning connector"
+    },
+    {
+      "find": "Liquid 視網膜高畫質",
+      "replace": "Liquid Retina HD",
+      "when": "Liquid Retina HD"
+    },
+    {
+      "find": "實況照片",
+      "replace": "原況照片",
+      "when": "Live Photo"
+    },
+    {
+      "find": "實況文本",
+      "replace": "原況文字",
+      "when": "Live Text"
+    },
+    {
+      "find": "鎖定螢幕",
+      "replace": "鎖定畫面",
+      "when": "Lock Screen"
+    },
+    {
+      "find": "妙控板",
+      "replace": "巧控板",
+      "when": "Magic Board"
+    },
+    {
+      "find": "妙控鍵盤",
+      "replace": "巧控鍵盤",
+      "when": "Magic Keyboard"
+    },
+    {
+      "find": "妙控滑鼠",
+      "replace": "巧控滑鼠",
+      "when": "Magic Mouse"
+    },
+    {
+      "find": "擬我表情",
+      "replace": "Memoji",
+      "when": "Memoji"
+    },
+    {
+      "find": "資訊",
+      "replace": "訊息",
+      "when": "message"
+    },
+    {
+      "find": "暗夜綠",
+      "replace": "夜幕綠",
+      "when": "Midnight Green"
+    },
+    {
+      "find": "遷移助理",
+      "replace": "系統移轉輔助程式",
+      "when": "Migration Assistant"
+    },
+    {
+      "find": "網路實用工具",
+      "replace": "網路工具程式",
+      "when": "Network Utility"
+    },
+    {
+      "find": "光學影像防抖",
+      "replace": "光學影像穩定",
+      "when": "optical image stabilization"
+    },
+    {
+      "find": "海藍色",
+      "replace": "太平洋藍色",
+      "when": "Pacific Blue"
+    },
+    {
+      "find": "Podcasts",
+      "replace": "Podcast",
+      "when": "Podcast"
+    },
+    {
+      "find": "播客",
+      "replace": "Podcast",
+      "when": "Podcast"
+    },
+    {
+      "find": "人像光效",
+      "replace": "人像光線",
+      "when": "Portrait Lighting"
+    },
+    {
+      "find": "專用代理",
+      "replace": "私密轉送",
+      "when": "Private Relay"
+    },
+    {
+      "find": "速滑",
+      "replace": "快滑",
+      "when": "QuickPath"
+    },
+    {
+      "find": "視網膜高畫質",
+      "replace": "Retina HD",
+      "when": "Retina HD"
+    },
+    {
+      "find": "Safari瀏覽器",
+      "replace": "Safari",
+      "when": "Safari"
+    },
+    {
+      "find": "快捷指令",
+      "replace": "捷徑",
+      "when": "Shortcuts"
+    },
+    {
+      "find": "智慧鍵盤",
+      "replace": "聰穎鍵盤",
+      "when": "Smart Keyboard"
+    },
+    {
+      "find": "鍵盤式智慧雙面夾",
+      "replace": "鍵盤式聰穎雙面夾",
+      "when": "Smart Keyboard Folio"
+    },
+    {
+      "find": "深空灰",
+      "replace": "太空灰",
+      "when": "Space Gray"
+    },
+    {
+      "find": "防濺、抗水、防塵",
+      "replace": "防潑、抗水與防塵",
+      "when": "Splash, Water, and Dust Resistant"
+    },
+    {
+      "find": "分屏瀏覽",
+      "replace": "分割顯示",
+      "when": "Split View"
+    },
+    {
+      "find": "聚焦",
+      "replace": "Spotlight",
+      "when": "Spotlight"
+    },
+    {
+      "find": "舞臺光",
+      "replace": "舞台燈光",
+      "when": "Stage"
+    },
+    {
+      "find": "單色舞臺光",
+      "replace": "舞台燈光黑白",
+      "when": "Stage Mono"
+    },
+    {
+      "find": "便箋",
+      "replace": "便條紙",
+      "when": "Stickies"
+    },
+    {
+      "find": "學生卡",
+      "replace": "Student ID",
+      "when": "Student ID"
+    },
+    {
+      "find": "攝影室燈光",
+      "replace": "攝影棚燈光",
+      "when": "Studio"
+    },
+    {
+      "find": "超視網膜 XDR",
+      "replace": "超 Retina XDR",
+      "when": "Super Retina XDR"
+    },
+    {
+      "find": "長焦",
+      "replace": "望遠",
+      "when": "Telephoto"
+    },
+    {
+      "find": "文本編輯",
+      "replace": "文字編輯",
+      "when": "TextEdit"
+    },
+    {
+      "find": "雷靂",
+      "replace": "Thunderbolt",
+      "when": "Thunderbolt"
+    },
+    {
+      "find": "時間機器",
+      "replace": "時光機",
+      "when": "Time Machine"
+    },
+    {
+      "find": "觸控ID",
+      "replace": "Touch ID",
+      "when": "Touch ID"
+    },
+    {
+      "find": "觸控 ID",
+      "replace": "Touch ID",
+      "when": "Touch ID"
+    },
+    {
+      "find": "原深感",
+      "replace": "原深感測",
+      "when": "TrueDepth"
+    },
+    {
+      "find": "原深感攝像頭",
+      "replace": "原深感測相機",
+      "when": "TrueDepth camera"
+    },
+    {
+      "find": "逐嚮導航",
+      "replace": "轉向導航路線",
+      "when": "Turn-by-Turn"
+    },
+    {
+      "find": "輔助功能",
+      "replace": "輔助使用",
+      "when": "Universal Access"
+    },
+    {
+      "find": "小元件",
+      "replace": "小工具",
+      "when": "widget"
+    },
+    {
+      "find": "蘋果全球開發者大會",
+      "replace": "Apple 全球開發者大會",
+      "when": "WWDC"
+    }
+  ]
+}

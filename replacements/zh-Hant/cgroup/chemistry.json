@@ -1,0 +1,684 @@
+{
+  "name": "化學用語（Wikipedia CGroup/Chemistry）",
+  "description": "改編自中文維基百科 Module:CGroup/Chemistry（revision 92623101），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Chemistry",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "丰度",
+      "replace": "豐度",
+      "when": "abundance"
+    },
+    {
+      "find": "並苯",
+      "replace": "駢苯",
+      "when": "acene"
+    },
+    {
+      "find": "活度係數",
+      "replace": "活性係數",
+      "when": "activity coefficient"
+    },
+    {
+      "find": "活度因子",
+      "replace": "活性因子",
+      "when": "activity factor"
+    },
+    {
+      "find": "氨酸",
+      "replace": "胺酸",
+      "when": "amino acid (suffix)"
+    },
+    {
+      "find": "氨基",
+      "replace": "胺基",
+      "when": "amino group"
+    },
+    {
+      "find": "物質的量",
+      "replace": "物量",
+      "when": "amount of substance"
+    },
+    {
+      "find": "阿倫尼烏斯",
+      "replace": "阿瑞尼士",
+      "when": "Arrhenius"
+    },
+    {
+      "find": "砷甜菜鹼",
+      "replace": "砷酸甜菜鹼",
+      "when": "arsenobetaine"
+    },
+    {
+      "find": "構造原理",
+      "replace": "遞建原理",
+      "when": "aufbau principle"
+    },
+    {
+      "find": "阿伏伽德羅",
+      "replace": "亞佛加厥",
+      "when": "Avogadro"
+    },
+    {
+      "find": "苯並",
+      "replace": "苯駢",
+      "when": "benzo"
+    },
+    {
+      "find": "苯二氮䓬",
+      "replace": "苯二氮平",
+      "when": "benzodiazepine"
+    },
+    {
+      "find": "苄基",
+      "replace": "苯甲基",
+      "when": "benzyl"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "𨨏",
+      "when": "bohrium"
+    },
+    {
+      "find": "彈式量熱器",
+      "replace": "彈卡計",
+      "when": "bomb calorimeter"
+    },
+    {
+      "find": "波義耳",
+      "replace": "波以耳",
+      "when": "Boyle"
+    },
+    {
+      "find": "玻意耳",
+      "replace": "波以耳",
+      "when": "Boyle"
+    },
+    {
+      "find": "CAS號",
+      "replace": "CAS編號",
+      "when": "CAS Registry Number"
+    },
+    {
+      "find": "鏈反應",
+      "replace": "連鎖反應",
+      "when": "chain reaction"
+    },
+    {
+      "find": "鏈式反應",
+      "replace": "連鎖反應",
+      "when": "chain reaction"
+    },
+    {
+      "find": "化學親和勢",
+      "replace": "化學親和力",
+      "when": "chemical affinity"
+    },
+    {
+      "find": "複合物",
+      "replace": "錯合物",
+      "when": "complex compound"
+    },
+    {
+      "find": "絡合物",
+      "replace": "錯合物",
+      "when": "complex compound"
+    },
+    {
+      "find": "配合物",
+      "replace": "錯合物",
+      "when": "complex compound"
+    },
+    {
+      "find": "復離子",
+      "replace": "錯離子",
+      "when": "complex ion"
+    },
+    {
+      "find": "絡離子",
+      "replace": "錯離子",
+      "when": "complex ion"
+    },
+    {
+      "find": "配離子",
+      "replace": "錯離子",
+      "when": "complex ion"
+    },
+    {
+      "find": "排布",
+      "replace": "組態",
+      "when": "configuration"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "鎶",
+      "when": "copernicium"
+    },
+    {
+      "find": "晶體場",
+      "replace": "晶場",
+      "when": "crystal field"
+    },
+    {
+      "find": "居里",
+      "replace": "居禮",
+      "when": "Curie"
+    },
+    {
+      "find": "道爾頓",
+      "replace": "道耳吞",
+      "when": "Dalton"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "鐽",
+      "when": "darmstadtium"
+    },
+    {
+      "find": "離解",
+      "replace": "解離",
+      "when": "dissociation"
+    },
+    {
+      "find": "硝酸甘油炸藥",
+      "replace": "矽藻土炸藥",
+      "when": "dynamite"
+    },
+    {
+      "find": "電負性",
+      "replace": "電負度",
+      "when": "electronegativity"
+    },
+    {
+      "find": "消除反應",
+      "replace": "脫去反應",
+      "when": "elimination reaction"
+    },
+    {
+      "find": "能級",
+      "replace": "能階",
+      "when": "energy level"
+    },
+    {
+      "find": "高鐵酸",
+      "replace": "鐵酸",
+      "when": "ferric acid"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "鈇",
+      "when": "flerovium"
+    },
+    {
+      "find": "官能團",
+      "replace": "官能基",
+      "when": "functional group"
+    },
+    {
+      "find": "蓋-呂薩克",
+      "replace": "給呂薩克",
+      "when": "Gay-Lussac"
+    },
+    {
+      "find": "格銳目",
+      "replace": "格雷姆",
+      "when": "Graham"
+    },
+    {
+      "find": "格里斯",
+      "replace": "革利士",
+      "when": "Griess"
+    },
+    {
+      "find": "滷代烷烴",
+      "replace": "鹵烷",
+      "when": "haloalkane"
+    },
+    {
+      "find": "滷代烷",
+      "replace": "鹵烷",
+      "when": "haloalkane"
+    },
+    {
+      "find": "滷代烯烴",
+      "replace": "鹵烯",
+      "when": "haloalkene"
+    },
+    {
+      "find": "滷代烯",
+      "replace": "鹵烯",
+      "when": "haloalkene"
+    },
+    {
+      "find": "滷代炔烴",
+      "replace": "鹵炔",
+      "when": "haloalkyne"
+    },
+    {
+      "find": "滷代炔",
+      "replace": "鹵炔",
+      "when": "haloalkyne"
+    },
+    {
+      "find": "哈龍",
+      "replace": "海龍",
+      "when": "Halon"
+    },
+    {
+      "find": "並七苯",
+      "replace": "駢七苯",
+      "when": "heptacene"
+    },
+    {
+      "find": "並六苯",
+      "replace": "駢六苯",
+      "when": "hexacene"
+    },
+    {
+      "find": "休克爾",
+      "replace": "休克耳",
+      "when": "Hückel"
+    },
+    {
+      "find": "雜化",
+      "replace": "混成",
+      "when": "hybridization"
+    },
+    {
+      "find": "電離",
+      "replace": "游離",
+      "when": "ionization"
+    },
+    {
+      "find": "電離能",
+      "replace": "游離能",
+      "when": "ionization energy"
+    },
+    {
+      "find": "電離輻射",
+      "replace": "游離輻射",
+      "when": "ionizing radiation"
+    },
+    {
+      "find": "同分異構體",
+      "replace": "同分異構物",
+      "when": "isomer"
+    },
+    {
+      "find": "同質異能躍遷",
+      "replace": "異構物躍遷",
+      "when": "isomeric transition"
+    },
+    {
+      "find": "拉瓦錫",
+      "replace": "拉瓦節",
+      "when": "Lavoisier"
+    },
+    {
+      "find": "勒夏特列",
+      "replace": "勒沙特列",
+      "when": "Le Châtelier"
+    },
+    {
+      "find": "配體",
+      "replace": "配位基",
+      "when": "ligand"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "鉝",
+      "when": "livermorium"
+    },
+    {
+      "find": "麥芽酚",
+      "replace": "麥芽醇",
+      "when": "maltol"
+    },
+    {
+      "find": "基體分離",
+      "replace": "間質隔離",
+      "when": "matrix isolation"
+    },
+    {
+      "find": "介孔二氧化矽",
+      "replace": "中孔洞二氧化矽",
+      "when": "mesoporous silica (silicon dioxide)"
+    },
+    {
+      "find": "介孔氧化矽",
+      "replace": "中孔洞氧化矽",
+      "when": "mesoporous silica (silicon oxide)"
+    },
+    {
+      "find": "摩爾質量",
+      "replace": "莫耳質量",
+      "when": "molar mass"
+    },
+    {
+      "find": "摩爾",
+      "replace": "莫耳",
+      "when": "mole"
+    },
+    {
+      "find": "摩爾分數",
+      "replace": "莫耳分率",
+      "when": "mole fraction"
+    },
+    {
+      "find": "粘康酸",
+      "replace": "黏康酸",
+      "when": "muconic acid"
+    },
+    {
+      "find": "蠅蕈醇",
+      "replace": "蠅蕈素",
+      "when": "muscimol"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "鉨",
+      "when": "nihonium"
+    },
+    {
+      "find": "硝酸甘油",
+      "replace": "硝化甘油",
+      "when": "nitroglycerin"
+    },
+    {
+      "find": "稀有氣體",
+      "replace": "惰性氣體",
+      "when": "noble gas"
+    },
+    {
+      "find": "核同質異能素",
+      "replace": "同核異構物",
+      "when": "nuclear isomer"
+    },
+    {
+      "find": "核磁共振波譜法",
+      "replace": "核磁諧振譜學",
+      "when": "nuclear magnetic resonance spectroscopy"
+    },
+    {
+      "find": "核素",
+      "replace": "核種",
+      "when": "nuclide"
+    },
+    {
+      "find": "光學異構體",
+      "replace": "光學異構物",
+      "when": "optical isomer"
+    },
+    {
+      "find": "軌道",
+      "replace": "軌域",
+      "when": "orbital"
+    },
+    {
+      "find": "並五苯",
+      "replace": "駢五苯",
+      "when": "pentacene"
+    },
+    {
+      "find": "高溴酸",
+      "replace": "過溴酸",
+      "when": "perbromic acid"
+    },
+    {
+      "find": "高氯酸",
+      "replace": "過氯酸",
+      "when": "perchloric acid"
+    },
+    {
+      "find": "高碘酸",
+      "replace": "過碘酸",
+      "when": "periodic acid"
+    },
+    {
+      "find": "珀金",
+      "replace": "柏金",
+      "when": "Perkin"
+    },
+    {
+      "find": "高錳酸",
+      "replace": "過錳酸",
+      "when": "permanganic acid"
+    },
+    {
+      "find": "高錸酸",
+      "replace": "過錸酸",
+      "when": "perrhenic acid"
+    },
+    {
+      "find": "高鎝酸",
+      "replace": "過鎝酸",
+      "when": "pertechnetic acid"
+    },
+    {
+      "find": "高氙酸",
+      "replace": "過氙酸",
+      "when": "perxenic acid"
+    },
+    {
+      "find": "吩嗪",
+      "replace": "啡<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "when": "phenazine"
+    },
+    {
+      "find": "吩噻嗪",
+      "replace": "啡噻<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "when": "phenothiazine"
+    },
+    {
+      "find": "酞嗪",
+      "replace": "呔<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "when": "phthalazine"
+    },
+    {
+      "find": "頻哪醇",
+      "replace": "嚬哪醇",
+      "when": "pinacol"
+    },
+    {
+      "find": "哌嗪",
+      "replace": "哌<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "when": "piperazine"
+    },
+    {
+      "find": "多溴聯苯",
+      "replace": "聚溴聯苯",
+      "when": "polybrominated biphenyl"
+    },
+    {
+      "find": "壓強",
+      "replace": "壓力",
+      "when": "pressure"
+    },
+    {
+      "find": "伯醇",
+      "replace": "一級醇",
+      "when": "primary alcohol"
+    },
+    {
+      "find": "伯胺",
+      "replace": "一級胺",
+      "when": "primary amine"
+    },
+    {
+      "find": "伯碳",
+      "replace": "一級碳",
+      "when": "primary carbon"
+    },
+    {
+      "find": "吡嗪",
+      "replace": "吡<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "when": "pyrazine"
+    },
+    {
+      "find": "噠嗪",
+      "replace": "嗒<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "when": "pyridazine"
+    },
+    {
+      "find": "季銨",
+      "replace": "四級銨",
+      "when": "quaternary ammonium"
+    },
+    {
+      "find": "季碳",
+      "replace": "四級碳",
+      "when": "quaternary carbon"
+    },
+    {
+      "find": "拉烏爾",
+      "replace": "拉午耳",
+      "when": "Raoult"
+    },
+    {
+      "find": "誤差",
+      "replace": "殘留誤差",
+      "when": "residual error"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "錀",
+      "when": "roentgenium"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "鑪",
+      "when": "rutherfordium"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "𨭎",
+      "when": "seaborgium"
+    },
+    {
+      "find": "仲醇",
+      "replace": "二級醇",
+      "when": "secondary alcohol"
+    },
+    {
+      "find": "仲胺",
+      "replace": "二級胺",
+      "when": "secondary amine"
+    },
+    {
+      "find": "仲碳",
+      "replace": "二級碳",
+      "when": "secondary carbon"
+    },
+    {
+      "find": "順序規則",
+      "replace": "序列法則",
+      "when": "sequence rule"
+    },
+    {
+      "find": "谷甾醇",
+      "replace": "穀固醇",
+      "when": "sitosterol"
+    },
+    {
+      "find": "立體異構體",
+      "replace": "立體異構物",
+      "when": "stereoisomer"
+    },
+    {
+      "find": "豆甾醇",
+      "replace": "豆固醇",
+      "when": "stigmasterol"
+    },
+    {
+      "find": "互變異構體",
+      "replace": "互變異構物",
+      "when": "tautomer"
+    },
+    {
+      "find": "2,3,7,8-四氯二苯並對戴奧辛",
+      "replace": "2,3,7,8-四氯雙苯環對戴奧辛",
+      "when": "TCDD"
+    },
+    {
+      "find": "叔丁基",
+      "replace": "三級丁基",
+      "when": "tert-butyl"
+    },
+    {
+      "find": "叔醇",
+      "replace": "三級醇",
+      "when": "tertiary alcohol"
+    },
+    {
+      "find": "叔胺",
+      "replace": "三級胺",
+      "when": "tertiary amine"
+    },
+    {
+      "find": "叔碳",
+      "replace": "三級碳",
+      "when": "tertiary carbon"
+    },
+    {
+      "find": "並四苯",
+      "replace": "駢四苯",
+      "when": "tetracene"
+    },
+    {
+      "find": "噻嗪",
+      "replace": "噻<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "when": "thiazine"
+    },
+    {
+      "find": "烏洛托品",
+      "replace": "優洛托品",
+      "when": "urotropin"
+    },
+    {
+      "find": "表面皿",
+      "replace": "錶玻璃",
+      "when": "watch glass"
+    },
+    {
+      "find": "維蒂希",
+      "replace": "威悌",
+      "when": "Wittig"
+    },
+    {
+      "find": "黃蛋白反應",
+      "replace": "薑黃反應",
+      "when": "xanthoproteic reaction"
+    },
+    {
+      "find": "<span class=\"inline-unihan\" style=\"border-bottom: 1px dotted",
+      "replace": "偶極體",
+      "when": "ylide"
+    },
+    {
+      "find": "鎓內鹽",
+      "replace": "偶極體",
+      "when": "ylide"
+    },
+    {
+      "find": "查依採夫",
+      "replace": "柴瑟夫",
+      "when": "Zaitsev"
+    },
+    {
+      "find": "蓋斯",
+      "replace": "赫士",
+      "when": "Гесс(Hess)"
+    },
+    {
+      "find": "馬爾科夫尼科夫",
+      "replace": "馬可尼可夫",
+      "when": "Марко́вников(Markovnikov)"
+    },
+    {
+      "find": "門捷列夫",
+      "replace": "門得列夫",
+      "when": "Менделе́ев(Mendeleev)"
+    }
+  ]
+}

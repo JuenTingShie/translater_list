@@ -1,0 +1,744 @@
+{
+  "name": "醫學用語（Wikipedia CGroup/Medicine）",
+  "description": "改編自中文維基百科 Module:CGroup/Medicine（revision 95603775），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Medicine",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "2009年H1N1流感大流行",
+      "replace": "2009年H1N1新型流感疫情",
+      "when": "2009 H1N1 influenza outbreak"
+    },
+    {
+      "find": "對乙醯胺基酚",
+      "replace": "乙醯胺酚",
+      "when": "acetaminophen"
+    },
+    {
+      "find": "乙醯水楊酸",
+      "replace": "乙醯柳酸",
+      "when": "acetylsalicylic acid"
+    },
+    {
+      "find": "粘連",
+      "replace": "沾黏",
+      "when": "Adhesion"
+    },
+    {
+      "find": "埃姆斯試驗",
+      "replace": "艾美氏試驗",
+      "when": "Ames test"
+    },
+    {
+      "find": "羥氨苄青黴素",
+      "replace": "安默西林",
+      "when": "amoxicillin"
+    },
+    {
+      "find": "阿莫西林",
+      "replace": "安默西林",
+      "when": "amoxicillin"
+    },
+    {
+      "find": "氨苄青黴素",
+      "replace": "安比西林",
+      "when": "ampicillin"
+    },
+    {
+      "find": "安格曼綜合徵",
+      "replace": "安格曼症候群",
+      "when": "Angelman Syndrome"
+    },
+    {
+      "find": "強直性脊柱炎",
+      "replace": "僵直性脊椎炎",
+      "when": "Ankylosing spondylitis"
+    },
+    {
+      "find": "抗炎",
+      "replace": "抗發炎",
+      "when": "anti-inflammatory"
+    },
+    {
+      "find": "抗驚厥",
+      "replace": "抗痙攣",
+      "when": "anticonvulsive"
+    },
+    {
+      "find": "哮喘",
+      "replace": "氣喘",
+      "when": "Asthma"
+    },
+    {
+      "find": "房間隔缺損",
+      "replace": "心房中隔缺損",
+      "when": "atrial septal defect"
+    },
+    {
+      "find": "自身抗體",
+      "replace": "自體抗體",
+      "when": "autoantibody"
+    },
+    {
+      "find": "自身免疫",
+      "replace": "自體免疫",
+      "when": "autoimmune"
+    },
+    {
+      "find": "自動體外除顫器",
+      "replace": "自動體外心臟電擊去顫器",
+      "when": "automated external/electronic defibrillator (AED)"
+    },
+    {
+      "find": "加強針",
+      "replace": "加強劑",
+      "when": "Booster"
+    },
+    {
+      "find": "牛海綿狀腦病",
+      "replace": "牛腦海綿狀病變",
+      "when": "bovine spongiform encephalopathy"
+    },
+    {
+      "find": "剖宮",
+      "replace": "剖腹",
+      "when": "Caesarean section"
+    },
+    {
+      "find": "頭孢噻呋",
+      "replace": "畜福",
+      "when": "ceftiofur"
+    },
+    {
+      "find": "金黴素",
+      "replace": "氯四環黴素",
+      "when": "chlortetracycline"
+    },
+    {
+      "find": "鄰氯青黴素",
+      "replace": "氯噁唑西林",
+      "when": "cloxacillin"
+    },
+    {
+      "find": "黏菌素",
+      "replace": "可利斯汀",
+      "when": "colistin"
+    },
+    {
+      "find": "電腦斷層成像",
+      "replace": "電腦斷層掃描",
+      "when": "computed tomography"
+    },
+    {
+      "find": "先天性風疹綜合徵",
+      "replace": "先天性德國麻疹",
+      "when": "congenital rubella syndrome"
+    },
+    {
+      "find": "2019冠狀病毒疾病",
+      "replace": "2019冠状病毒疾病",
+      "when": "COVID-19"
+    },
+    {
+      "find": "2019冠狀病毒病",
+      "replace": "新冠併發重症",
+      "when": "COVID-19"
+    },
+    {
+      "find": "交叉韌帶",
+      "replace": "十字韌帶",
+      "when": "cruciate ligament"
+    },
+    {
+      "find": "雙氯西林",
+      "replace": "雙氯噁唑西林",
+      "when": "dicloxacillin"
+    },
+    {
+      "find": "二甲硝咪唑",
+      "replace": "待美嘧唑",
+      "when": "dimetridazole"
+    },
+    {
+      "find": "無細胞百白破疫苗",
+      "replace": "白喉、破傷風、非細胞性百日咳混合疫苗",
+      "when": "Diphtheria and tetanus toxoid with acellular pertussis(DTaP)"
+    },
+    {
+      "find": "全細胞百白破疫苗",
+      "replace": "白喉、破傷風、全細胞性百日咳混合疫苗",
+      "when": "Diphtheria and tetanus toxoid with whole cell pertussis vaccine (DTwP)"
+    },
+    {
+      "find": "百白破",
+      "replace": "白喉、破傷風、百日咳",
+      "when": "Diphtheria Tetanus Pertussis vaccine (DTP)"
+    },
+    {
+      "find": "百白破三聯",
+      "replace": "白喉、破傷風、百日咳混合",
+      "when": "Diphtheria Tetanus Pertussis vaccine (DTP)"
+    },
+    {
+      "find": "多拉菌素",
+      "replace": "多滅蟲",
+      "when": "doramectin"
+    },
+    {
+      "find": "強力黴素",
+      "replace": "去氧羥四環黴素",
+      "when": "doxycycline"
+    },
+    {
+      "find": "多西環素",
+      "replace": "去氧羥四環黴素",
+      "when": "doxycycline"
+    },
+    {
+      "find": "脫氧土黴素",
+      "replace": "去氧羥四環黴素",
+      "when": "doxycycline"
+    },
+    {
+      "find": "超聲心動圖",
+      "replace": "超音波心動圖",
+      "when": "echocardiogram"
+    },
+    {
+      "find": "超聲心動描記術",
+      "replace": "超音波心動圖顯像",
+      "when": "echocardiography"
+    },
+    {
+      "find": "內窺鏡",
+      "replace": "內視鏡",
+      "when": "endoscopy"
+    },
+    {
+      "find": "恩諾沙星",
+      "replace": "恩氟奎林羧酸",
+      "when": "enrofloxacin"
+    },
+    {
+      "find": "食管",
+      "replace": "食道",
+      "when": "esophagus"
+    },
+    {
+      "find": "循證",
+      "replace": "實證",
+      "when": "Evidence-based"
+    },
+    {
+      "find": "循證醫學",
+      "replace": "實證醫學",
+      "when": "Evidence-based medicine"
+    },
+    {
+      "find": "循證實踐",
+      "replace": "實證應用",
+      "when": "Evidence-based practice"
+    },
+    {
+      "find": "體外膜氧合",
+      "replace": "葉克膜",
+      "when": "extracorporeal membrane oxygenation"
+    },
+    {
+      "find": "熱性驚厥",
+      "replace": "熱性痙攣",
+      "when": "Febrile seizure"
+    },
+    {
+      "find": "發熱",
+      "replace": "發燒",
+      "when": "fever"
+    },
+    {
+      "find": "氟苯尼考",
+      "replace": "氟甲磺氯黴素",
+      "when": "florfenicol"
+    },
+    {
+      "find": "氟甲碸黴素",
+      "replace": "氟甲磺氯黴素",
+      "when": "florfenicol"
+    },
+    {
+      "find": "氟苯達唑",
+      "replace": "氟苯並嘧唑氨基甲酸",
+      "when": "flubendazole"
+    },
+    {
+      "find": "氟甲喹",
+      "replace": "氟滅菌",
+      "when": "flumequine"
+    },
+    {
+      "find": "呋嗎唑酮",
+      "replace": "富來他頓",
+      "when": "furaltadone"
+    },
+    {
+      "find": "呋喃它酮",
+      "replace": "富來他頓",
+      "when": "furaltadone"
+    },
+    {
+      "find": "痢特靈",
+      "replace": "富來頓",
+      "when": "furazolidone"
+    },
+    {
+      "find": "呋喃唑酮",
+      "replace": "富來頓",
+      "when": "furazolidone"
+    },
+    {
+      "find": "胃食管反流病",
+      "replace": "胃食道逆流",
+      "when": "Gastroesophageal reflux disease"
+    },
+    {
+      "find": "通用名藥物",
+      "replace": "學名藥",
+      "when": "generic drug"
+    },
+    {
+      "find": "生發中心",
+      "replace": "生髮中心",
+      "when": "germinal center"
+    },
+    {
+      "find": "糖原貯積症",
+      "replace": "肝糖儲積症",
+      "when": "glycogen storage disease"
+    },
+    {
+      "find": "格里夫氏症",
+      "replace": "葛瑞夫茲氏病",
+      "when": "Graves disease"
+    },
+    {
+      "find": "甲型H1N1流感",
+      "replace": "H1N1新型流感 zh-hk:人類豬型流感",
+      "when": "H1N1 influenza"
+    },
+    {
+      "find": "心律失常",
+      "replace": "心律不整",
+      "when": "Heart arrhythmia"
+    },
+    {
+      "find": "己型肝炎",
+      "replace": "F型肝炎",
+      "when": "Hepatitis F"
+    },
+    {
+      "find": "庚型肝炎",
+      "replace": "G型肝炎",
+      "when": "Hepatitis G"
+    },
+    {
+      "find": "皰疹",
+      "replace": "疱疹",
+      "when": "herpes"
+    },
+    {
+      "find": "組胺",
+      "replace": "組織胺",
+      "when": "histamine"
+    },
+    {
+      "find": "人類免疫缺陷病毒",
+      "replace": "人類免疫缺乏病毒",
+      "when": "human immunodeficiency virus disease"
+    },
+    {
+      "find": "去活化",
+      "replace": "不活化",
+      "when": "Inactivated"
+    },
+    {
+      "find": "滅活",
+      "replace": "不活化",
+      "when": "Inactivated"
+    },
+    {
+      "find": "炎症",
+      "replace": "發炎",
+      "when": "inflammation"
+    },
+    {
+      "find": "炎症性腸病",
+      "replace": "發炎性腸道疾病",
+      "when": "inflammatory bowel disease"
+    },
+    {
+      "find": "甲型流感",
+      "replace": "A型流感",
+      "when": "Influenza type A"
+    },
+    {
+      "find": "乙型流感",
+      "replace": "B型流感",
+      "when": "Influenza type B"
+    },
+    {
+      "find": "丙型流感",
+      "replace": "C型流感",
+      "when": "Influenza type C"
+    },
+    {
+      "find": "丁型流感",
+      "replace": "D型流感",
+      "when": "Influenza type D"
+    },
+    {
+      "find": "重症監護室",
+      "replace": "加護病房",
+      "when": "intensive care unit (ICU)"
+    },
+    {
+      "find": "伊維菌素",
+      "replace": "愛滅蟲",
+      "when": "ivermectin"
+    },
+    {
+      "find": "強生",
+      "replace": "嬌生",
+      "when": "Johnson & Johnson"
+    },
+    {
+      "find": "卡那黴素",
+      "replace": "康黴素",
+      "when": "kanamycin"
+    },
+    {
+      "find": "酮症酸中毒",
+      "replace": "酮酸血症",
+      "when": "ketoacidosis"
+    },
+    {
+      "find": "拉沙熱",
+      "replace": "拉薩熱",
+      "when": "Lassa fever"
+    },
+    {
+      "find": "導聯",
+      "replace": "導程",
+      "when": "lead"
+    },
+    {
+      "find": "軍團病",
+      "replace": "退伍軍人病",
+      "when": "Legionellosis"
+    },
+    {
+      "find": "減毒活",
+      "replace": "活性減毒",
+      "when": "Live attenuated"
+    },
+    {
+      "find": "減毒活疫苗",
+      "replace": "減毒性疫苗",
+      "when": "Live attenuated vaccines"
+    },
+    {
+      "find": "減毒活病毒",
+      "replace": "減毒性病毒",
+      "when": "Live attenuated virus"
+    },
+    {
+      "find": "大環內酯",
+      "replace": "巨環內酯",
+      "when": "macrolide"
+    },
+    {
+      "find": "瘋牛病",
+      "replace": "狂牛症",
+      "when": "mad cow disease"
+    },
+    {
+      "find": "磁共振成像",
+      "replace": "磁共振造影",
+      "when": "Magnetic resonance imaging"
+    },
+    {
+      "find": "麻腮",
+      "replace": "麻疹腮腺炎",
+      "when": "Measles and mumps vaccine (MM)"
+    },
+    {
+      "find": "麻風疫苗",
+      "replace": "麻疹德國麻疹疫苗",
+      "when": "Measles and rubella vaccine (MR)"
+    },
+    {
+      "find": "麻腮風",
+      "replace": "麻疹腮腺炎德國麻疹",
+      "when": "Measles mumps and rubella vaccine (MMR)"
+    },
+    {
+      "find": "麻腮風三聯",
+      "replace": "麻疹腮腺炎德國麻疹混合",
+      "when": "Measles mumps and rubella vaccine (MMR)"
+    },
+    {
+      "find": "醫學觀察",
+      "replace": "醫療觀察",
+      "when": "medical observation"
+    },
+    {
+      "find": "流腦",
+      "replace": "流行性腦脊髓膜炎",
+      "when": "Menigoccoccal"
+    },
+    {
+      "find": "A群流腦",
+      "replace": "流行性腦脊髓膜炎（A型）",
+      "when": "Menigoccoccal A"
+    },
+    {
+      "find": "C群流腦",
+      "replace": "流行性腦脊髓膜炎（C型）",
+      "when": "Menigoccoccal C"
+    },
+    {
+      "find": "元分析",
+      "replace": "統合分析",
+      "when": "meta-analysis"
+    },
+    {
+      "find": "猴痘",
+      "replace": "M痘",
+      "when": "Mpox"
+    },
+    {
+      "find": "神經症",
+      "replace": "精神官能症",
+      "when": "neurotic disorder"
+    },
+    {
+      "find": "尼帕病毒",
+      "replace": "立百病毒",
+      "when": "Nipah virus"
+    },
+    {
+      "find": "非甾體抗炎藥",
+      "replace": "非類固醇抗炎藥",
+      "when": "NSAID"
+    },
+    {
+      "find": "護士",
+      "replace": "護理師",
+      "when": "nurse"
+    },
+    {
+      "find": "作業治療",
+      "replace": "職能治療",
+      "when": "occupational therapy"
+    },
+    {
+      "find": "到院前心肺功能停止",
+      "replace": "院外心跳停止",
+      "when": "Out-of-hospital cardiac arrest"
+    },
+    {
+      "find": "必理通",
+      "replace": "普拿疼",
+      "when": "Panadol"
+    },
+    {
+      "find": "巴氏消毒法",
+      "replace": "巴斯德消毒法",
+      "when": "Pasteurisation / pasteurization"
+    },
+    {
+      "find": "巴氏殺菌法",
+      "replace": "巴斯德殺菌法",
+      "when": "Pasteurisation / pasteurization"
+    },
+    {
+      "find": "巴氏滅菌法",
+      "replace": "巴斯德滅菌法",
+      "when": "Pasteurisation / pasteurization"
+    },
+    {
+      "find": "康復醫學",
+      "replace": "復健醫學",
+      "when": "physiatry"
+    },
+    {
+      "find": "哌嗪",
+      "replace": "匹配拉淨",
+      "when": "piperazine"
+    },
+    {
+      "find": "脊髓灰質炎",
+      "replace": "小兒麻痺症",
+      "when": "poliomyelitis"
+    },
+    {
+      "find": "潑尼松龍",
+      "replace": "培尼皮質醇",
+      "when": "prednisolone"
+    },
+    {
+      "find": "伯氨喹",
+      "replace": "普來馬奎寧",
+      "when": "primaquine"
+    },
+    {
+      "find": "補佳樂",
+      "replace": "普女榮",
+      "when": "Progynova"
+    },
+    {
+      "find": "偽狂犬病",
+      "replace": "假性狂犬病",
+      "when": "pseudorabies"
+    },
+    {
+      "find": "放射技師",
+      "replace": "醫事放射師",
+      "when": "radiographer"
+    },
+    {
+      "find": "利他林",
+      "replace": "利他能",
+      "when": "Ritalin"
+    },
+    {
+      "find": "風疹疫苗",
+      "replace": "德國麻疹疫苗",
+      "when": "rubella vaccine"
+    },
+    {
+      "find": "嚴重急性呼吸綜合徵",
+      "replace": "嚴重急性呼吸道症候群",
+      "when": "SARS"
+    },
+    {
+      "find": "沙士",
+      "replace": "SARS",
+      "when": "SARS"
+    },
+    {
+      "find": "非典",
+      "replace": "SARS",
+      "when": "SARS"
+    },
+    {
+      "find": "沙斯",
+      "replace": "SARS",
+      "when": "SARS"
+    },
+    {
+      "find": "嚴重急性呼吸綜合徵冠狀病毒2",
+      "replace": "嚴重急性呼吸道症候群冠狀病毒2型",
+      "when": "SARS-CoV-2"
+    },
+    {
+      "find": "嚴重急性呼吸系統綜合徵冠狀病毒2",
+      "replace": "嚴重急性呼吸道症候群冠狀病毒2型",
+      "when": "SARS-CoV-2"
+    },
+    {
+      "find": "精神分裂症",
+      "replace": "思覺失調症",
+      "when": "schizophrenia"
+    },
+    {
+      "find": "伴性遺傳",
+      "replace": "性聯遺傳",
+      "when": "Sex linkage"
+    },
+    {
+      "find": "大觀黴素",
+      "replace": "奇黴素",
+      "when": "spectinomycin"
+    },
+    {
+      "find": "綜合徵",
+      "replace": "症候群",
+      "when": "Syndrome"
+    },
+    {
+      "find": "系統脫敏",
+      "replace": "系統減敏感",
+      "when": "Systematic desensitization"
+    },
+    {
+      "find": "系統綜述",
+      "replace": "系統性回顧",
+      "when": "systematic review"
+    },
+    {
+      "find": "白破疫苗",
+      "replace": "白喉破傷風混合疫苗",
+      "when": "Tetanus and diphtheria toxoid childrens dose (DT)"
+    },
+    {
+      "find": "四咪唑",
+      "replace": "左右四美素",
+      "when": "tetramisole"
+    },
+    {
+      "find": "柳葉刀",
+      "replace": "刺胳針",
+      "when": "The Lancet"
+    },
+    {
+      "find": "泰妙菌素",
+      "replace": "泰妙素",
+      "when": "tiamulin"
+    },
+    {
+      "find": "替米考星",
+      "replace": "氨基泰黴素",
+      "when": "tilmicosin"
+    },
+    {
+      "find": "跨性別激素療法",
+      "replace": "跨性別荷爾蒙治療",
+      "when": "Transgender hormone therapy"
+    },
+    {
+      "find": "結合疫苗",
+      "replace": "混合疫苗",
+      "when": "triple vaccine"
+    },
+    {
+      "find": "泰樂菌素",
+      "replace": "泰黴素",
+      "when": "tylosin"
+    },
+    {
+      "find": "1型糖尿病",
+      "replace": "第1型糖尿病",
+      "when": "Type 1 diabetes mellitus"
+    },
+    {
+      "find": "2型糖尿病",
+      "replace": "第2型糖尿病",
+      "when": "Type 2 diabetes mellitus"
+    },
+    {
+      "find": "室間隔缺損",
+      "replace": "心室中隔缺損",
+      "when": "ventricular septal defect"
+    },
+    {
+      "find": "髒層",
+      "replace": "臟層",
+      "when": "visceral layer"
+    },
+    {
+      "find": "寨卡病毒",
+      "replace": "茲卡病毒",
+      "when": "Zika virus"
+    }
+  ]
+}

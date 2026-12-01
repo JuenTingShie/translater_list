@@ -1,0 +1,329 @@
+{
+  "name": "通信用語（Wikipedia CGroup/Communication）",
+  "description": "改編自中文維基百科 Module:CGroup/Communication（revision 92155024），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Communication",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "幅度",
+      "replace": "振幅",
+      "when": "amplitude"
+    },
+    {
+      "find": "模擬",
+      "replace": "類比",
+      "when": "Analog"
+    },
+    {
+      "find": "模擬廣播",
+      "replace": "類比廣播",
+      "when": "Analog Broadcasting"
+    },
+    {
+      "find": "模擬電視",
+      "replace": "類比電視",
+      "when": "Analog Television"
+    },
+    {
+      "find": "基站",
+      "replace": "基地台",
+      "when": "Base Station"
+    },
+    {
+      "find": "波特",
+      "replace": "鮑",
+      "when": "Baud"
+    },
+    {
+      "find": "波特率",
+      "replace": "鮑率",
+      "when": "Baud rate"
+    },
+    {
+      "find": "位元差錯",
+      "replace": "位元錯誤",
+      "when": "bit error"
+    },
+    {
+      "find": "荷位元速率",
+      "replace": "位元速率",
+      "when": "bitrate"
+    },
+    {
+      "find": "分組碼",
+      "replace": "區塊碼",
+      "when": "block code"
+    },
+    {
+      "find": "線纜",
+      "replace": "纜線",
+      "when": "Cable"
+    },
+    {
+      "find": "來電轉接",
+      "replace": "來電轉駁",
+      "when": "Call forwarding"
+    },
+    {
+      "find": "蜂窩資料",
+      "replace": "蜂巢式資料",
+      "when": "Cellular data"
+    },
+    {
+      "find": "蜂窩網路",
+      "replace": "蜂巢式網路",
+      "when": "Cellular network"
+    },
+    {
+      "find": "通道",
+      "replace": "頻道",
+      "when": "Channel"
+    },
+    {
+      "find": "碼分",
+      "replace": "分碼",
+      "when": "Code division"
+    },
+    {
+      "find": "清晰度",
+      "replace": "解析度",
+      "when": "Definition"
+    },
+    {
+      "find": "數字",
+      "replace": "數位",
+      "when": "Digital"
+    },
+    {
+      "find": "數字廣播",
+      "replace": "數位廣播",
+      "when": "Digital Broadcasting"
+    },
+    {
+      "find": "數字電視",
+      "replace": "數位電視",
+      "when": "Digital Television"
+    },
+    {
+      "find": "數字地面電視",
+      "replace": "無線數位電視",
+      "when": "Digital Terrestrial Television"
+    },
+    {
+      "find": "地面數字電視",
+      "replace": "數位無線電視",
+      "when": "Digital Terrestrial Television"
+    },
+    {
+      "find": "無線數字電視",
+      "replace": "數位無線電視",
+      "when": "Digital Terrestrial Television"
+    },
+    {
+      "find": "增量調變",
+      "replace": "差量調變",
+      "when": "DM"
+    },
+    {
+      "find": "差分脈衝編碼調變",
+      "replace": "脈波差量編碼調變",
+      "when": "DPCM"
+    },
+    {
+      "find": "手持地面無線",
+      "replace": "手持式數位視訊廣播",
+      "when": "DVB-H"
+    },
+    {
+      "find": "糾錯碼",
+      "replace": "錯誤更正碼",
+      "when": "error correcting code"
+    },
+    {
+      "find": "檢錯碼",
+      "replace": "偵錯碼",
+      "when": "error detecting code"
+    },
+    {
+      "find": "差錯檢測碼",
+      "replace": "誤差檢測碼",
+      "when": "error detecting code"
+    },
+    {
+      "find": "前向糾錯",
+      "replace": "前向錯誤更正",
+      "when": "forward error correction"
+    },
+    {
+      "find": "頻分",
+      "replace": "分頻",
+      "when": "Frequency division"
+    },
+    {
+      "find": "高畫質",
+      "replace": "1080P",
+      "when": "Full High definition/Full HD"
+    },
+    {
+      "find": "通用分組無線服務",
+      "replace": "通用封包無線服務",
+      "when": "GPRS"
+    },
+    {
+      "find": "高保真",
+      "replace": "高傳真",
+      "when": "high fidelity (Hi-Fi)"
+    },
+    {
+      "find": "整合數字增強網路",
+      "replace": "整合數位強化網路",
+      "when": "iDEN"
+    },
+    {
+      "find": "固定電話",
+      "replace": "固網電信",
+      "when": "Landline"
+    },
+    {
+      "find": "洩漏電纜",
+      "replace": "洩波電纜",
+      "when": "Leakage cable"
+    },
+    {
+      "find": "低保真",
+      "replace": "低傳真",
+      "when": "low-fidelity (Lo-Fi)"
+    },
+    {
+      "find": "媒質",
+      "replace": "媒介",
+      "when": "Medium"
+    },
+    {
+      "find": "介質",
+      "replace": "媒介",
+      "when": "Medium"
+    },
+    {
+      "find": "噪聲",
+      "replace": "雜訊",
+      "when": "Noise"
+    },
+    {
+      "find": "p-n結",
+      "replace": "p-n接面",
+      "when": "p-n junction"
+    },
+    {
+      "find": "P-n結",
+      "replace": "P-n接面",
+      "when": "P-n junction"
+    },
+    {
+      "find": "P-N結",
+      "replace": "P-N接面",
+      "when": "P-N junction"
+    },
+    {
+      "find": "分組",
+      "replace": "封包",
+      "when": "Packet"
+    },
+    {
+      "find": "完備碼",
+      "replace": "完整碼",
+      "when": "perfect code"
+    },
+    {
+      "find": "pn結",
+      "replace": "pn接面",
+      "when": "pn junction"
+    },
+    {
+      "find": "Pn結",
+      "replace": "Pn接面",
+      "when": "Pn junction"
+    },
+    {
+      "find": "移相鍵控",
+      "replace": "相位移鍵",
+      "when": "PSK"
+    },
+    {
+      "find": "脈衝",
+      "replace": "脈波",
+      "when": "Pulse"
+    },
+    {
+      "find": "服務套餐",
+      "replace": "服務專案",
+      "when": "Service plan"
+    },
+    {
+      "find": "機頂盒",
+      "replace": "機上盒",
+      "when": "Set-top box"
+    },
+    {
+      "find": "訊雜比",
+      "replace": "訊號雜訊比",
+      "when": "Signal-to-noise ratio"
+    },
+    {
+      "find": "七號信令系統",
+      "replace": "第七號發信系統",
+      "when": "Signaling System Number 7"
+    },
+    {
+      "find": "時隙",
+      "replace": "時槽",
+      "when": "Slot"
+    },
+    {
+      "find": "擴頻",
+      "replace": "展頻",
+      "when": "spread-spectrum"
+    },
+    {
+      "find": "擴譜",
+      "replace": "展譜",
+      "when": "spread-spectrum"
+    },
+    {
+      "find": "標清",
+      "replace": "標準畫質",
+      "when": "Standard definition"
+    },
+    {
+      "find": "電影片道",
+      "replace": "電視頻道",
+      "when": "Television channel"
+    },
+    {
+      "find": "地面電視",
+      "replace": "無線電視",
+      "when": "terrestrial television"
+    },
+    {
+      "find": "時分",
+      "replace": "分時",
+      "when": "Time division"
+    },
+    {
+      "find": "USB數字電視棒",
+      "replace": "USB數位電視棒",
+      "when": "USB Digital TV tuner"
+    },
+    {
+      "find": "殘餘邊帶",
+      "replace": "殘邊帶",
+      "when": "vestigial sideband"
+    },
+    {
+      "find": "影片",
+      "replace": "視訊",
+      "when": "Video"
+    }
+  ]
+}

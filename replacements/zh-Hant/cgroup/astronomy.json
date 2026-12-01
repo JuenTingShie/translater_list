@@ -1,0 +1,499 @@
+{
+  "name": "天文用語（Wikipedia CGroup/Astronomy）",
+  "description": "改編自中文維基百科 Module:CGroup/Astronomy（revision 95687512），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Astronomy",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "德雷伯",
+      "replace": "杜雷伯",
+      "when": "(Henry) Draper (Catalogue)"
+    },
+    {
+      "find": "阿莫爾",
+      "replace": "阿冥爾",
+      "when": "1221 Amor"
+    },
+    {
+      "find": "阿貝爾星系團表",
+      "replace": "艾伯耳星系團表",
+      "when": "Abell catalogue"
+    },
+    {
+      "find": "阿貝爾富度",
+      "replace": "艾伯耳豐級",
+      "when": "Abell richness class"
+    },
+    {
+      "find": "丰度",
+      "replace": "豐度",
+      "when": "abundance"
+    },
+    {
+      "find": "活動星系核",
+      "replace": "活躍星系核",
+      "when": "Active galactic nucleus"
+    },
+    {
+      "find": "活動星系",
+      "replace": "活躍星系",
+      "when": "Active galaxy"
+    },
+    {
+      "find": "空氣簇射",
+      "replace": "空氣射叢",
+      "when": "Air shower"
+    },
+    {
+      "find": "艾裡斑",
+      "replace": "艾瑞盤",
+      "when": "Airy disk"
+    },
+    {
+      "find": "阿爾文速率",
+      "replace": "亞耳芬速率",
+      "when": "Alfven speed"
+    },
+    {
+      "find": "大陵型雙星",
+      "replace": "大陵食雙星",
+      "when": "Algol system"
+    },
+    {
+      "find": "阿連德隕星",
+      "replace": "阿顏德隕石",
+      "when": "Allende meteorite"
+    },
+    {
+      "find": "仙女流星群",
+      "replace": "仙女座流星雨",
+      "when": "Andromedids"
+    },
+    {
+      "find": "阿波羅型小行星",
+      "replace": "阿波羅族小行星",
+      "when": "Apollo asteroid"
+    },
+    {
+      "find": "阿普頓層",
+      "replace": "阿卜吞層",
+      "when": "Appleton layer"
+    },
+    {
+      "find": "寶瓶流星群",
+      "replace": "寶瓶座流星雨",
+      "when": "Aquarids"
+    },
+    {
+      "find": "寶瓶宮",
+      "replace": "水瓶宮",
+      "when": "Aquarius"
+    },
+    {
+      "find": "白羊宮",
+      "replace": "牡羊宮",
+      "when": "Aries"
+    },
+    {
+      "find": "義大利航天局",
+      "replace": "義大利太空總署",
+      "when": "ASI"
+    },
+    {
+      "find": "俄歇",
+      "replace": "奧杰",
+      "when": "Auger"
+    },
+    {
+      "find": "巴俾涅",
+      "replace": "巴比內",
+      "when": "Babinet, Jacques"
+    },
+    {
+      "find": "巴耳末",
+      "replace": "巴耳麥",
+      "when": "Balmer"
+    },
+    {
+      "find": "巴涅特",
+      "replace": "巴內特",
+      "when": "Barnett, S. J."
+    },
+    {
+      "find": "伯努利機率",
+      "replace": "白努利機率",
+      "when": "Bernoulli probability"
+    },
+    {
+      "find": "貝塞爾",
+      "replace": "白塞耳",
+      "when": "Bessel, Friedrich"
+    },
+    {
+      "find": "貝塞爾根數",
+      "replace": "白塞耳根數",
+      "when": "Besselian elements"
+    },
+    {
+      "find": "波得",
+      "replace": "波德",
+      "when": "Bode, Johann Elert"
+    },
+    {
+      "find": "波得定則",
+      "replace": "波德定律",
+      "when": "Bode&#x0027;s law"
+    },
+    {
+      "find": "玻爾磁子",
+      "replace": "波耳磁元",
+      "when": "Bohr magneton"
+    },
+    {
+      "find": "博克球狀體",
+      "replace": "包克雲球",
+      "when": "Bok globule"
+    },
+    {
+      "find": "博克",
+      "replace": "包克",
+      "when": "Bok, Bart"
+    },
+    {
+      "find": "玻爾茲曼常量",
+      "replace": "波茲曼常數",
+      "when": "Boltzmann constant"
+    },
+    {
+      "find": "玻爾茲曼",
+      "replace": "波茲曼",
+      "when": "Boltzmann, Ludwig"
+    },
+    {
+      "find": "波恩星表",
+      "replace": "波昂星表",
+      "when": "Bonner Durchmusterung"
+    },
+    {
+      "find": "玻恩近似",
+      "replace": "波恩近似法",
+      "when": "Born approximation"
+    },
+    {
+      "find": "玻恩-奧本海默近似",
+      "replace": "波恩-歐本海默近似法",
+      "when": "Born-Oppenheimer approximation"
+    },
+    {
+      "find": "博文熒光機制",
+      "replace": "波文螢光機制",
+      "when": "Bowen fluorescence mechanism"
+    },
+    {
+      "find": "布拉開線系",
+      "replace": "布拉克系",
+      "when": "Brackett series"
+    },
+    {
+      "find": "布蘭斯-迪克",
+      "replace": "卜然斯-狄基",
+      "when": "Brans-Dicke (theory)"
+    },
+    {
+      "find": "布賴特-維格納",
+      "replace": "布萊特-維格納",
+      "when": "Breit-Wigner"
+    },
+    {
+      "find": "褐矮星",
+      "replace": "棕矮星",
+      "when": "Brown dwarf"
+    },
+    {
+      "find": "卡里斯托",
+      "replace": "卡利斯多",
+      "when": "Callisto"
+    },
+    {
+      "find": "卡納維拉爾",
+      "replace": "卡納維爾",
+      "when": "Canaveral, (Cape)"
+    },
+    {
+      "find": "卡戎",
+      "replace": "凱倫",
+      "when": "Charon"
+    },
+    {
+      "find": "經典柯伊伯帶天體",
+      "replace": "傳統古柏帶天體",
+      "when": "Cubewano"
+    },
+    {
+      "find": "深空1號",
+      "replace": "深空一號",
+      "when": "Deep Space 1"
+    },
+    {
+      "find": "歐洲空間局",
+      "replace": "歐洲太空總署",
+      "when": "ESA"
+    },
+    {
+      "find": "歐空局",
+      "replace": "歐洲太空總署",
+      "when": "ESA"
+    },
+    {
+      "find": "弗氏",
+      "replace": "佛氏",
+      "when": "Flamsteed (designation)"
+    },
+    {
+      "find": "弗蘭斯蒂德",
+      "replace": "佛蘭斯蒂德",
+      "when": "Flamsteed (designation)"
+    },
+    {
+      "find": "蓋尼米得",
+      "replace": "甘尼米德",
+      "when": "Ganymede"
+    },
+    {
+      "find": "加尼美得",
+      "replace": "甘尼米德",
+      "when": "Ganymede"
+    },
+    {
+      "find": "氣態巨行星",
+      "replace": "氣體巨行星",
+      "when": "Gas Giant"
+    },
+    {
+      "find": "格利澤",
+      "replace": "葛利斯",
+      "when": "Gliese"
+    },
+    {
+      "find": "赫歇爾",
+      "replace": "赫雪爾",
+      "when": "Herschel"
+    },
+    {
+      "find": "赫歇爾空間天文臺",
+      "replace": "赫雪爾太空望遠鏡",
+      "when": "Herschel Space Observatory"
+    },
+    {
+      "find": "哈勃",
+      "replace": "哈伯",
+      "when": "Hubble"
+    },
+    {
+      "find": "哈勃空間望遠鏡",
+      "replace": "哈伯太空望遠鏡",
+      "when": "Hubble S.T."
+    },
+    {
+      "find": "冰幔",
+      "replace": "冰函",
+      "when": "ice mantle"
+    },
+    {
+      "find": "紅外天文衛星",
+      "replace": "紅外線天文衛星",
+      "when": "Infrared Astronomical Satellite"
+    },
+    {
+      "find": "艾奧",
+      "replace": "埃歐",
+      "when": "Io"
+    },
+    {
+      "find": "開爾文-亥姆霍茲收縮",
+      "replace": "克赫收縮",
+      "when": "Kelvin–Helmholtz contraction"
+    },
+    {
+      "find": "開爾文-亥姆霍茲機制",
+      "replace": "克赫歷程",
+      "when": "Kelvin–Helmholtz mechanism"
+    },
+    {
+      "find": "開普勒",
+      "replace": "克卜勒",
+      "when": "Kepler"
+    },
+    {
+      "find": "刻卜勒",
+      "replace": "克卜勒",
+      "when": "Kepler"
+    },
+    {
+      "find": "柯伊伯",
+      "replace": "古柏",
+      "when": "Kuiper"
+    },
+    {
+      "find": "柯伊伯帶",
+      "replace": "古柏帶",
+      "when": "Kuiper belt"
+    },
+    {
+      "find": "近地軌道",
+      "replace": "低軌道",
+      "when": "Low Earth orbit"
+    },
+    {
+      "find": "地幔",
+      "replace": "地函",
+      "when": "Mantle"
+    },
+    {
+      "find": "馬卡良",
+      "replace": "馬克仁",
+      "when": "Markarian (galaxies)"
+    },
+    {
+      "find": "火星探測器",
+      "replace": "火星探測車",
+      "when": "Mars rover"
+    },
+    {
+      "find": "梅西耶",
+      "replace": "梅西爾",
+      "when": "Messier"
+    },
+    {
+      "find": "流星群",
+      "replace": "流星雨",
+      "when": "meteoric swarm"
+    },
+    {
+      "find": "美國國家航空航天局",
+      "replace": "美國國家航空暨太空總署",
+      "when": "NASA"
+    },
+    {
+      "find": "美國宇航局",
+      "replace": "美國太空總署",
+      "when": "NASA"
+    },
+    {
+      "find": "美國航天局",
+      "replace": "美國太空總署",
+      "when": "NASA"
+    },
+    {
+      "find": "新地平線號",
+      "replace": "新視野號",
+      "when": "New Horizons"
+    },
+    {
+      "find": "奧爾特雲",
+      "replace": "歐特雲",
+      "when": "Oort cloud"
+    },
+    {
+      "find": "機遇號",
+      "replace": "機會號",
+      "when": "Opportunity rover"
+    },
+    {
+      "find": "先驅者",
+      "replace": "先鋒",
+      "when": "Pioneer"
+    },
+    {
+      "find": "行星分化",
+      "replace": "行星分異",
+      "when": "Planetary differentiation"
+    },
+    {
+      "find": "等離子體",
+      "replace": "電漿",
+      "when": "Plasma"
+    },
+    {
+      "find": "等離子體團",
+      "replace": "電漿粒團",
+      "when": "Plasmoid"
+    },
+    {
+      "find": "類冥天體",
+      "replace": "類冥矮行星",
+      "when": "plutoid"
+    },
+    {
+      "find": "相對論性噴射",
+      "replace": "相對論性噴流",
+      "when": "Relativistic jet"
+    },
+    {
+      "find": "羅曼空間望遠鏡",
+      "replace": "羅曼太空望遠鏡",
+      "when": "Roman Space Telescope"
+    },
+    {
+      "find": "人馬宮",
+      "replace": "射手宮",
+      "when": "Sagittarius"
+    },
+    {
+      "find": "賽弗特",
+      "replace": "西佛",
+      "when": "Seyfert (galaxies)"
+    },
+    {
+      "find": "激波",
+      "replace": "震波",
+      "when": "Shock wave"
+    },
+    {
+      "find": "斯隆數字化巡天",
+      "replace": "史隆數位巡天",
+      "when": "Sloan Digital Sky Survey"
+    },
+    {
+      "find": "空間天文臺",
+      "replace": "太空望遠鏡",
+      "when": "Space Observatory"
+    },
+    {
+      "find": "空間探測器",
+      "replace": "太空探測器",
+      "when": "Space probe"
+    },
+    {
+      "find": "空間望遠鏡",
+      "replace": "太空望遠鏡",
+      "when": "Space Telescope"
+    },
+    {
+      "find": "航天器",
+      "replace": "太空飛行器",
+      "when": "Spacecraft"
+    },
+    {
+      "find": "斯皮策空間望遠鏡",
+      "replace": "史匹哲太空望遠鏡",
+      "when": "Spitzer Space Telescope"
+    },
+    {
+      "find": "特大質量黑洞",
+      "replace": "超大質量黑洞",
+      "when": "Supermassive black hole"
+    },
+    {
+      "find": "室女宮",
+      "replace": "處女宮",
+      "when": "Virgo"
+    },
+    {
+      "find": "旅行者",
+      "replace": "航海家",
+      "when": "Voyager (program)"
+    }
+  ]
+}

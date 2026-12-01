@@ -1,0 +1,454 @@
+{
+  "name": "Windows 與微軟用語（Wikipedia CGroup/Windows）",
+  "description": "改編自中文維基百科 Module:CGroup/Windows（revision 94971043），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Windows",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "操作中心",
+      "replace": "重要訊息中心",
+      "when": "Action Center"
+    },
+    {
+      "find": "活動目錄",
+      "replace": "Active Directory",
+      "when": "Active Directory"
+    },
+    {
+      "find": "應用",
+      "replace": "套用",
+      "when": "apply"
+    },
+    {
+      "find": "公文包",
+      "replace": "公事包",
+      "when": "briefcase"
+    },
+    {
+      "find": "計算器",
+      "replace": "小算盤",
+      "when": "Calculator"
+    },
+    {
+      "find": "日曆",
+      "replace": "行事曆",
+      "when": "Calendar"
+    },
+    {
+      "find": "字元對映表",
+      "replace": "字元對應表",
+      "when": "Character Map"
+    },
+    {
+      "find": "命令欄",
+      "replace": "命令列",
+      "when": "Command Bar"
+    },
+    {
+      "find": "命令提示符",
+      "replace": "命令提示字元",
+      "when": "Command Prompt"
+    },
+    {
+      "find": "控制面板",
+      "replace": "控制台",
+      "when": "Control Panel"
+    },
+    {
+      "find": "資料執行保護",
+      "replace": "資料執行防止",
+      "when": "Data Execution Prevention"
+    },
+    {
+      "find": "裝置管理器",
+      "replace": "裝置管理員",
+      "when": "Device Manager"
+    },
+    {
+      "find": "Device Stage",
+      "replace": "裝置舞台",
+      "when": "Device Stage"
+    },
+    {
+      "find": "磁碟碎片整理程式",
+      "replace": "磁碟重組工具",
+      "when": "Disk Defragmenter"
+    },
+    {
+      "find": "分散式事務協調器",
+      "replace": "分散式交易協調器",
+      "when": "distributed transaction coordinator"
+    },
+    {
+      "find": "貼靠",
+      "replace": "貼齊",
+      "when": "dock"
+    },
+    {
+      "find": "夢幻桌面",
+      "replace": "DreamScene",
+      "when": "DreamScene"
+    },
+    {
+      "find": "DVD Maker",
+      "replace": "DVD 製作程式",
+      "when": "DVD Maker"
+    },
+    {
+      "find": "易用性",
+      "replace": "輕鬆存取",
+      "when": "Ease of Access"
+    },
+    {
+      "find": "輕鬆訪問",
+      "replace": "輕鬆存取",
+      "when": "Easy Access"
+    },
+    {
+      "find": "資源管理器",
+      "replace": "檔案總管",
+      "when": "Explorer"
+    },
+    {
+      "find": "擴充套件支援",
+      "replace": "延伸支援",
+      "when": "Extended Support"
+    },
+    {
+      "find": "收藏夾",
+      "replace": "我的最愛",
+      "when": "Favorites"
+    },
+    {
+      "find": "檔案資源管理器",
+      "replace": "檔案總管",
+      "when": "File Explorer"
+    },
+    {
+      "find": "檔案管理器",
+      "replace": "檔案管理員",
+      "when": "File managers"
+    },
+    {
+      "find": "檔案複製服務",
+      "replace": "檔案複寫服務",
+      "when": "File Replication Service"
+    },
+    {
+      "find": "空當接龍",
+      "replace": "新接龍",
+      "when": "FreeCell"
+    },
+    {
+      "find": "組策略",
+      "replace": "群組原則",
+      "when": "group policy"
+    },
+    {
+      "find": "幫助",
+      "replace": "說明",
+      "when": "Help"
+    },
+    {
+      "find": "家庭普通版",
+      "replace": "家用入門版",
+      "when": "Home Basic"
+    },
+    {
+      "find": "家庭版",
+      "replace": "家用版",
+      "when": "Home Edition"
+    },
+    {
+      "find": "家庭組",
+      "replace": "家用群組",
+      "when": "Home Group"
+    },
+    {
+      "find": "家庭高階版",
+      "replace": "家用進階版",
+      "when": "Home Premium"
+    },
+    {
+      "find": "墨球",
+      "replace": "筆跡球",
+      "when": "InkBall"
+    },
+    {
+      "find": "跳轉列表",
+      "replace": "跳躍清單",
+      "when": "Jump List"
+    },
+    {
+      "find": "核心事務管理器",
+      "replace": "核心交易管理員",
+      "when": "kernel transaction manager"
+    },
+    {
+      "find": "本地",
+      "replace": "本機",
+      "when": "local"
+    },
+    {
+      "find": "選單",
+      "replace": "清單",
+      "when": "Menu"
+    },
+    {
+      "find": "掃雷",
+      "replace": "踩地雷",
+      "when": "Minesweeper"
+    },
+    {
+      "find": "移動中心",
+      "replace": "行動中心",
+      "when": "Mobility Center"
+    },
+    {
+      "find": "顯示器",
+      "replace": "監視器",
+      "when": "Monitor"
+    },
+    {
+      "find": "講述人",
+      "replace": "朗讀程式",
+      "when": "Narrator"
+    },
+    {
+      "find": "資訊和興趣",
+      "replace": "新聞和興趣",
+      "when": "News and Interests"
+    },
+    {
+      "find": "物件連線與嵌入",
+      "replace": "物件連結與嵌入",
+      "when": "OLE"
+    },
+    {
+      "find": "螢幕鍵盤",
+      "replace": "螢幕小鍵盤",
+      "when": "On-Screen Keyboard"
+    },
+    {
+      "find": "畫圖",
+      "replace": "小畫家",
+      "when": "Paint"
+    },
+    {
+      "find": "家長控制",
+      "replace": "家長監護",
+      "when": "Parental Controls"
+    },
+    {
+      "find": "個性化",
+      "replace": "個人化",
+      "when": "Personalize"
+    },
+    {
+      "find": "照片庫",
+      "replace": "相片圖庫",
+      "when": "Photo Gallery"
+    },
+    {
+      "find": "鎖定",
+      "replace": "釘選",
+      "when": "pin"
+    },
+    {
+      "find": "屬性",
+      "replace": "內容",
+      "when": "Preference"
+    },
+    {
+      "find": "程序",
+      "replace": "處理程序",
+      "when": "Process"
+    },
+    {
+      "find": "回收站",
+      "replace": "資源回收筒",
+      "when": "Recycle Bin"
+    },
+    {
+      "find": "區域和語言選項",
+      "replace": "地區及語言選項",
+      "when": "Regional and Language Options"
+    },
+    {
+      "find": "登錄檔編輯器",
+      "replace": "登錄編輯程式",
+      "when": "Registry Tool"
+    },
+    {
+      "find": "已儲存的搜尋",
+      "replace": "儲存的搜尋",
+      "when": "Saved Search"
+    },
+    {
+      "find": "滾動",
+      "replace": "捲動",
+      "when": "scroll"
+    },
+    {
+      "find": "捲軸",
+      "replace": "卷軸",
+      "when": "scrollbar"
+    },
+    {
+      "find": "安全賬戶管理器",
+      "replace": "安全性帳戶管理員",
+      "when": "security account manager"
+    },
+    {
+      "find": "安全中心",
+      "replace": "資訊安全中心",
+      "when": "Security Center"
+    },
+    {
+      "find": "截圖工具",
+      "replace": "剪取工具",
+      "when": "Snipping Tool"
+    },
+    {
+      "find": "紙牌",
+      "replace": "接龍",
+      "when": "Solitaire"
+    },
+    {
+      "find": "揚聲器",
+      "replace": "喇叭",
+      "when": "Speaker"
+    },
+    {
+      "find": "蜘蛛紙牌",
+      "replace": "連環新接龍",
+      "when": "Spider Solitaire"
+    },
+    {
+      "find": "開始選單",
+      "replace": "開始功能表",
+      "when": "Start Menu"
+    },
+    {
+      "find": "入門版",
+      "replace": "簡易版",
+      "when": "Starter Edition"
+    },
+    {
+      "find": "便箋",
+      "replace": "自黏便箋",
+      "when": "Sticky Notes"
+    },
+    {
+      "find": "系統配置",
+      "replace": "系統設定",
+      "when": "System Configuration"
+    },
+    {
+      "find": "系統配置實用程式",
+      "replace": "系統設定公用程式",
+      "when": "System Configuration Utility"
+    },
+    {
+      "find": "系統資源管理器",
+      "replace": "系統資源管理員",
+      "when": "System Resource Manager"
+    },
+    {
+      "find": "計劃任務",
+      "replace": "工作排程器",
+      "when": "Task Scheduler"
+    },
+    {
+      "find": "任務檢視",
+      "replace": "工作檢視",
+      "when": "Task view"
+    },
+    {
+      "find": "模板",
+      "replace": "範本",
+      "when": "template"
+    },
+    {
+      "find": "縮圖",
+      "replace": "預覽縮圖",
+      "when": "Thumbnails"
+    },
+    {
+      "find": "磁貼",
+      "replace": "磚",
+      "when": "tile"
+    },
+    {
+      "find": "工具欄",
+      "replace": "工具列",
+      "when": "toolbar"
+    },
+    {
+      "find": "疑難解答",
+      "replace": "疑難排解",
+      "when": "Troubleshooting"
+    },
+    {
+      "find": "解除安裝",
+      "replace": "移除",
+      "when": "Uninstall"
+    },
+    {
+      "find": "使用者賬戶控制",
+      "replace": "使用者帳戶控制",
+      "when": "User Account Control"
+    },
+    {
+      "find": "顯示卡",
+      "replace": "視訊卡",
+      "when": "VGA"
+    },
+    {
+      "find": "卷影複製",
+      "replace": "磁碟區陰影複製",
+      "when": "Volume Shadow Copy"
+    },
+    {
+      "find": "Windows控制面板",
+      "replace": "Windows控制台",
+      "when": "Windows Control Panel"
+    },
+    {
+      "find": "Windows 控制面板",
+      "replace": "Windows 控制台",
+      "when": "Windows Control Panel"
+    },
+    {
+      "find": "Windows 日記本",
+      "replace": "Windows 筆記本",
+      "when": "Windows Journey"
+    },
+    {
+      "find": "Windows照片檢視器",
+      "replace": "Windows相片檢視器",
+      "when": "Windows Photo Viewer"
+    },
+    {
+      "find": "邊欄",
+      "replace": "資訊看板",
+      "when": "Windows Sidebar"
+    },
+    {
+      "find": "語音識別",
+      "replace": "語音辨識",
+      "when": "Windows Speech Recognition"
+    },
+    {
+      "find": "書寫器",
+      "replace": "小作家",
+      "when": "Windows Write"
+    },
+    {
+      "find": "寫字板",
+      "replace": "WordPad",
+      "when": "WordPad"
+    }
+  ]
+}

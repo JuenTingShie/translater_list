@@ -1,0 +1,1299 @@
+{
+  "name": "經濟與金融用語（Wikipedia CGroup/Economics）",
+  "description": "改編自中文維基百科 Module:CGroup/Economics（revision 95814789），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Economics",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "菲利普斯",
+      "replace": "菲利浦",
+      "when": " William Phillips "
+    },
+    {
+      "find": "抵押貸款支援證券",
+      "replace": "擔保證券",
+      "when": "-backed security"
+    },
+    {
+      "find": "經濟物品",
+      "replace": "經濟財",
+      "when": "経済財"
+    },
+    {
+      "find": "亞當·斯密",
+      "replace": "亞當·史密斯",
+      "when": "Adam Smith"
+    },
+    {
+      "find": "逆向選擇",
+      "replace": "逆選擇",
+      "when": "adverse selection"
+    },
+    {
+      "find": "錨定",
+      "replace": "定錨",
+      "when": "anchoring effect"
+    },
+    {
+      "find": "亞行",
+      "replace": "亞銀",
+      "when": "Asian Development Bank"
+    },
+    {
+      "find": "亞投行",
+      "replace": "亞投銀",
+      "when": "Asian Infrastructure Investment Bank"
+    },
+    {
+      "find": "資產支援證券",
+      "replace": "資產擔保證券",
+      "when": "asset-backed security, ABS"
+    },
+    {
+      "find": "銀行儲備",
+      "replace": "銀行準備",
+      "when": "Bank Reserve"
+    },
+    {
+      "find": "貝葉斯",
+      "replace": "貝氏",
+      "when": "Bayesian"
+    },
+    {
+      "find": "貝葉斯博弈",
+      "replace": "貝氏賽局",
+      "when": "Bayesian game"
+    },
+    {
+      "find": "貝葉斯-納什",
+      "replace": "貝氏納許",
+      "when": "Bayesian-Nash"
+    },
+    {
+      "find": "行為金融學",
+      "replace": "行為財務學",
+      "when": "Behavioral Finance"
+    },
+    {
+      "find": "伯川德",
+      "replace": "柏氏",
+      "when": "Bertrand"
+    },
+    {
+      "find": "巨無霸指數",
+      "replace": "大麥克指數",
+      "when": "Big Mac index"
+    },
+    {
+      "find": "國際清算銀行",
+      "replace": "國際結算銀行",
+      "when": "BIS"
+    },
+    {
+      "find": "玻利瓦爾",
+      "replace": "玻利瓦",
+      "when": "bolívar"
+    },
+    {
+      "find": "商業週期",
+      "replace": "景氣循環",
+      "when": "Business cycle"
+    },
+    {
+      "find": "經濟週期",
+      "replace": "景氣循環",
+      "when": "Business cycle"
+    },
+    {
+      "find": "看漲期權",
+      "replace": "買權",
+      "when": "call"
+    },
+    {
+      "find": "認購期權",
+      "replace": "買權",
+      "when": "call"
+    },
+    {
+      "find": "資本充足率",
+      "replace": "資本適足率",
+      "when": "Capital Adequacy Ratio"
+    },
+    {
+      "find": "資本品",
+      "replace": "資本財",
+      "when": "capital good"
+    },
+    {
+      "find": "中心地",
+      "replace": "中地",
+      "when": "central place"
+    },
+    {
+      "find": "渠道",
+      "replace": "管道",
+      "when": "Channel"
+    },
+    {
+      "find": "俱樂部物品",
+      "replace": "俱樂部財",
+      "when": "club goods"
+    },
+    {
+      "find": "集團物品",
+      "replace": "準公共財",
+      "when": "club goods"
+    },
+    {
+      "find": "集團品",
+      "replace": "準公共財",
+      "when": "club goods"
+    },
+    {
+      "find": "集團商品",
+      "replace": "準公共財",
+      "when": "club goods"
+    },
+    {
+      "find": "俱樂部產品",
+      "replace": "準公共財",
+      "when": "club goods"
+    },
+    {
+      "find": "科斯",
+      "replace": "寇斯",
+      "when": "Coase"
+    },
+    {
+      "find": "認知偏差",
+      "replace": "認知偏誤",
+      "when": "cognitive bias"
+    },
+    {
+      "find": "銷售成本",
+      "replace": "銷貨成本",
+      "when": "COGS"
+    },
+    {
+      "find": "商業地產抵押貸款支援證券",
+      "replace": "商業不動產擔保證券",
+      "when": "Commercial mortgage-backed security, CMBS"
+    },
+    {
+      "find": "大宗商品",
+      "replace": "大宗物資",
+      "when": "commodity"
+    },
+    {
+      "find": "共有物品",
+      "replace": "準私有財",
+      "when": "common-pool resource"
+    },
+    {
+      "find": "互補物品",
+      "replace": "互補品",
+      "when": "complementary good"
+    },
+    {
+      "find": "完全資訊",
+      "replace": "完全訊息",
+      "when": "complete information"
+    },
+    {
+      "find": "居民消費價格指數",
+      "replace": "消費者物價指數",
+      "when": "Consumer Price Index, CPI"
+    },
+    {
+      "find": "合同",
+      "replace": "合約",
+      "when": "Contract"
+    },
+    {
+      "find": "古諾",
+      "replace": "庫諾",
+      "when": "Cournot"
+    },
+    {
+      "find": "信貸配給",
+      "replace": "信用限額",
+      "when": "credit rationing"
+    },
+    {
+      "find": "擠出效應",
+      "replace": "排擠效果",
+      "when": "Crowding Out Effect"
+    },
+    {
+      "find": "排擠效應",
+      "replace": "排擠效果",
+      "when": "Crowding Out Effect"
+    },
+    {
+      "find": "聯絡匯率",
+      "replace": "連繫匯率",
+      "when": "currency board system"
+    },
+    {
+      "find": "貨幣發行局制度",
+      "replace": "連繫匯率制度",
+      "when": "currency board system"
+    },
+    {
+      "find": "貨幣發行局",
+      "replace": "連繫匯率制",
+      "when": "currency board system"
+    },
+    {
+      "find": "日內交易者",
+      "replace": "當沖客",
+      "when": "day trader"
+    },
+    {
+      "find": "日內交易",
+      "replace": "當日沖銷",
+      "when": "day trading"
+    },
+    {
+      "find": "德勤華永",
+      "replace": "勤業眾信",
+      "when": "Deloitte"
+    },
+    {
+      "find": "金融衍生工具",
+      "replace": "衍生性金融商品",
+      "when": "Derivative"
+    },
+    {
+      "find": "金融衍生品",
+      "replace": "衍生性金融商品",
+      "when": "Derivative"
+    },
+    {
+      "find": "發達經濟體",
+      "replace": "已開發經濟體",
+      "when": "Developed  economy"
+    },
+    {
+      "find": "發達國家",
+      "replace": "已開發國家",
+      "when": "Developed country"
+    },
+    {
+      "find": "發展中",
+      "replace": "開發中",
+      "when": "Developing"
+    },
+    {
+      "find": "發展中國家",
+      "replace": "開發中國家",
+      "when": "Developing country"
+    },
+    {
+      "find": "可支配收入",
+      "replace": "可支配所得",
+      "when": "Disposable income"
+    },
+    {
+      "find": "股息",
+      "replace": "股利",
+      "when": "dividend"
+    },
+    {
+      "find": "股息率",
+      "replace": "殖利率",
+      "when": "dividend yield"
+    },
+    {
+      "find": "雙頭壟斷",
+      "replace": "雙占",
+      "when": "duopoly"
+    },
+    {
+      "find": "耐用品",
+      "replace": "耐久財",
+      "when": "Durable good"
+    },
+    {
+      "find": "耐用物品",
+      "replace": "耐久財",
+      "when": "Durable good"
+    },
+    {
+      "find": "久期",
+      "replace": "存續期間",
+      "when": "duration"
+    },
+    {
+      "find": "稅前利潤",
+      "replace": "稅前盈餘",
+      "when": "Earnings before taxes"
+    },
+    {
+      "find": "埃克爾斯",
+      "replace": "埃克斯",
+      "when": "Eccles"
+    },
+    {
+      "find": "經濟增長",
+      "replace": "經濟成長",
+      "when": "Economic growth"
+    },
+    {
+      "find": "效應",
+      "replace": "效果",
+      "when": "effect"
+    },
+    {
+      "find": "有效邊界",
+      "replace": "效率前緣",
+      "when": "Efficient frontier"
+    },
+    {
+      "find": "有效市場假說",
+      "replace": "效率市場假說",
+      "when": "Efficient-market hypothesis"
+    },
+    {
+      "find": "實業家",
+      "replace": "企業家",
+      "when": "Entrepreneur"
+    },
+    {
+      "find": "交易型開放式指數基金",
+      "replace": "指數股票型基金",
+      "when": "exchange-traded funds"
+    },
+    {
+      "find": "聯邦基金",
+      "replace": "聯邦資金",
+      "when": "Federal Funds Rate"
+    },
+    {
+      "find": "聯邦儲備",
+      "replace": "聯邦準備",
+      "when": "Federal Reserve"
+    },
+    {
+      "find": "聯儲",
+      "replace": "聯準",
+      "when": "Federal Reserve"
+    },
+    {
+      "find": "聯邦儲備銀行",
+      "replace": "聯邦準備銀行",
+      "when": "Federal Reserve Bank"
+    },
+    {
+      "find": "聯儲銀行",
+      "replace": "聯準銀行",
+      "when": "Federal Reserve Bank"
+    },
+    {
+      "find": "聯邦儲備委員會",
+      "replace": "聯邦準備理事會",
+      "when": "Federal Reserve Board of Governors"
+    },
+    {
+      "find": "聯儲會",
+      "replace": "聯準會",
+      "when": "Federal Reserve Board of Governors"
+    },
+    {
+      "find": "聯邦儲備區",
+      "replace": "聯邦準備區",
+      "when": "Federal Reserve Districts"
+    },
+    {
+      "find": "儲備區",
+      "replace": "準備區",
+      "when": "Federal Reserve Districts"
+    },
+    {
+      "find": "聯邦儲備系統",
+      "replace": "聯邦準備制度",
+      "when": "Federal Reserve System"
+    },
+    {
+      "find": "製成品",
+      "replace": "最終財",
+      "when": "Final good"
+    },
+    {
+      "find": "財政年度",
+      "replace": "會計年度",
+      "when": "Fiscal Year"
+    },
+    {
+      "find": "費雪效應",
+      "replace": "費雪效果",
+      "when": "Fisher effect"
+    },
+    {
+      "find": "福布斯",
+      "replace": "富比士",
+      "when": "Forbes"
+    },
+    {
+      "find": "外商直接",
+      "replace": "外人直接",
+      "when": "Foreign direct investment"
+    },
+    {
+      "find": "外匯儲備",
+      "replace": "外匯存底",
+      "when": "Foreign exchange reserves"
+    },
+    {
+      "find": "外匯掉期",
+      "replace": "外匯交換",
+      "when": "foreign exchange swap "
+    },
+    {
+      "find": "遠期合約",
+      "replace": "遠期契約",
+      "when": "Forward Contract"
+    },
+    {
+      "find": "免費物品",
+      "replace": "自由財",
+      "when": "Free good"
+    },
+    {
+      "find": "哈耶克",
+      "replace": "海耶克",
+      "when": "Friedrich Hayek"
+    },
+    {
+      "find": "博弈",
+      "replace": "賽局",
+      "when": "game"
+    },
+    {
+      "find": "博弈論",
+      "replace": "賽局理論",
+      "when": "game theory"
+    },
+    {
+      "find": "博弈樹",
+      "replace": "決策樹",
+      "when": "game tree"
+    },
+    {
+      "find": "吉芬",
+      "replace": "季芬",
+      "when": "Giffen"
+    },
+    {
+      "find": "吉芬商品",
+      "replace": "季芬財",
+      "when": "Giffen good"
+    },
+    {
+      "find": "基尼",
+      "replace": "吉尼",
+      "when": "Gini"
+    },
+    {
+      "find": "基尼係數",
+      "replace": "吉尼係數",
+      "when": "Gini coefficient"
+    },
+    {
+      "find": "全球宏觀",
+      "replace": "全球總經",
+      "when": "Global Macro"
+    },
+    {
+      "find": "黃金儲備",
+      "replace": "黃金準備",
+      "when": "Gold reserve"
+    },
+    {
+      "find": "國債券",
+      "replace": "國債",
+      "when": "Government bond"
+    },
+    {
+      "find": "大蕭條",
+      "replace": "經濟大蕭條",
+      "when": "Great Depression"
+    },
+    {
+      "find": "國內生產總值",
+      "replace": "國內生產毛額",
+      "when": "Gross Domestic Product"
+    },
+    {
+      "find": "國民生產總值",
+      "replace": "國民生產毛額",
+      "when": "Gross National Product"
+    },
+    {
+      "find": "毛銷售",
+      "replace": "銷貨總額",
+      "when": "Gross sales"
+    },
+    {
+      "find": "增長",
+      "replace": "成長",
+      "when": "growth"
+    },
+    {
+      "find": "增長率",
+      "replace": "成長率",
+      "when": "growth rate"
+    },
+    {
+      "find": "對沖",
+      "replace": "避險",
+      "when": "Hedge"
+    },
+    {
+      "find": "套期保值",
+      "replace": "避險",
+      "when": "Hedge"
+    },
+    {
+      "find": "對沖基金",
+      "replace": "避險基金",
+      "when": "Hedge Fund"
+    },
+    {
+      "find": "生活用品",
+      "replace": "日用品",
+      "when": "Household goods"
+    },
+    {
+      "find": "收入",
+      "replace": "所得",
+      "when": "income"
+    },
+    {
+      "find": "收入效應",
+      "replace": "所得效果",
+      "when": "income effect"
+    },
+    {
+      "find": "國際貿易術語解釋通則",
+      "replace": "國貿條規",
+      "when": "Incoterms"
+    },
+    {
+      "find": "國際貿易術語",
+      "replace": "國際商業用語",
+      "when": "Incoterms"
+    },
+    {
+      "find": "無差異",
+      "replace": "無異",
+      "when": "Indifference"
+    },
+    {
+      "find": "無差異曲線",
+      "replace": "無異曲線",
+      "when": "Indifference Curve"
+    },
+    {
+      "find": "低檔商品",
+      "replace": "劣等財",
+      "when": "Inferior good"
+    },
+    {
+      "find": "劣等物品",
+      "replace": "劣等財",
+      "when": "Inferior good"
+    },
+    {
+      "find": "通脹",
+      "replace": "通膨",
+      "when": "Inflation"
+    },
+    {
+      "find": "資訊集",
+      "replace": "資訊集合",
+      "when": "information set"
+    },
+    {
+      "find": "首次公開募股",
+      "replace": "首次公開發行",
+      "when": "Initial public offering"
+    },
+    {
+      "find": "利率效應",
+      "replace": "利率效果",
+      "when": "interest effect"
+    },
+    {
+      "find": "息差",
+      "replace": "利差",
+      "when": "Interest Rate Spread"
+    },
+    {
+      "find": "利率掉期",
+      "replace": "利率交換",
+      "when": "Interest Rate Swap"
+    },
+    {
+      "find": "中間商品",
+      "replace": "中間財",
+      "when": "Intermediate goods"
+    },
+    {
+      "find": "中間產品",
+      "replace": "中間財",
+      "when": "Intermediate goods"
+    },
+    {
+      "find": "投行",
+      "replace": "投銀",
+      "when": "Investment Bank"
+    },
+    {
+      "find": "費希爾",
+      "replace": "費雪",
+      "when": "Irving Fisher"
+    },
+    {
+      "find": "費沙",
+      "replace": "費雪",
+      "when": "Irving Fisher"
+    },
+    {
+      "find": "費舍爾",
+      "replace": "費雪",
+      "when": "Irving Fisher"
+    },
+    {
+      "find": "詹森阿爾法",
+      "replace": "詹森α",
+      "when": "Jensens alpha"
+    },
+    {
+      "find": "凱恩斯",
+      "replace": "凱因斯",
+      "when": "Keynes"
+    },
+    {
+      "find": "凱恩斯效應",
+      "replace": "凱因斯效果",
+      "when": "keynes effect"
+    },
+    {
+      "find": "畢馬威",
+      "replace": "安侯建業",
+      "when": "KPMG"
+    },
+    {
+      "find": "克魯格曼",
+      "replace": "克魯曼",
+      "when": "Krugman"
+    },
+    {
+      "find": "需求定律",
+      "replace": "需求法則",
+      "when": "law of demand"
+    },
+    {
+      "find": "最不發達",
+      "replace": "最低度開發",
+      "when": "Least developed"
+    },
+    {
+      "find": "最不發達國家",
+      "replace": "最低度開發國家",
+      "when": "Least developed country"
+    },
+    {
+      "find": "水平",
+      "replace": "水準",
+      "when": "level"
+    },
+    {
+      "find": "長倉",
+      "replace": "做多",
+      "when": "long"
+    },
+    {
+      "find": "長短倉策略",
+      "replace": "多空策略",
+      "when": "Long/Short Strategy"
+    },
+    {
+      "find": "長短倉",
+      "replace": "多空策略",
+      "when": "Long/Short Strategy"
+    },
+    {
+      "find": "洛倫茲",
+      "replace": "羅倫茲",
+      "when": "Lorenz"
+    },
+    {
+      "find": "洛倫茲曲線",
+      "replace": "羅倫茲曲線",
+      "when": "Lorenz curve"
+    },
+    {
+      "find": "宏觀經濟學",
+      "replace": "總體經濟學",
+      "when": "Macroeconomics"
+    },
+    {
+      "find": "宏觀經濟",
+      "replace": "總體經濟",
+      "when": "Macroeconomics"
+    },
+    {
+      "find": "做市商",
+      "replace": "造市者",
+      "when": "market maker"
+    },
+    {
+      "find": "營銷",
+      "replace": "行銷",
+      "when": "marketing"
+    },
+    {
+      "find": "最大化",
+      "replace": "極大化",
+      "when": "maximization"
+    },
+    {
+      "find": "生產資料",
+      "replace": "生產工具",
+      "when": "Means of production"
+    },
+    {
+      "find": "微觀經濟學",
+      "replace": "個體經濟學",
+      "when": "microeconomics"
+    },
+    {
+      "find": "微觀經濟",
+      "replace": "個體經濟",
+      "when": "microeconomics"
+    },
+    {
+      "find": "弗裡德曼",
+      "replace": "傅利曼",
+      "when": "Milton Friedman"
+    },
+    {
+      "find": "最小化",
+      "replace": "極小化",
+      "when": "minimisation"
+    },
+    {
+      "find": "貨幣基數",
+      "replace": "貨幣基底",
+      "when": "Monetary base"
+    },
+    {
+      "find": "壟斷",
+      "replace": "獨占",
+      "when": "Monopoly"
+    },
+    {
+      "find": "獨佔",
+      "replace": "獨占",
+      "when": "Monopoly"
+    },
+    {
+      "find": "賣方壟斷",
+      "replace": "獨占",
+      "when": "Monopoly"
+    },
+    {
+      "find": "賣者壟斷",
+      "replace": "獨占",
+      "when": "Monopoly"
+    },
+    {
+      "find": "賣家壟斷",
+      "replace": "獨占",
+      "when": "Monopoly"
+    },
+    {
+      "find": "買方壟斷",
+      "replace": "獨買",
+      "when": "Monopsony"
+    },
+    {
+      "find": "買者壟斷",
+      "replace": "獨買",
+      "when": "Monopsony"
+    },
+    {
+      "find": "按揭",
+      "replace": "抵押",
+      "when": "Mortgage"
+    },
+    {
+      "find": "投資基金",
+      "replace": "共同基金",
+      "when": "Mutual Fund"
+    },
+    {
+      "find": "納斯達克",
+      "replace": "那斯達克",
+      "when": "Nasdaq"
+    },
+    {
+      "find": "納什",
+      "replace": "納許",
+      "when": "Nash"
+    },
+    {
+      "find": "拿殊",
+      "replace": "納許",
+      "when": "Nash"
+    },
+    {
+      "find": "自然壟斷",
+      "replace": "自然獨占",
+      "when": "Natural Monopoly"
+    },
+    {
+      "find": "淨銷售",
+      "replace": "銷貨淨額",
+      "when": "Net sales"
+    },
+    {
+      "find": "中性商品",
+      "replace": "中性財",
+      "when": "neutral good"
+    },
+    {
+      "find": "名義",
+      "replace": "名目",
+      "when": "Nominal"
+    },
+    {
+      "find": "名義利率",
+      "replace": "名目利率",
+      "when": "Nominal interest rate"
+    },
+    {
+      "find": "名義價格",
+      "replace": "名目價格",
+      "when": "nominal price"
+    },
+    {
+      "find": "業外利潤",
+      "replace": "業外收益",
+      "when": "Non-operating Income"
+    },
+    {
+      "find": "正常物品",
+      "replace": "正常財",
+      "when": "Normal good"
+    },
+    {
+      "find": "北巖銀行",
+      "replace": "北岩銀行",
+      "when": "Northern Rock"
+    },
+    {
+      "find": "經濟合作與發展",
+      "replace": "經濟合作暨發展",
+      "when": "OCED"
+    },
+    {
+      "find": "隔夜指數掉期",
+      "replace": "隔夜指數交換",
+      "when": "OIS"
+    },
+    {
+      "find": "寡頭壟斷",
+      "replace": "寡占",
+      "when": "oligopoly"
+    },
+    {
+      "find": "網上銀行",
+      "replace": "網路銀行",
+      "when": "online banking"
+    },
+    {
+      "find": "經營現金流",
+      "replace": "營運現金流量",
+      "when": "Operating cash flow"
+    },
+    {
+      "find": "營業利潤",
+      "replace": "營業利益",
+      "when": "Operating Income"
+    },
+    {
+      "find": "期權",
+      "replace": "選擇權",
+      "when": "option"
+    },
+    {
+      "find": "所有者權益",
+      "replace": "業主權益",
+      "when": "Ownership equity"
+    },
+    {
+      "find": "帕累托",
+      "replace": "帕雷托",
+      "when": "Pareto"
+    },
+    {
+      "find": "帕累托最優",
+      "replace": "帕雷托最適",
+      "when": "Pareto optimality"
+    },
+    {
+      "find": "帕雷托最優",
+      "replace": "柏拉圖最適",
+      "when": "Pareto optimality"
+    },
+    {
+      "find": "比索",
+      "replace": "披索",
+      "when": "Peso"
+    },
+    {
+      "find": "庇古",
+      "replace": "皮古",
+      "when": "Pigou"
+    },
+    {
+      "find": "庇古效應",
+      "replace": "皮古效果",
+      "when": "Pigou Effect"
+    },
+    {
+      "find": "倉位",
+      "replace": "部位",
+      "when": "position"
+    },
+    {
+      "find": "頭寸",
+      "replace": "部位",
+      "when": "position"
+    },
+    {
+      "find": "優先股",
+      "replace": "特別股",
+      "when": "Preferred stock"
+    },
+    {
+      "find": "溢價",
+      "replace": "溢酬",
+      "when": "Premium"
+    },
+    {
+      "find": "價格歧視",
+      "replace": "差別取價",
+      "when": "price discrimination"
+    },
+    {
+      "find": "價格效應",
+      "replace": "價格效果",
+      "when": "price effect"
+    },
+    {
+      "find": "市淨率",
+      "replace": "股價淨值比",
+      "when": "Price-to-Book Ratio"
+    },
+    {
+      "find": "市盈率",
+      "replace": "本益比",
+      "when": "Price-to-Earning Ratio"
+    },
+    {
+      "find": "市銷率",
+      "replace": "股價營收比",
+      "when": "Price-to-Sales Ratio"
+    },
+    {
+      "find": "普華永道",
+      "replace": "資誠",
+      "when": "PricewaterhouseCoopers"
+    },
+    {
+      "find": "一級交易商",
+      "replace": "初級交易商",
+      "when": "Primary dealer"
+    },
+    {
+      "find": "一級市場",
+      "replace": "初級市場",
+      "when": "Primary market"
+    },
+    {
+      "find": "囚徒困境",
+      "replace": "囚犯困境",
+      "when": "Prisoners Dilemma"
+    },
+    {
+      "find": "私人物品",
+      "replace": "私有財",
+      "when": "private good"
+    },
+    {
+      "find": "生產率",
+      "replace": "生產力",
+      "when": "productivity"
+    },
+    {
+      "find": "稅後利潤",
+      "replace": "稅後淨利",
+      "when": "Profit after tax"
+    },
+    {
+      "find": "公共物品",
+      "replace": "公共財",
+      "when": "public good"
+    },
+    {
+      "find": "看跌期權",
+      "replace": "賣權",
+      "when": "put"
+    },
+    {
+      "find": "認沽期權",
+      "replace": "賣權",
+      "when": "put"
+    },
+    {
+      "find": "準公共物品",
+      "replace": "準公共財",
+      "when": "Quasi-public goods"
+    },
+    {
+      "find": "投資回報率",
+      "replace": "投資報酬率",
+      "when": "Rate of return"
+    },
+    {
+      "find": "淨資產收益率",
+      "replace": "股東權益報酬率",
+      "when": "Rate of Return on Common Stockholders&#x0027; Equity"
+    },
+    {
+      "find": "實際GDP",
+      "replace": "實質GDP",
+      "when": "Real GDP"
+    },
+    {
+      "find": "實際利率",
+      "replace": "實質利率",
+      "when": "Real interest rate"
+    },
+    {
+      "find": "儲備資產",
+      "replace": "準備資產",
+      "when": "Reserve Assets"
+    },
+    {
+      "find": "儲備銀行",
+      "replace": "準備銀行",
+      "when": "Reserve Bank"
+    },
+    {
+      "find": "國際儲備貨幣",
+      "replace": "國際準備貨幣",
+      "when": "Reserve Currency"
+    },
+    {
+      "find": "住宅地產抵押貸款支援證券",
+      "replace": "住宅不動產擔保證券",
+      "when": "Residential mortgage-backed security, RMBS"
+    },
+    {
+      "find": "風險厭惡",
+      "replace": "風險迴避",
+      "when": "risk aversion"
+    },
+    {
+      "find": "競爭性",
+      "replace": "敵對性",
+      "when": "rivalry"
+    },
+    {
+      "find": "銷售收入",
+      "replace": "銷貨收入",
+      "when": "sales revenue"
+    },
+    {
+      "find": "稀缺性",
+      "replace": "稀少性",
+      "when": "scarcity"
+    },
+    {
+      "find": "熊彼特",
+      "replace": "熊彼得",
+      "when": "Schumpeter"
+    },
+    {
+      "find": "二級市場",
+      "replace": "次級市場",
+      "when": "Secondary market"
+    },
+    {
+      "find": "高管",
+      "replace": "高階主管",
+      "when": "senior executive"
+    },
+    {
+      "find": "序貫博弈",
+      "replace": "序列賽局",
+      "when": "sequential game"
+    },
+    {
+      "find": "沽空",
+      "replace": "賣空",
+      "when": "short"
+    },
+    {
+      "find": "短倉",
+      "replace": "賣空",
+      "when": "short"
+    },
+    {
+      "find": "訊號博弈",
+      "replace": "傳訊賽局",
+      "when": "signaling game"
+    },
+    {
+      "find": "斯勒茨基",
+      "replace": "史拉斯基",
+      "when": "Slutsky"
+    },
+    {
+      "find": "斯盧茨基",
+      "replace": "史拉斯基",
+      "when": "Slutsky"
+    },
+    {
+      "find": "史密森",
+      "replace": "史密松寧",
+      "when": "Smithsonian"
+    },
+    {
+      "find": "索洛",
+      "replace": "梭羅",
+      "when": "Solow"
+    },
+    {
+      "find": "南非蘭特",
+      "replace": "南非鍰",
+      "when": "South African Rand"
+    },
+    {
+      "find": "滯脹",
+      "replace": "停滯性通膨",
+      "when": "stagflation"
+    },
+    {
+      "find": "替代效應",
+      "replace": "替代效果",
+      "when": "substitution effect"
+    },
+    {
+      "find": "供應",
+      "replace": "供給",
+      "when": "supply"
+    },
+    {
+      "find": "掉期交易",
+      "replace": "交換交易",
+      "when": "swap "
+    },
+    {
+      "find": "掉期",
+      "replace": "交換",
+      "when": "swap "
+    },
+    {
+      "find": "通論",
+      "replace": "一般理論",
+      "when": "The General Theory of Employment, Interest and Money"
+    },
+    {
+      "find": "就業、利息和貨幣通論",
+      "replace": "就業、利息與貨幣的一般理論",
+      "when": "The General Theory of Employment, Interest and Money"
+    },
+    {
+      "find": "托斯丹·範伯倫",
+      "replace": "托斯丹·韋伯倫",
+      "when": "Thorstein Veblen"
+    },
+    {
+      "find": "轉移支付",
+      "replace": "移轉性支付",
+      "when": "Transfer Payment"
+    },
+    {
+      "find": "通脹保值債券",
+      "replace": "抗通膨債券",
+      "when": "Treasury Inflation Protected Securities"
+    },
+    {
+      "find": "庫存股",
+      "replace": "庫藏股",
+      "when": "Treasury stock"
+    },
+    {
+      "find": "特雷諾",
+      "replace": "崔納",
+      "when": "Treynor"
+    },
+    {
+      "find": "中美貿易戰",
+      "replace": "美中貿易戰",
+      "when": "United States–China trade war"
+    },
+    {
+      "find": "估值",
+      "replace": "估價",
+      "when": "valuation"
+    },
+    {
+      "find": "範伯倫",
+      "replace": "韋伯倫",
+      "when": "Veblen"
+    },
+    {
+      "find": "韋伯倫商品",
+      "replace": "韋伯倫財",
+      "when": "Veblen Good"
+    },
+    {
+      "find": "自動清盤",
+      "replace": "自願清算",
+      "when": "voluntary winding-up"
+    },
+    {
+      "find": "瓦爾拉斯",
+      "replace": "瓦拉斯",
+      "when": "Walras"
+    },
+    {
+      "find": "財富效應",
+      "replace": "財富效果",
+      "when": "wealth effect"
+    },
+    {
+      "find": "世行",
+      "replace": "世銀",
+      "when": "World Bank"
+    },
+    {
+      "find": "日元",
+      "replace": "日圓",
+      "when": "Yen"
+    },
+    {
+      "find": "零息票債券",
+      "replace": "零息債券",
+      "when": "zero coupon bond"
+    }
+  ]
+}

@@ -1,0 +1,304 @@
+{
+  "name": "單位用語（Wikipedia CGroup/Unit）",
+  "description": "改編自中文維基百科 Module:CGroup/Unit（revision 95857811），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Unit",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "埃斯特朗",
+      "replace": "埃斯特稜",
+      "when": "Å"
+    },
+    {
+      "find": "巴波亞",
+      "replace": "巴爾波",
+      "when": "Balboa"
+    },
+    {
+      "find": "貝克勒爾",
+      "replace": "貝克勒",
+      "when": "Bq"
+    },
+    {
+      "find": "國際計量局",
+      "replace": "國際度量衡局",
+      "when": "Bureau international des poids et mesures"
+    },
+    {
+      "find": "坎德拉",
+      "replace": "燭光",
+      "when": "candela"
+    },
+    {
+      "find": "釐米",
+      "replace": "公分",
+      "when": "cm"
+    },
+    {
+      "find": "國際計量委員會",
+      "replace": "國際度量衡委員會",
+      "when": "Comité international des poids et mesures"
+    },
+    {
+      "find": "國際計量大會",
+      "replace": "國際度量衡大會",
+      "when": "Conférence générale des poids et mesures"
+    },
+    {
+      "find": "十米",
+      "replace": "公丈",
+      "when": "dam"
+    },
+    {
+      "find": "分米",
+      "replace": "公寸",
+      "when": "dm"
+    },
+    {
+      "find": "多布拉",
+      "replace": "杜布拉",
+      "when": "Dobra"
+    },
+    {
+      "find": "艾米",
+      "replace": "艾公尺",
+      "when": "Em"
+    },
+    {
+      "find": "英呎",
+      "replace": "英尺",
+      "when": "ft"
+    },
+    {
+      "find": "吉米",
+      "replace": "吉公尺",
+      "when": "Gm"
+    },
+    {
+      "find": "戈登·摩爾",
+      "replace": "高登·摩爾",
+      "when": "Gordon Moore"
+    },
+    {
+      "find": "格令",
+      "replace": "格林",
+      "when": "gr"
+    },
+    {
+      "find": "吉瓦",
+      "replace": "百萬瓩",
+      "when": "GW"
+    },
+    {
+      "find": "戈瑞",
+      "replace": "戈雷",
+      "when": "Gy"
+    },
+    {
+      "find": "百米",
+      "replace": "公引",
+      "when": "hm"
+    },
+    {
+      "find": "格里夫納",
+      "replace": "荷林夫納",
+      "when": "Hryvnia"
+    },
+    {
+      "find": "赫裡夫尼亞",
+      "replace": "格里夫納",
+      "when": "Hryvnia"
+    },
+    {
+      "find": "英吋",
+      "replace": "英寸",
+      "when": "in"
+    },
+    {
+      "find": "開爾文",
+      "replace": "克耳文",
+      "when": "K"
+    },
+    {
+      "find": "開氏",
+      "replace": "克氏",
+      "when": "K"
+    },
+    {
+      "find": "千克",
+      "replace": "公斤",
+      "when": "kg"
+    },
+    {
+      "find": "千米",
+      "replace": "公里",
+      "when": "km"
+    },
+    {
+      "find": "寬扎",
+      "replace": "匡撒",
+      "when": "Kwanza"
+    },
+    {
+      "find": "米/分鐘",
+      "replace": "公尺/分鐘",
+      "when": "m/min"
+    },
+    {
+      "find": "米 / 分鐘",
+      "replace": "公尺 / 分鐘",
+      "when": "m/min"
+    },
+    {
+      "find": "米／分鐘",
+      "replace": "公尺／分鐘",
+      "when": "m/min"
+    },
+    {
+      "find": "米每秒",
+      "replace": "公尺每秒",
+      "when": "m/s"
+    },
+    {
+      "find": "米/秒",
+      "replace": "公尺/秒",
+      "when": "m/s"
+    },
+    {
+      "find": "米 / 秒",
+      "replace": "公尺 / 秒",
+      "when": "m/s"
+    },
+    {
+      "find": "米／秒",
+      "replace": "公尺／秒",
+      "when": "m/s"
+    },
+    {
+      "find": "平方米",
+      "replace": "平方公尺",
+      "when": "m<sup>2</sup>"
+    },
+    {
+      "find": "立方米",
+      "replace": "立方公尺",
+      "when": "m<sup>3</sup>"
+    },
+    {
+      "find": "國際單位制詞頭",
+      "replace": "國際單位制前綴",
+      "when": "metric prefix"
+    },
+    {
+      "find": "英哩",
+      "replace": "英里",
+      "when": "mi"
+    },
+    {
+      "find": "密爾",
+      "replace": "英絲",
+      "when": "mil"
+    },
+    {
+      "find": "兆米",
+      "replace": "百萬公尺",
+      "when": "Mm"
+    },
+    {
+      "find": "摩爾",
+      "replace": "莫耳",
+      "when": "mol"
+    },
+    {
+      "find": "摩爾斯電碼",
+      "replace": "摩斯電碼",
+      "when": "Morse code"
+    },
+    {
+      "find": "摩爾曼斯克",
+      "replace": "莫曼斯克",
+      "when": "Murmansk"
+    },
+    {
+      "find": "兆瓦",
+      "replace": "千瓩",
+      "when": "MW"
+    },
+    {
+      "find": "納克法",
+      "replace": "奈克法",
+      "when": "Nakfa"
+    },
+    {
+      "find": "努扎姆",
+      "replace": "那特倫",
+      "when": "Ngultrum"
+    },
+    {
+      "find": "拍米",
+      "replace": "拍公尺",
+      "when": "Pm"
+    },
+    {
+      "find": "弧度",
+      "replace": "弳",
+      "when": "rad"
+    },
+    {
+      "find": "雷亞爾",
+      "replace": "黑奧",
+      "when": "Real"
+    },
+    {
+      "find": "西弗勒斯·斯內普",
+      "replace": "賽佛勒斯·石內卜",
+      "when": "Severus Snape"
+    },
+    {
+      "find": "希沃特",
+      "replace": "西弗",
+      "when": "sievert（Sv）"
+    },
+    {
+      "find": "西西弗斯",
+      "replace": "薛西弗斯",
+      "when": "Sisyphus"
+    },
+    {
+      "find": "方呎",
+      "replace": "平方英尺",
+      "when": "sq. ft"
+    },
+    {
+      "find": "球面度",
+      "replace": "立弳",
+      "when": "sr"
+    },
+    {
+      "find": "太米",
+      "replace": "兆公尺",
+      "when": "Tm"
+    },
+    {
+      "find": "太瓦",
+      "replace": "十億瓩",
+      "when": "TW"
+    },
+    {
+      "find": "西弗拉芒",
+      "replace": "西佛拉蒙",
+      "when": "West Flemish"
+    },
+    {
+      "find": "西弗里斯蘭",
+      "replace": "西菲士蘭",
+      "when": "West Friesland"
+    },
+    {
+      "find": "西弗裡西亞",
+      "replace": "西弗里西亞",
+      "when": "West Frisian"
+    }
+  ]
+}

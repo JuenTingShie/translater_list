@@ -1,0 +1,1159 @@
+{
+  "name": "數學用語（Wikipedia CGroup/Math）",
+  "description": "改編自中文維基百科 Module:CGroup/Math（revision 92378934），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Math",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "代數相關",
+      "replace": "代數相依",
+      "when": "algebraic dependence"
+    },
+    {
+      "find": "代數無關",
+      "replace": "代數獨立",
+      "when": "algebraic independence"
+    },
+    {
+      "find": "代數閉域",
+      "replace": "代數閉體",
+      "when": "algebraically closed field"
+    },
+    {
+      "find": "代數封閉域",
+      "replace": "代數封閉體",
+      "when": "algebraically closed field"
+    },
+    {
+      "find": "備擇假設",
+      "replace": "對立假說",
+      "when": "aternative hypothesis"
+    },
+    {
+      "find": "自相關",
+      "replace": "自我相關",
+      "when": "Autocorrelation"
+    },
+    {
+      "find": "自守形式",
+      "replace": "自守式",
+      "when": "automorphic form"
+    },
+    {
+      "find": "自迴歸",
+      "replace": "自我迴歸",
+      "when": "Autoregressive model"
+    },
+    {
+      "find": "基域",
+      "replace": "基體",
+      "when": "base field"
+    },
+    {
+      "find": "貝葉斯估計",
+      "replace": "貝氏估計",
+      "when": "bayesian estimator "
+    },
+    {
+      "find": "貝葉斯機率",
+      "replace": "貝氏機率",
+      "when": "bayesian probability"
+    },
+    {
+      "find": "貝葉斯統計",
+      "replace": "貝氏統計",
+      "when": "bayesian statistics"
+    },
+    {
+      "find": "貝塞爾曲線",
+      "replace": "貝茲曲線",
+      "when": "Bézier curve"
+    },
+    {
+      "find": "裴蜀",
+      "replace": "貝祖",
+      "when": "Bézout"
+    },
+    {
+      "find": "有偏",
+      "replace": "偏誤",
+      "when": "bias"
+    },
+    {
+      "find": "雙射",
+      "replace": "對射",
+      "when": "bijection"
+    },
+    {
+      "find": "邦費羅尼",
+      "replace": "邦佛洛尼",
+      "when": "Bonferroni"
+    },
+    {
+      "find": "布林邏輯",
+      "replace": "布林運算",
+      "when": "boolean algebra"
+    },
+    {
+      "find": "博雷爾",
+      "replace": "鮑萊耳",
+      "when": "Borel"
+    },
+    {
+      "find": "因果推斷",
+      "replace": "因果推論",
+      "when": "causal inference"
+    },
+    {
+      "find": "中心極限定理",
+      "replace": "中央極限定理",
+      "when": "central limit theorem"
+    },
+    {
+      "find": "鏈式",
+      "replace": "連鎖",
+      "when": "chain"
+    },
+    {
+      "find": "鏈鎖",
+      "replace": "連鎖",
+      "when": "chain"
+    },
+    {
+      "find": "鏈式法則",
+      "replace": "連鎖律",
+      "when": "chain rule"
+    },
+    {
+      "find": "切比雪夫",
+      "replace": "柴比雪夫",
+      "when": "Chebyshev"
+    },
+    {
+      "find": "克里斯托費爾",
+      "replace": "克里斯多福",
+      "when": "Christoffel"
+    },
+    {
+      "find": "類域",
+      "replace": "類體",
+      "when": "class field"
+    },
+    {
+      "find": "典型群",
+      "replace": "古典群",
+      "when": "classical group"
+    },
+    {
+      "find": "克利福德",
+      "replace": "克里福",
+      "when": "Clifford"
+    },
+    {
+      "find": "閉影像定理",
+      "replace": "閉圖定理",
+      "when": "closed graph theorem"
+    },
+    {
+      "find": "上鍊",
+      "replace": "餘鍵",
+      "when": "cochain"
+    },
+    {
+      "find": "到達域",
+      "replace": "對應域",
+      "when": "codomain"
+    },
+    {
+      "find": "陪域",
+      "replace": "對應域",
+      "when": "codomain"
+    },
+    {
+      "find": "上域",
+      "replace": "對應域",
+      "when": "codomain"
+    },
+    {
+      "find": "上同調",
+      "replace": "餘調",
+      "when": "cohomology"
+    },
+    {
+      "find": "上同倫",
+      "replace": "餘倫",
+      "when": "cohomotopy"
+    },
+    {
+      "find": "復形",
+      "replace": "複形",
+      "when": "complex"
+    },
+    {
+      "find": "復代數",
+      "replace": "複代數",
+      "when": "complex algebra"
+    },
+    {
+      "find": "復解析",
+      "replace": "複解析",
+      "when": "complex analytic"
+    },
+    {
+      "find": "復配邊",
+      "replace": "複配邊",
+      "when": "complex cobordism"
+    },
+    {
+      "find": "復係數",
+      "replace": "複系數",
+      "when": "complex coefficient"
+    },
+    {
+      "find": "復可微",
+      "replace": "複可微",
+      "when": "complex differentiable"
+    },
+    {
+      "find": "復指數",
+      "replace": "複指數",
+      "when": "complex exponential"
+    },
+    {
+      "find": "復幾何",
+      "replace": "複幾何",
+      "when": "complex geometry"
+    },
+    {
+      "find": "復矩陣",
+      "replace": "複矩陣",
+      "when": "complex matrix"
+    },
+    {
+      "find": "復域",
+      "replace": "複域",
+      "when": "complex number field"
+    },
+    {
+      "find": "複平面",
+      "replace": "複數平面",
+      "when": "complex plane"
+    },
+    {
+      "find": "復射影",
+      "replace": "複射影",
+      "when": "complex projective"
+    },
+    {
+      "find": "復根",
+      "replace": "複數根",
+      "when": "complex root"
+    },
+    {
+      "find": "復空間",
+      "replace": "複空間",
+      "when": "complex space"
+    },
+    {
+      "find": "復結構",
+      "replace": "複結構",
+      "when": "complex structure"
+    },
+    {
+      "find": "復值",
+      "replace": "複值",
+      "when": "complex valued"
+    },
+    {
+      "find": "復向量",
+      "replace": "複向量",
+      "when": "complex vector"
+    },
+    {
+      "find": "置信區間",
+      "replace": "信賴區間",
+      "when": "confidence interval"
+    },
+    {
+      "find": "置信水平",
+      "replace": "信心水準",
+      "when": "confidence level"
+    },
+    {
+      "find": "同旁外角",
+      "replace": "同側外角",
+      "when": "consecutive exterior angles"
+    },
+    {
+      "find": "同旁內角",
+      "replace": "同側內角",
+      "when": "consecutive interior angles"
+    },
+    {
+      "find": "常量",
+      "replace": "常數",
+      "when": "constant"
+    },
+    {
+      "find": "卷積",
+      "replace": "摺積",
+      "when": "convolution"
+    },
+    {
+      "find": "柯普蘭",
+      "replace": "克柏蘭",
+      "when": "Copeland"
+    },
+    {
+      "find": "互素",
+      "replace": "互質",
+      "when": "coprime"
+    },
+    {
+      "find": "協方差",
+      "replace": "共變異數",
+      "when": "covariance"
+    },
+    {
+      "find": "克萊姆",
+      "replace": "克拉瑪",
+      "when": "Cramer"
+    },
+    {
+      "find": "互協方差",
+      "replace": "交叉共變數",
+      "when": "cross-covariance"
+    },
+    {
+      "find": "分圓域",
+      "replace": "分圓體",
+      "when": "cyclotomic field"
+    },
+    {
+      "find": "棣莫弗",
+      "replace": "棣美弗",
+      "when": "de Moivre"
+    },
+    {
+      "find": "因變數",
+      "replace": "應變數",
+      "when": "dependent variable"
+    },
+    {
+      "find": "匯出代數",
+      "replace": "導來代數",
+      "when": "derived algebra"
+    },
+    {
+      "find": "匯出函子",
+      "replace": "導來函子",
+      "when": "derived functor"
+    },
+    {
+      "find": "導集",
+      "replace": "導來集",
+      "when": "derived set"
+    },
+    {
+      "find": "描述統計",
+      "replace": "敘述統計",
+      "when": "descriptive statistics"
+    },
+    {
+      "find": "試驗設計",
+      "replace": "實驗設計",
+      "when": "design of experiments"
+    },
+    {
+      "find": "不交併",
+      "replace": "互斥聯集",
+      "when": "disjoint union"
+    },
+    {
+      "find": "分佈",
+      "replace": "分布",
+      "when": "distribution"
+    },
+    {
+      "find": "動力系統",
+      "replace": "動態系統",
+      "when": "dynamical system"
+    },
+    {
+      "find": "效應值",
+      "replace": "效果量",
+      "when": "effect size"
+    },
+    {
+      "find": "本徵函式",
+      "replace": "固有函數",
+      "when": "eigenfunction"
+    },
+    {
+      "find": "消元",
+      "replace": "消去",
+      "when": "elimination"
+    },
+    {
+      "find": "消元法",
+      "replace": "消去法",
+      "when": "elimination method"
+    },
+    {
+      "find": "方程",
+      "replace": "方程式",
+      "when": "equation"
+    },
+    {
+      "find": "埃爾德什",
+      "replace": "艾狄胥",
+      "when": "Erdős"
+    },
+    {
+      "find": "埃爾德什·帕爾",
+      "replace": "艾狄胥·帕爾",
+      "when": "Erdős Pál"
+    },
+    {
+      "find": "異或",
+      "replace": "互斥或",
+      "when": "exclusive or"
+    },
+    {
+      "find": "期望",
+      "replace": "期望值",
+      "when": "expected value"
+    },
+    {
+      "find": "表示式",
+      "replace": "表達式",
+      "when": "expression"
+    },
+    {
+      "find": "擴張域",
+      "replace": "擴張體",
+      "when": "extension field"
+    },
+    {
+      "find": "擴域",
+      "replace": "擴張體",
+      "when": "extension field"
+    },
+    {
+      "find": "集合族",
+      "replace": "集族",
+      "when": "family of sets"
+    },
+    {
+      "find": "斐波納契",
+      "replace": "費波納契",
+      "when": "Fibonacci"
+    },
+    {
+      "find": "斐波那契數列",
+      "replace": "費氏數列",
+      "when": "fibonacci sequence"
+    },
+    {
+      "find": "域擴張",
+      "replace": "體擴張",
+      "when": "field extension"
+    },
+    {
+      "find": "域論",
+      "replace": "體論",
+      "when": "field theory"
+    },
+    {
+      "find": "有限域",
+      "replace": "有限體",
+      "when": "finite field"
+    },
+    {
+      "find": "分形",
+      "replace": "碎形",
+      "when": "fractal"
+    },
+    {
+      "find": "弗羅貝尼烏斯",
+      "replace": "弗比尼斯",
+      "when": "Frobenius"
+    },
+    {
+      "find": "函式",
+      "replace": "函數",
+      "when": "function"
+    },
+    {
+      "find": "伽羅瓦域",
+      "replace": "伽羅瓦體",
+      "when": "Galois field"
+    },
+    {
+      "find": "一般形式",
+      "replace": "一般式",
+      "when": "general form"
+    },
+    {
+      "find": "整體域",
+      "replace": "大域體",
+      "when": "global field"
+    },
+    {
+      "find": "適配度",
+      "replace": "適合度",
+      "when": "goodness of fit"
+    },
+    {
+      "find": "擬合優度",
+      "replace": "適合度",
+      "when": "goodness of fit"
+    },
+    {
+      "find": "豪斯多夫",
+      "replace": "郝斯多夫",
+      "when": "Hausdorff"
+    },
+    {
+      "find": "異方差",
+      "replace": "異質變異數",
+      "when": "heteroscedasticity"
+    },
+    {
+      "find": "隱馬爾可夫模型",
+      "replace": "隱藏式馬可夫模型",
+      "when": "hidden markov model"
+    },
+    {
+      "find": "假設檢驗",
+      "replace": "假說檢定",
+      "when": "hypothesis testing"
+    },
+    {
+      "find": "單位元",
+      "replace": "單位元素",
+      "when": "identity element"
+    },
+    {
+      "find": "么元",
+      "replace": "單位元素",
+      "when": "identity element"
+    },
+    {
+      "find": "麼元",
+      "replace": "單位元素",
+      "when": "identity element"
+    },
+    {
+      "find": "當且僅當",
+      "replace": "若且唯若",
+      "when": "if and only if"
+    },
+    {
+      "find": "虛軸",
+      "replace": "虛數軸",
+      "when": "imaginary axis"
+    },
+    {
+      "find": "拐點",
+      "replace": "反曲點",
+      "when": "inflection point"
+    },
+    {
+      "find": "逆元",
+      "replace": "反元素",
+      "when": "inverse element"
+    },
+    {
+      "find": "逆元素",
+      "replace": "反元素",
+      "when": "inverse element"
+    },
+    {
+      "find": "可逆元",
+      "replace": "可逆元素",
+      "when": "invertible element"
+    },
+    {
+      "find": "既約",
+      "replace": "最簡",
+      "when": "irreducible"
+    },
+    {
+      "find": "既約元",
+      "replace": "不可約元素",
+      "when": "irreducible element"
+    },
+    {
+      "find": "既約元素",
+      "replace": "不可約元素",
+      "when": "irreducible element"
+    },
+    {
+      "find": "柯爾莫果洛夫",
+      "replace": "科摩哥洛夫",
+      "when": "Kolmogorov"
+    },
+    {
+      "find": "柯爾莫哥洛夫",
+      "replace": "科摩哥洛夫",
+      "when": "Kolmogorov"
+    },
+    {
+      "find": "大數定律",
+      "replace": "大數法則",
+      "when": "Law of large numbers"
+    },
+    {
+      "find": "最小二乘",
+      "replace": "最小平方",
+      "when": "least squares"
+    },
+    {
+      "find": "勒讓德",
+      "replace": "勒壤得",
+      "when": "Legendre"
+    },
+    {
+      "find": "列維-奇維塔",
+      "replace": "勒維奇維塔",
+      "when": "Levi-Civita"
+    },
+    {
+      "find": "似然",
+      "replace": "概似",
+      "when": "likelihood"
+    },
+    {
+      "find": "線性相關",
+      "replace": "線性相依",
+      "when": "linear dependence"
+    },
+    {
+      "find": "線性無關",
+      "replace": "線性獨立",
+      "when": "linear independence"
+    },
+    {
+      "find": "劉維爾",
+      "replace": "萊歐維爾",
+      "when": "Liouville"
+    },
+    {
+      "find": "區域性域",
+      "replace": "局部體",
+      "when": "local field"
+    },
+    {
+      "find": "宏觀經濟",
+      "replace": "總體經濟",
+      "when": "Macroeconomics"
+    },
+    {
+      "find": "邊緣",
+      "replace": "邊際",
+      "when": "marginal"
+    },
+    {
+      "find": "馬爾可夫",
+      "replace": "馬可夫",
+      "when": "Markov"
+    },
+    {
+      "find": "中值定理",
+      "replace": "均值定理",
+      "when": "mean value theorem"
+    },
+    {
+      "find": "弗裡德曼",
+      "replace": "傅利曼",
+      "when": "Milton Friedman"
+    },
+    {
+      "find": "蒙特卡洛",
+      "replace": "蒙地卡羅",
+      "when": "Monte Carlo"
+    },
+    {
+      "find": "多元變數統計",
+      "replace": "多變量統計",
+      "when": "Multivariate statistics"
+    },
+    {
+      "find": "多元變數統計分析",
+      "replace": "多變量統計分析",
+      "when": "Multivariate statistics analysis"
+    },
+    {
+      "find": "多元變數分析",
+      "replace": "多變量分析",
+      "when": "Multivariate statistics analysis"
+    },
+    {
+      "find": "無限不迴圈小數",
+      "replace": "無限不循環小數",
+      "when": "non-terminating, non-recurring decimal"
+    },
+    {
+      "find": "無限迴圈小數",
+      "replace": "無限循環小數",
+      "when": "non-terminating, recurring decimal"
+    },
+    {
+      "find": "非引數",
+      "replace": "無母數",
+      "when": "nonparametric"
+    },
+    {
+      "find": "正態",
+      "replace": "常態",
+      "when": "normal"
+    },
+    {
+      "find": "零假設",
+      "replace": "虛無假說",
+      "when": "null hypothesis"
+    },
+    {
+      "find": "原假設",
+      "replace": "虛無假說",
+      "when": "null hypothesis"
+    },
+    {
+      "find": "數域",
+      "replace": "數體",
+      "when": "number field"
+    },
+    {
+      "find": "僅當",
+      "replace": "唯若",
+      "when": "only if"
+    },
+    {
+      "find": "運籌學",
+      "replace": "作業研究",
+      "when": "operation research"
+    },
+    {
+      "find": "最最佳化",
+      "replace": "最佳化",
+      "when": "optimization"
+    },
+    {
+      "find": "有序域",
+      "replace": "有序體",
+      "when": "ordered field"
+    },
+    {
+      "find": "正交補",
+      "replace": "正交補餘",
+      "when": "orthogonal complement"
+    },
+    {
+      "find": "面板資料",
+      "replace": "縱橫資料",
+      "when": "panel data"
+    },
+    {
+      "find": "帕累托",
+      "replace": "柏拉圖",
+      "when": "Pareto"
+    },
+    {
+      "find": "帕雷托",
+      "replace": "柏拉圖",
+      "when": "Pareto"
+    },
+    {
+      "find": "道路連通",
+      "replace": "路徑連通",
+      "when": "path connected"
+    },
+    {
+      "find": "皮爾遜",
+      "replace": "皮爾森",
+      "when": "Pearson"
+    },
+    {
+      "find": "主元",
+      "replace": "軸元",
+      "when": "pivot element"
+    },
+    {
+      "find": "泊松",
+      "replace": "卜瓦松",
+      "when": "Poisson"
+    },
+    {
+      "find": "多項式增長",
+      "replace": "多項式成長",
+      "when": "polynomial growth"
+    },
+    {
+      "find": "總體",
+      "replace": "母體",
+      "when": "population"
+    },
+    {
+      "find": "後驗分佈",
+      "replace": "事後分布",
+      "when": "posterior distribution"
+    },
+    {
+      "find": "後驗機率",
+      "replace": "事後機率",
+      "when": "posterior probability"
+    },
+    {
+      "find": "素性測試",
+      "replace": "質數測試",
+      "when": "primality test"
+    },
+    {
+      "find": "素元",
+      "replace": "質元素",
+      "when": "prime element"
+    },
+    {
+      "find": "素元素",
+      "replace": "質元素",
+      "when": "prime element"
+    },
+    {
+      "find": "素因數",
+      "replace": "質因數",
+      "when": "prime factor"
+    },
+    {
+      "find": "素因子",
+      "replace": "質因子",
+      "when": "prime factor"
+    },
+    {
+      "find": "素理想",
+      "replace": "質理想",
+      "when": "prime ideal"
+    },
+    {
+      "find": "素數",
+      "replace": "質數",
+      "when": "prime number"
+    },
+    {
+      "find": "素環",
+      "replace": "質環",
+      "when": "prime ring"
+    },
+    {
+      "find": "素性",
+      "replace": "質性",
+      "when": "primeness"
+    },
+    {
+      "find": "算術平方根",
+      "replace": "主平方根",
+      "when": "principal square root"
+    },
+    {
+      "find": "先驗分佈",
+      "replace": "事前分布",
+      "when": "prior distribution"
+    },
+    {
+      "find": "先驗機率",
+      "replace": "事前機率",
+      "when": "prior probability"
+    },
+    {
+      "find": "積矩",
+      "replace": "積動差",
+      "when": "product-moment"
+    },
+    {
+      "find": "勾股定理",
+      "replace": "畢氏定理",
+      "when": "Pythagorean theorem"
+    },
+    {
+      "find": "勾股數",
+      "replace": "畢氏三元數",
+      "when": "Pythagorean triple"
+    },
+    {
+      "find": "畢氏數",
+      "replace": "畢氏三元數",
+      "when": "Pythagorean triple"
+    },
+    {
+      "find": "二次域",
+      "replace": "二次體",
+      "when": "quadratic field"
+    },
+    {
+      "find": "實軸",
+      "replace": "實數軸",
+      "when": "real axis"
+    },
+    {
+      "find": "實閉域",
+      "replace": "實閉體",
+      "when": "real closed field"
+    },
+    {
+      "find": "實封閉域",
+      "replace": "實封閉體",
+      "when": "real closed field"
+    },
+    {
+      "find": "遞推關係",
+      "replace": "遞迴關係",
+      "when": "recurrence relation"
+    },
+    {
+      "find": "回歸",
+      "replace": "迴歸",
+      "when": "regression"
+    },
+    {
+      "find": "費希爾",
+      "replace": "費雪",
+      "when": "Ronald Fisher"
+    },
+    {
+      "find": "標量",
+      "replace": "純量",
+      "when": "scalar"
+    },
+    {
+      "find": "數量曲率",
+      "replace": "純量曲率",
+      "when": "scalar curvature"
+    },
+    {
+      "find": "施瓦茲",
+      "replace": "施瓦次",
+      "when": "Schwartz"
+    },
+    {
+      "find": "求和號",
+      "replace": "求和符號",
+      "when": "sigma notation"
+    },
+    {
+      "find": "顯著性差異水平",
+      "replace": "顯著水準",
+      "when": "significant level"
+    },
+    {
+      "find": "顯著性水平",
+      "replace": "顯著水準",
+      "when": "significant level"
+    },
+    {
+      "find": "顯著水平",
+      "replace": "顯著水準",
+      "when": "significant level"
+    },
+    {
+      "find": "單群",
+      "replace": "單純群",
+      "when": "simple group"
+    },
+    {
+      "find": "單李群",
+      "replace": "單純李氏群",
+      "when": "simple lie group"
+    },
+    {
+      "find": "單純形",
+      "replace": "單體",
+      "when": "simplex"
+    },
+    {
+      "find": "單純復形",
+      "replace": "單體複形",
+      "when": "simplicial complex"
+    },
+    {
+      "find": "奇點",
+      "replace": "奇異點",
+      "when": "singularity"
+    },
+    {
+      "find": "斯勒茨基",
+      "replace": "史拉斯基",
+      "when": "Slutsky"
+    },
+    {
+      "find": "斯盧茨基",
+      "replace": "史拉斯基",
+      "when": "Slutsky"
+    },
+    {
+      "find": "分裂域",
+      "replace": "分裂體",
+      "when": "splitting field"
+    },
+    {
+      "find": "統計推斷",
+      "replace": "統計推論",
+      "when": "statistical inference"
+    },
+    {
+      "find": "統計噪聲",
+      "replace": "統計雜訊",
+      "when": "statistical noise"
+    },
+    {
+      "find": "統計功效",
+      "replace": "檢定力",
+      "when": "statistical power"
+    },
+    {
+      "find": "施圖姆",
+      "replace": "史特姆",
+      "when": "Sturm"
+    },
+    {
+      "find": "子域",
+      "replace": "子體",
+      "when": "subfield"
+    },
+    {
+      "find": "切叢",
+      "replace": "切線束",
+      "when": "tangent bundle"
+    },
+    {
+      "find": "目標集",
+      "replace": "目標集合",
+      "when": "target set"
+    },
+    {
+      "find": "有限不迴圈小數",
+      "replace": "有限不循環小數",
+      "when": "terminating, non-recurring decimal"
+    },
+    {
+      "find": "有限迴圈小數",
+      "replace": "有限循環小數",
+      "when": "terminating, recurring decimal"
+    },
+    {
+      "find": "檢驗",
+      "replace": "檢定",
+      "when": "test"
+    },
+    {
+      "find": "撓率",
+      "replace": "扭率",
+      "when": "torsion"
+    },
+    {
+      "find": "變換",
+      "replace": "轉換",
+      "when": "transform"
+    },
+    {
+      "find": "傳遞",
+      "replace": "遞移",
+      "when": "transitive"
+    },
+    {
+      "find": "三分律",
+      "replace": "三一律",
+      "when": "trichotomy"
+    },
+    {
+      "find": "三分法",
+      "replace": "三一律",
+      "when": "trichotomy"
+    },
+    {
+      "find": "第一類錯誤",
+      "replace": "型一錯誤",
+      "when": "type I error"
+    },
+    {
+      "find": "第一型錯誤",
+      "replace": "型一錯誤",
+      "when": "type I error"
+    },
+    {
+      "find": "第二類錯誤",
+      "replace": "型二錯誤",
+      "when": "type II error"
+    },
+    {
+      "find": "第二型錯誤",
+      "replace": "型二錯誤",
+      "when": "type II error"
+    },
+    {
+      "find": "無偏",
+      "replace": "不偏",
+      "when": "unbiased"
+    },
+    {
+      "find": "一致有界性原理",
+      "replace": "均勻有界原理",
+      "when": "uniform boundedness principle"
+    },
+    {
+      "find": "一致連續",
+      "replace": "均勻連續",
+      "when": "uniform continuity"
+    },
+    {
+      "find": "一致收斂",
+      "replace": "均勻收斂",
+      "when": "uniform convergence"
+    },
+    {
+      "find": "一致鄰域",
+      "replace": "均勻鄰域",
+      "when": "uniform neighborhood"
+    },
+    {
+      "find": "一致範數",
+      "replace": "均勻範數",
+      "when": "uniform norm"
+    },
+    {
+      "find": "一致空間",
+      "replace": "均勻空間",
+      "when": "uniform space"
+    },
+    {
+      "find": "並集",
+      "replace": "聯集",
+      "when": "union"
+    },
+    {
+      "find": "酉群",
+      "replace": "么正群",
+      "when": "unitary group"
+    },
+    {
+      "find": "酉矩陣",
+      "replace": "么正矩陣",
+      "when": "unitary matrix"
+    },
+    {
+      "find": "酉空間",
+      "replace": "么正空間",
+      "when": "unitary space"
+    },
+    {
+      "find": "方差",
+      "replace": "變異數",
+      "when": "variance"
+    },
+    {
+      "find": "零元",
+      "replace": "零元素",
+      "when": "zero element"
+    }
+  ]
+}

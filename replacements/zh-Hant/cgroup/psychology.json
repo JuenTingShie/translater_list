@@ -1,0 +1,1029 @@
+{
+  "name": "心理學用語（Wikipedia CGroup/Psychology）",
+  "description": "改編自中文維基百科 Module:CGroup/Psychology（revision 91405852），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Psychology",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "ABC態度層級效應",
+      "replace": "ABC態度階層效果",
+      "when": "ABC attitude hierarchies of effect"
+    },
+    {
+      "find": "ABC模型",
+      "replace": "ABC模式",
+      "when": "ABC model"
+    },
+    {
+      "find": "行為ABC模型",
+      "replace": "行為的ABC模式",
+      "when": "ABC model of behavior"
+    },
+    {
+      "find": "破堤效應",
+      "replace": "違反禁戒效應",
+      "when": "abstinence violation effect (AVE)"
+    },
+    {
+      "find": "啟動模型",
+      "replace": "激發模式",
+      "when": "activation model"
+    },
+    {
+      "find": "激素啟動效應",
+      "replace": "激素啟動效果",
+      "when": "activational effect of hormone"
+    },
+    {
+      "find": "注意缺陷多動障礙",
+      "replace": "注意力不足過動症",
+      "when": "ADHD"
+    },
+    {
+      "find": "成年心理學",
+      "replace": "成人心理學",
+      "when": "adult psychology"
+    },
+    {
+      "find": "廣告疲倦效應",
+      "replace": "廣告疲乏",
+      "when": "advertising wearout"
+    },
+    {
+      "find": "航空航天心理學",
+      "replace": "航太心理學",
+      "when": "aerospace psychology"
+    },
+    {
+      "find": "情感障礙",
+      "replace": "情感性疾患",
+      "when": "affective disorder"
+    },
+    {
+      "find": "爭勝行為",
+      "replace": "敵對行為",
+      "when": "agonistic behavior"
+    },
+    {
+      "find": "場所恐懼症",
+      "replace": "特定場所畏懼症",
+      "when": "agoraphobia"
+    },
+    {
+      "find": "廣場恐懼症",
+      "replace": "特定場所畏懼症",
+      "when": "agoraphobia"
+    },
+    {
+      "find": "意識變異狀態",
+      "replace": "意識的變化狀態",
+      "when": "altered state of consciousness (ASC)"
+    },
+    {
+      "find": "遺忘症",
+      "replace": "健忘症",
+      "when": "amnesia"
+    },
+    {
+      "find": "錨定效應",
+      "replace": "定錨效應",
+      "when": "anchoring effect"
+    },
+    {
+      "find": "反社會型人格障礙",
+      "replace": "反社會型人格障礙症",
+      "when": "antisocial personality disorder"
+    },
+    {
+      "find": "喚醒-情感模型",
+      "replace": "喚起-情感模式",
+      "when": "arousal-affect model"
+    },
+    {
+      "find": "阿斯伯格",
+      "replace": "亞斯伯格",
+      "when": "Asperger"
+    },
+    {
+      "find": "阿斯伯格綜合徵",
+      "replace": "亞斯伯格症候群",
+      "when": "Asperger syndrome"
+    },
+    {
+      "find": "阿斯伯格障礙",
+      "replace": "亞斯伯格症",
+      "when": "Aspergers disorder"
+    },
+    {
+      "find": "聯想心理學",
+      "replace": "聯結心理學",
+      "when": "associational psychology"
+    },
+    {
+      "find": "聯想主義",
+      "replace": "聯結主義",
+      "when": "associationism"
+    },
+    {
+      "find": "聯想網路模型",
+      "replace": "聯想網路模式",
+      "when": "associative network model"
+    },
+    {
+      "find": "行為態度模型",
+      "replace": "行為態度模式",
+      "when": "attitude-toward-behavior model"
+    },
+    {
+      "find": "目標物態度模型",
+      "replace": "標的態度模式",
+      "when": "attitude-toward-object model"
+    },
+    {
+      "find": "廣告態度模型",
+      "replace": "廣告態度模式",
+      "when": "attitude-toward-the-ad model"
+    },
+    {
+      "find": "歸因模型",
+      "replace": "歸因模式",
+      "when": "attribution model"
+    },
+    {
+      "find": "權威主義",
+      "replace": "威權主義",
+      "when": "authoritarianism"
+    },
+    {
+      "find": "自閉症譜系",
+      "replace": "自閉症類群",
+      "when": "autism spectrum"
+    },
+    {
+      "find": "自動效應",
+      "replace": "自動效果",
+      "when": "autokinetic effect"
+    },
+    {
+      "find": "從眾效應",
+      "replace": "浪潮效應",
+      "when": "bandwagon effect"
+    },
+    {
+      "find": "行為障礙",
+      "replace": "行為異常",
+      "when": "behavior disorder"
+    },
+    {
+      "find": "行為矯正原理",
+      "replace": "行為改變原則",
+      "when": "behavior modification principle"
+    },
+    {
+      "find": "行為矯正療法",
+      "replace": "行為改變治療法",
+      "when": "behavior modification therapy"
+    },
+    {
+      "find": "行為型別",
+      "replace": "行為模式",
+      "when": "behavior pattern"
+    },
+    {
+      "find": "行為啟動",
+      "replace": "行為活化",
+      "when": "behavioral activation"
+    },
+    {
+      "find": "行為啟動療法",
+      "replace": "行為活化治療",
+      "when": "behavioral activation therapy (BA therapy)"
+    },
+    {
+      "find": "行為評價",
+      "replace": "行為評量",
+      "when": "behavioral assessment"
+    },
+    {
+      "find": "行為取向伴侶療法",
+      "replace": "行為取向的伴侶治療",
+      "when": "behavioral couple therapy"
+    },
+    {
+      "find": "行為學習法",
+      "replace": "行為學習觀點",
+      "when": "behavioral learning approach"
+    },
+    {
+      "find": "行為取向婚姻療法",
+      "replace": "行為取向的婚姻治療",
+      "when": "behavioral marital therapy"
+    },
+    {
+      "find": "領導行為理論",
+      "replace": "領導行為論",
+      "when": "behavioral theory of leadership"
+    },
+    {
+      "find": "行為變數",
+      "replace": "行為變項",
+      "when": "behavioral variable"
+    },
+    {
+      "find": "暴食障礙",
+      "replace": "嗜食症",
+      "when": "binge eating disorder"
+    },
+    {
+      "find": "區組效應",
+      "replace": "區組效果",
+      "when": "block effect"
+    },
+    {
+      "find": "反彈效應",
+      "replace": "回彈效應",
+      "when": "boomerang effect"
+    },
+    {
+      "find": "神經性貪食",
+      "replace": "心因性暴食",
+      "when": "bulimia nervosa"
+    },
+    {
+      "find": "經典條件反射",
+      "replace": "古典制約",
+      "when": "Classical conditioning"
+    },
+    {
+      "find": "認知反應模型",
+      "replace": "認知反應模式",
+      "when": "cognition response model"
+    },
+    {
+      "find": "認知行為矯正",
+      "replace": "認知行為矯治法",
+      "when": "cognitive behavioral modification (CBM)"
+    },
+    {
+      "find": "認知行為自我管理訓練",
+      "replace": "認知行為之自我管理訓練",
+      "when": "cognitive-behavioral self-management training"
+    },
+    {
+      "find": "認知行為療法",
+      "replace": "認知行為治療",
+      "when": "cognitive-behavioral therapy (CBT)"
+    },
+    {
+      "find": "勝任模型",
+      "replace": "職能模式",
+      "when": "competency model"
+    },
+    {
+      "find": "競爭模型",
+      "replace": "競爭模式",
+      "when": "competing model"
+    },
+    {
+      "find": "複合性創傷後應激障礙",
+      "replace": "複雜性創傷後壓力症候群",
+      "when": "Complex PTSD"
+    },
+    {
+      "find": "上下文效應",
+      "replace": "脈絡效應",
+      "when": "context effect"
+    },
+    {
+      "find": "行為連續性",
+      "replace": "行為的連續性",
+      "when": "continuity of behavior"
+    },
+    {
+      "find": "庫利奇效應",
+      "replace": "柯立茲效應",
+      "when": "Coolidge effect"
+    },
+    {
+      "find": "應對行為",
+      "replace": "因應行為",
+      "when": "coping behavior"
+    },
+    {
+      "find": "諮詢心理學",
+      "replace": "諮商心理學",
+      "when": "counseling psychology ； consulting psychology"
+    },
+    {
+      "find": "環性心境障礙",
+      "replace": "循環性情感疾患",
+      "when": "cyclothymia"
+    },
+    {
+      "find": "防禦行為",
+      "replace": "防衛行為",
+      "when": "defensive behavior"
+    },
+    {
+      "find": "違規行為",
+      "replace": "犯罪行為",
+      "when": "delinquency"
+    },
+    {
+      "find": "妄想障礙",
+      "replace": "妄想症",
+      "when": "delusional disorder"
+    },
+    {
+      "find": "痴呆",
+      "replace": "失智症",
+      "when": "Dementia"
+    },
+    {
+      "find": "抑鬱",
+      "replace": "憂鬱",
+      "when": "depression"
+    },
+    {
+      "find": "抑鬱障礙",
+      "replace": "憂鬱疾患",
+      "when": "depressive disorder"
+    },
+    {
+      "find": "辯證行為療法",
+      "replace": "辯證式行為治療",
+      "when": "dialectical behavior therapy (DBT)"
+    },
+    {
+      "find": "素質-壓力模型",
+      "replace": "素質-壓力模式",
+      "when": "diathesis-stress model"
+    },
+    {
+      "find": "直接效應",
+      "replace": "直接效果",
+      "when": "direct effect"
+    },
+    {
+      "find": "災害心理學",
+      "replace": "災難心理學",
+      "when": "disaster psychology"
+    },
+    {
+      "find": "分離性遺忘症",
+      "replace": "解離性失憶症",
+      "when": "Dissociative amnesia"
+    },
+    {
+      "find": "分離障礙",
+      "replace": "解離症",
+      "when": "dissociative disorder"
+    },
+    {
+      "find": "分離性身份障礙",
+      "replace": "解離性身分疾患",
+      "when": "dissociative identity disorder"
+    },
+    {
+      "find": "精神障礙診斷與統計手冊",
+      "replace": "精神疾病診斷與統計手冊",
+      "when": "DSM"
+    },
+    {
+      "find": "惡劣心境障礙",
+      "replace": "神經官能性憂鬱障礙",
+      "when": "Dysthymic disorder"
+    },
+    {
+      "find": "早期選擇模型",
+      "replace": "早期選擇模式",
+      "when": "early selective model"
+    },
+    {
+      "find": "效應編碼",
+      "replace": "效果編碼",
+      "when": "effect coding"
+    },
+    {
+      "find": "效應器",
+      "replace": "反應器",
+      "when": "effector"
+    },
+    {
+      "find": "進化發展心理學",
+      "replace": "演化發展心理學",
+      "when": "evolutionary developmental psychology"
+    },
+    {
+      "find": "進化心理學",
+      "replace": "演化心理學",
+      "when": "evolutionary psychology"
+    },
+    {
+      "find": "探究行為",
+      "replace": "探索行為",
+      "when": "exploratory behavior"
+    },
+    {
+      "find": "對他人的做作性障礙",
+      "replace": "代理型孟喬森症候群",
+      "when": "factitious disorder imposed on another"
+    },
+    {
+      "find": "對自身的做作性障礙",
+      "replace": "孟喬森症候群",
+      "when": "factitious disorder imposed on self"
+    },
+    {
+      "find": "做作性障礙",
+      "replace": "人為疾患",
+      "when": "Factitious disorders"
+    },
+    {
+      "find": "做作障礙",
+      "replace": "人為疾患",
+      "when": "Factitious disorders"
+    },
+    {
+      "find": "虛假共識效應",
+      "replace": "錯誤的同意性效果",
+      "when": "false consensus effect　"
+    },
+    {
+      "find": "回饋模型",
+      "replace": "回饋模式",
+      "when": "feedback model"
+    },
+    {
+      "find": "五大因素模型",
+      "replace": "五大因素模式",
+      "when": "five-factor model"
+    },
+    {
+      "find": "人格五因素模型",
+      "replace": "五大人格因素模式",
+      "when": "five-factor personality model"
+    },
+    {
+      "find": "民族心理學",
+      "replace": "庶民心理學",
+      "when": "folk psychology"
+    },
+    {
+      "find": "一般線性模型",
+      "replace": "一般線性模式",
+      "when": "general linear model"
+    },
+    {
+      "find": "廣義線性模型",
+      "replace": "廣義線性模式",
+      "when": "generalized linear model"
+    },
+    {
+      "find": "擬合優度模型",
+      "replace": "適配模式",
+      "when": "goodness of fit model"
+    },
+    {
+      "find": "群體行為",
+      "replace": "團體行為",
+      "when": "group behavior"
+    },
+    {
+      "find": "群體意識",
+      "replace": "團體意識",
+      "when": "group consciousness"
+    },
+    {
+      "find": "群體效應",
+      "replace": "團體效應",
+      "when": "group effect"
+    },
+    {
+      "find": "群體心理學",
+      "replace": "團體心理學",
+      "when": "group psychology"
+    },
+    {
+      "find": "生長曲線模型",
+      "replace": "成長曲線模式",
+      "when": "growth curve model"
+    },
+    {
+      "find": "光環效應",
+      "replace": "月暈效果",
+      "when": "halo effect"
+    },
+    {
+      "find": "多層線性模型",
+      "replace": "階層線性模式",
+      "when": "hierarchical linear model (HLM)"
+    },
+    {
+      "find": "層次網路模型",
+      "replace": "階層網路模式",
+      "when": "hierarchical network model"
+    },
+    {
+      "find": "表演型人格障礙",
+      "replace": "做作型人格疾患",
+      "when": "Histrionic personality disorder"
+    },
+    {
+      "find": "囤積障礙",
+      "replace": "儲物症",
+      "when": "Hoarding disorder"
+    },
+    {
+      "find": "表演型人格",
+      "replace": "做作型人格疾患",
+      "when": "HPD"
+    },
+    {
+      "find": "疾病和有關健康問題的國際統計分類",
+      "replace": "國際疾病與相關健康問題統計分類",
+      "when": "ICD"
+    },
+    {
+      "find": "內隱旁觀者效應",
+      "replace": "內隱的旁觀者效應",
+      "when": "implicit bystander effect"
+    },
+    {
+      "find": "間接效應",
+      "replace": "間接效果",
+      "when": "indirect effect"
+    },
+    {
+      "find": "資訊加工模型",
+      "replace": "訊息處理模式",
+      "when": "information processing model"
+    },
+    {
+      "find": "有意識記",
+      "replace": "有意識之記憶",
+      "when": "intentional memorization"
+    },
+    {
+      "find": "互動效應",
+      "replace": "交互作用",
+      "when": "interaction effect"
+    },
+    {
+      "find": "互動啟動模型",
+      "replace": "交互激發模式",
+      "when": "interactive-activation model"
+    },
+    {
+      "find": "干擾效應",
+      "replace": "幹擾效果",
+      "when": "interference effect"
+    },
+    {
+      "find": "間歇性暴怒障礙",
+      "replace": "間歇性暴怒症",
+      "when": "Intermittent explosive disorder"
+    },
+    {
+      "find": "內部工作模型",
+      "replace": "內在運作模式",
+      "when": "internal working model"
+    },
+    {
+      "find": "人際吸引",
+      "replace": "人際吸引力",
+      "when": "interpersonal attraction"
+    },
+    {
+      "find": "工作特徵模型",
+      "replace": "工作特性模式",
+      "when": "job characteristic model (JCM)"
+    },
+    {
+      "find": "偷竊狂",
+      "replace": "竊盜癖",
+      "when": "Kleptomania"
+    },
+    {
+      "find": "李-布特效應",
+      "replace": "李布氏效應",
+      "when": "Lee-Boot effect"
+    },
+    {
+      "find": "線性模型",
+      "replace": "線性模式",
+      "when": "linear model"
+    },
+    {
+      "find": "邏輯斯諦模型",
+      "replace": "對數模式",
+      "when": "logistic model"
+    },
+    {
+      "find": "主效應",
+      "replace": "主要效果",
+      "when": "main effect"
+    },
+    {
+      "find": "重性抑鬱障礙",
+      "replace": "嚴重憂鬱疾患",
+      "when": "MDD"
+    },
+    {
+      "find": "憂鬱症",
+      "replace": "憂鬱病",
+      "when": "melancholia"
+    },
+    {
+      "find": "表象",
+      "replace": "心像",
+      "when": "mental image"
+    },
+    {
+      "find": "心境穩定劑",
+      "replace": "情緒穩定劑",
+      "when": "mood stabilizer"
+    },
+    {
+      "find": "自戀型行為障礙",
+      "replace": "自戀行為疾患",
+      "when": "narcissistic behavior disorder"
+    },
+    {
+      "find": "神經發育障礙",
+      "replace": "神經發展疾患",
+      "when": "Neurodevelopmental disorders"
+    },
+    {
+      "find": "噪聲效應",
+      "replace": "雜訊效應",
+      "when": "noise effect"
+    },
+    {
+      "find": "無意識",
+      "replace": "潛意識",
+      "when": "nonconscious ； sunconscious"
+    },
+    {
+      "find": "觀察者-行為者效應",
+      "replace": "觀察者-行為者效果",
+      "when": "observer-actor effect"
+    },
+    {
+      "find": "職業健康心理學",
+      "replace": "職場健康心理學",
+      "when": "occupational health psychology"
+    },
+    {
+      "find": "操作性行為",
+      "replace": "操作行為",
+      "when": "operant behavior"
+    },
+    {
+      "find": "操作性條件反射",
+      "replace": "操作制約",
+      "when": "operant conditioning"
+    },
+    {
+      "find": "對抗性條件反射",
+      "replace": "反制約作用",
+      "when": "operant conditioning"
+    },
+    {
+      "find": "對立違抗障礙",
+      "replace": "對立反抗症",
+      "when": "Oppositional defiant disorder"
+    },
+    {
+      "find": "過度理由效應",
+      "replace": "過度辯證效應",
+      "when": "overjustification effect"
+    },
+    {
+      "find": "驚恐發作",
+      "replace": "恐慌發作",
+      "when": "Panic attack"
+    },
+    {
+      "find": "驚恐障礙",
+      "replace": "恐慌症",
+      "when": "Panic disorder"
+    },
+    {
+      "find": "並行分佈加工模型",
+      "replace": "平行分散處理模式",
+      "when": "parallel distributed processing model ； PDP model"
+    },
+    {
+      "find": "部分強化效應",
+      "replace": "部分增強效應",
+      "when": "partial reinforcement effect (PRE)"
+    },
+    {
+      "find": "廣泛性發育障礙",
+      "replace": "廣泛性發展障礙",
+      "when": "PDD"
+    },
+    {
+      "find": "持續性抑鬱障礙",
+      "replace": "持續性憂鬱症",
+      "when": "persistent depressive disorder"
+    },
+    {
+      "find": "個體無意識",
+      "replace": "個人潛意識",
+      "when": "personal unconscious"
+    },
+    {
+      "find": "人格障礙",
+      "replace": "人格障礙症",
+      "when": "personality disorder"
+    },
+    {
+      "find": "安慰劑效應",
+      "replace": "安慰劑效果",
+      "when": "placebo effect"
+    },
+    {
+      "find": "警察心理學",
+      "replace": "員警心理學",
+      "when": "police psychology"
+    },
+    {
+      "find": "積極心理學",
+      "replace": "正向心理學",
+      "when": "positive psychology"
+    },
+    {
+      "find": "患病率",
+      "replace": "盛行率",
+      "when": "prevalence"
+    },
+    {
+      "find": "首因效應",
+      "replace": "初始效應",
+      "when": "primacy effect ； primary effect"
+    },
+    {
+      "find": "啟動效應",
+      "replace": "促發效果",
+      "when": "priming effect"
+    },
+    {
+      "find": "親社會行為",
+      "replace": "利社會行為",
+      "when": "prosocial behavior"
+    },
+    {
+      "find": "心理諮詢",
+      "replace": "心理諮商",
+      "when": "psychological counseling"
+    },
+    {
+      "find": "思覺失調",
+      "replace": "精神病",
+      "when": "psychosis"
+    },
+    {
+      "find": "創傷後應激障礙",
+      "replace": "創傷後壓力症",
+      "when": "PTSD"
+    },
+    {
+      "find": "公我意識",
+      "replace": "公眾自我意識",
+      "when": "public self-consciousness"
+    },
+    {
+      "find": "隨機效應模型",
+      "replace": "隨機效果模式",
+      "when": "random effect model"
+    },
+    {
+      "find": "理情行為療法",
+      "replace": "理情行為治療法",
+      "when": "rational-emotive behavior therapy (REBT)"
+    },
+    {
+      "find": "近因效應",
+      "replace": "新近效應",
+      "when": "recency effect"
+    },
+    {
+      "find": "康復心理學",
+      "replace": "復健心理學",
+      "when": "rehabilitation psychology"
+    },
+    {
+      "find": "強化",
+      "replace": "增強",
+      "when": "reinforcement"
+    },
+    {
+      "find": "快速眼動期行為障礙",
+      "replace": "快速眼動睡眠行為疾患",
+      "when": "REM behavior disorder (RBD)"
+    },
+    {
+      "find": "Rett綜合徵",
+      "replace": "蕾特氏症",
+      "when": "Rett syndrome"
+    },
+    {
+      "find": "圖式",
+      "replace": "基模",
+      "when": "schema"
+    },
+    {
+      "find": "分裂情感性障礙",
+      "replace": "情感思覺失調症",
+      "when": "schizoaffective disorder"
+    },
+    {
+      "find": "分裂情感障礙",
+      "replace": "情感思覺失調症",
+      "when": "schizoaffective disorder"
+    },
+    {
+      "find": "分裂樣人格障礙",
+      "replace": "孤僻型人格障礙症",
+      "when": "schizoid personality disorder"
+    },
+    {
+      "find": "類精神分裂型人格障礙",
+      "replace": "孤僻型人格障礙症",
+      "when": "schizoid personality disorder"
+    },
+    {
+      "find": "精神分裂症",
+      "replace": "思覺失調症",
+      "when": "schizophrenia"
+    },
+    {
+      "find": "分裂型障礙",
+      "replace": "思覺失調障礙症",
+      "when": "schizotypal disorder"
+    },
+    {
+      "find": "分裂型人格障礙",
+      "replace": "思覺失調人格障礙症",
+      "when": "schizotypal personality disorder"
+    },
+    {
+      "find": "分裂型人格",
+      "replace": "思覺失調人格障礙症",
+      "when": "schizotypal personality disorder"
+    },
+    {
+      "find": "自我設障行為",
+      "replace": "自我設限行為",
+      "when": "self-handicapping behavior"
+    },
+    {
+      "find": "自我參照效應",
+      "replace": "自我參照效果",
+      "when": "self-reference effect"
+    },
+    {
+      "find": "感覺主義",
+      "replace": "感官主義",
+      "when": "sensationalism"
+    },
+    {
+      "find": "定勢理論模型",
+      "replace": "集合理論模式",
+      "when": "set-theoretical model"
+    },
+    {
+      "find": "人格七因素模型",
+      "replace": "人格七因素模式",
+      "when": "seven-factor personality model"
+    },
+    {
+      "find": "共享心智模型",
+      "replace": "共用心智模式",
+      "when": "shared mental model"
+    },
+    {
+      "find": "斯金納",
+      "replace": "史金納",
+      "when": "Skinner"
+    },
+    {
+      "find": "睡眠者效應",
+      "replace": "睡眠效應",
+      "when": "sleeper effect"
+    },
+    {
+      "find": "社交焦慮障礙",
+      "replace": "社交焦慮症",
+      "when": "Social anxiety disorder"
+    },
+    {
+      "find": "社會惰怠效應",
+      "replace": "社會閒散",
+      "when": "social loafing"
+    },
+    {
+      "find": "航天心理學",
+      "replace": "太空心理學",
+      "when": "space psychology"
+    },
+    {
+      "find": "物種特異行為",
+      "replace": "物種特定行為",
+      "when": "species-specific behavior"
+    },
+    {
+      "find": "特定恐懼症",
+      "replace": "特定對象畏懼症",
+      "when": "specific phobia"
+    },
+    {
+      "find": "特定恐怖症",
+      "replace": "特定對象畏懼症",
+      "when": "specific phobia"
+    },
+    {
+      "find": "啟動擴散模型",
+      "replace": "擴散激發模式",
+      "when": "spreading activation model"
+    },
+    {
+      "find": "斯特魯普效應",
+      "replace": "史楚普效應",
+      "when": "Stroop effect"
+    },
+    {
+      "find": "構造心理學",
+      "replace": "結構心理學",
+      "when": "structural psychology"
+    },
+    {
+      "find": "綜合徵",
+      "replace": "症候群",
+      "when": "Syndrome"
+    },
+    {
+      "find": "領地行為",
+      "replace": "領域行為",
+      "when": "territorial behavior"
+    },
+    {
+      "find": "思維障礙",
+      "replace": "思想障礙",
+      "when": "thought disorder"
+    },
+    {
+      "find": "通過",
+      "replace": "透過",
+      "when": "through"
+    },
+    {
+      "find": "拓撲心理學",
+      "replace": "拓樸心理學",
+      "when": "topological psychology"
+    },
+    {
+      "find": "典型性效應",
+      "replace": "典型性效果",
+      "when": "typicality effect"
+    },
+    {
+      "find": "無意識推理",
+      "replace": "無意識推論",
+      "when": "unconscious inference"
+    },
+    {
+      "find": "無意識動機",
+      "replace": "潛意識動機",
+      "when": "unconscious motivation"
+    },
+    {
+      "find": "普適主義",
+      "replace": "普世主義",
+      "when": "universalism"
+    },
+    {
+      "find": "武器效應",
+      "replace": "武器效果",
+      "when": "weapons effect"
+    },
+    {
+      "find": "詞劣效應",
+      "replace": "詞劣效果",
+      "when": "word inferiority effect"
+    },
+    {
+      "find": "詞優勢效應",
+      "replace": "詞優效果",
+      "when": "word superiority effect"
+    },
+    {
+      "find": "蔡加尼克效應",
+      "replace": "蔡氏現象",
+      "when": "Zeigarnik effect"
+    }
+  ]
+}

@@ -1,0 +1,1034 @@
+{
+  "name": "物理用語（Wikipedia CGroup/Physics）",
+  "description": "改編自中文維基百科 Module:CGroup/Physics（revision 95411513），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Physics",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "構造原理",
+      "replace": "遞建原理",
+      "when": "aufbau principle"
+    },
+    {
+      "find": "俄歇",
+      "replace": "奧杰",
+      "when": "Auger"
+    },
+    {
+      "find": "阿伏伽德羅",
+      "replace": "亞佛加厥",
+      "when": "Avogadro"
+    },
+    {
+      "find": "阿伏伽德羅常量",
+      "replace": "亞佛加厥常數",
+      "when": "Avogadro constant"
+    },
+    {
+      "find": "貝克勒爾",
+      "replace": "貝克勒",
+      "when": "Becquerel"
+    },
+    {
+      "find": "貝德諾爾茨",
+      "replace": "比得諾茲",
+      "when": "Bednorz"
+    },
+    {
+      "find": "伯努利",
+      "replace": "白努利",
+      "when": "Bernoulli"
+    },
+    {
+      "find": "畢奧",
+      "replace": "必歐",
+      "when": "Biot"
+    },
+    {
+      "find": "畢奧-薩伐爾定律",
+      "replace": "必歐-沙伐定律",
+      "when": "Biot-Savart law"
+    },
+    {
+      "find": "玻爾",
+      "replace": "波耳",
+      "when": "Bohr"
+    },
+    {
+      "find": "玻爾磁子",
+      "replace": "波耳磁元",
+      "when": "Bohr magneton"
+    },
+    {
+      "find": "玻爾茲曼",
+      "replace": "波茲曼",
+      "when": "Boltzmann"
+    },
+    {
+      "find": "玻爾茲曼常數",
+      "replace": "波茲曼常數",
+      "when": "Boltzmann constant"
+    },
+    {
+      "find": "玻恩-奧本海默近似",
+      "replace": "玻恩-奧本海默近似法",
+      "when": "Born-Oppenheimer approximation"
+    },
+    {
+      "find": "波義耳",
+      "replace": "波以耳",
+      "when": "Boyle"
+    },
+    {
+      "find": "左矢",
+      "replace": "包量",
+      "when": "Bra"
+    },
+    {
+      "find": "布拉開線系",
+      "replace": "布拉克系",
+      "when": "Brackett series"
+    },
+    {
+      "find": "布蘭斯-迪克",
+      "replace": "布蘭斯-狄克",
+      "when": "Brans-Dicke theory"
+    },
+    {
+      "find": "布拉維",
+      "replace": "布拉菲",
+      "when": "Bravais"
+    },
+    {
+      "find": "布賴特-維格納",
+      "replace": "布萊特-維格納",
+      "when": "Breit-Wigner"
+    },
+    {
+      "find": "布里淵",
+      "replace": "布里元",
+      "when": "Brillouin"
+    },
+    {
+      "find": "有心力",
+      "replace": "連心力",
+      "when": "Central force"
+    },
+    {
+      "find": "查德威克",
+      "replace": "查兌克",
+      "when": "Chadwick"
+    },
+    {
+      "find": "鏈式反應",
+      "replace": "連鎖反應",
+      "when": "chain reaction"
+    },
+    {
+      "find": "荷質比",
+      "replace": "電荷質量比",
+      "when": "Charge-mass ratio"
+    },
+    {
+      "find": "粲數",
+      "replace": "魅數",
+      "when": "Charm (number)"
+    },
+    {
+      "find": "粲夸克",
+      "replace": "魅夸克",
+      "when": "Charm quark"
+    },
+    {
+      "find": "切連科夫",
+      "replace": "契忍可夫",
+      "when": "Cherenkov"
+    },
+    {
+      "find": "手徵",
+      "replace": "手性",
+      "when": "Chiral"
+    },
+    {
+      "find": "克隆",
+      "replace": "複製",
+      "when": "Clone"
+    },
+    {
+      "find": "冷聚變",
+      "replace": "冷融合",
+      "when": "Cold fusion"
+    },
+    {
+      "find": "坍縮",
+      "replace": "塌縮",
+      "when": "Collapse"
+    },
+    {
+      "find": "凝聚態",
+      "replace": "凝態",
+      "when": "Condensed matter"
+    },
+    {
+      "find": "約束聚變",
+      "replace": "局限融合",
+      "when": "Confinement fusion"
+    },
+    {
+      "find": "相長干涉",
+      "replace": "建設性干涉",
+      "when": "constructive interference"
+    },
+    {
+      "find": "判據",
+      "replace": "準則",
+      "when": "Criterion"
+    },
+    {
+      "find": "居里",
+      "replace": "居禮",
+      "when": "Curie"
+    },
+    {
+      "find": "退相干",
+      "replace": "去相干",
+      "when": "Decoherence"
+    },
+    {
+      "find": "相消干涉",
+      "replace": "破壞性干涉",
+      "when": "destructive interference"
+    },
+    {
+      "find": "德維特",
+      "replace": "德威特",
+      "when": "DeWitt"
+    },
+    {
+      "find": "做了功",
+      "replace": "作了功",
+      "when": "did work"
+    },
+    {
+      "find": "電介質",
+      "replace": "介電質",
+      "when": "dielectric"
+    },
+    {
+      "find": "電介體",
+      "replace": "介電質",
+      "when": "dielectric"
+    },
+    {
+      "find": "介電體",
+      "replace": "介電質",
+      "when": "dielectric"
+    },
+    {
+      "find": "電介質強度",
+      "replace": "介電強度",
+      "when": "Dielectric strength"
+    },
+    {
+      "find": "衍射",
+      "replace": "繞射",
+      "when": "Diffraction"
+    },
+    {
+      "find": "量綱",
+      "replace": "因次",
+      "when": "Dimension"
+    },
+    {
+      "find": "耗散力",
+      "replace": "耗能力",
+      "when": "dissipative force"
+    },
+    {
+      "find": "做變速圓周運動",
+      "replace": "作變速率圓周運動",
+      "when": "do a non-uniform circular motion"
+    },
+    {
+      "find": "做勻速圓周運動",
+      "replace": "作等速率圓周運動",
+      "when": "do a uniform circular motion"
+    },
+    {
+      "find": "做勻速直線運動",
+      "replace": "作等速直線運動",
+      "when": "do a uniform linear motion"
+    },
+    {
+      "find": "做勻速運動",
+      "replace": "作等速運動",
+      "when": "do a uniform motion"
+    },
+    {
+      "find": "做負功",
+      "replace": "作負功",
+      "when": "do negative work"
+    },
+    {
+      "find": "做正功",
+      "replace": "作正功",
+      "when": "do positive work"
+    },
+    {
+      "find": "做功",
+      "replace": "作功",
+      "when": "do work"
+    },
+    {
+      "find": "多普勒",
+      "replace": "都卜勒",
+      "when": "Doppler"
+    },
+    {
+      "find": "d夸克",
+      "replace": "下夸克",
+      "when": "down quark"
+    },
+    {
+      "find": "拖拽",
+      "replace": "拖曳",
+      "when": "Dragging"
+    },
+    {
+      "find": "液力變矩器",
+      "replace": "扭矩轉換器",
+      "when": "Drehmomentwandler"
+    },
+    {
+      "find": "扭力變矩器",
+      "replace": "扭矩轉換器",
+      "when": "Drehmomentwandler"
+    },
+    {
+      "find": "德魯德",
+      "replace": "德汝德",
+      "when": "Drude"
+    },
+    {
+      "find": "杜隆-珀蒂定律",
+      "replace": "杜隆-泊替定律",
+      "when": "Dulong-Petit law"
+    },
+    {
+      "find": "電偶極子",
+      "replace": "電雙級",
+      "when": "Electric dipole"
+    },
+    {
+      "find": "電勢",
+      "replace": "電位",
+      "when": "Electric field"
+    },
+    {
+      "find": "空穴",
+      "replace": "電洞",
+      "when": "Electron hole"
+    },
+    {
+      "find": "弱電相互作用",
+      "replace": "電弱交互作用",
+      "when": "Electroweak interaction"
+    },
+    {
+      "find": "能級",
+      "replace": "能階",
+      "when": "Energy level"
+    },
+    {
+      "find": "糾纏",
+      "replace": "纏結",
+      "when": "Entanglement"
+    },
+    {
+      "find": "方程",
+      "replace": "方程式",
+      "when": "Equation"
+    },
+    {
+      "find": "等勢線",
+      "replace": "等位線",
+      "when": "Equipotential line"
+    },
+    {
+      "find": "能層",
+      "replace": "動區",
+      "when": "Ergoregion"
+    },
+    {
+      "find": "能層",
+      "replace": "動圈",
+      "when": "Ergosphere"
+    },
+    {
+      "find": "歐內斯特",
+      "replace": "歐尼斯特",
+      "when": "Ernest"
+    },
+    {
+      "find": "隱失波",
+      "replace": "漸逝波",
+      "when": "evanescent wave"
+    },
+    {
+      "find": "法布里",
+      "replace": "法布立",
+      "when": "Fabry"
+    },
+    {
+      "find": "費密能級",
+      "replace": "費米能階",
+      "when": "fermi level"
+    },
+    {
+      "find": "弗廖羅夫",
+      "replace": "佛雷洛夫",
+      "when": "Flyorov"
+    },
+    {
+      "find": "分形",
+      "replace": "碎形",
+      "when": "Fractal"
+    },
+    {
+      "find": "弗蘭克",
+      "replace": "法蘭克",
+      "when": "Franck"
+    },
+    {
+      "find": "夫琅禾費衍射",
+      "replace": "夫朗和斐繞射",
+      "when": "Fraunhofer diffraction"
+    },
+    {
+      "find": "菲涅耳衍射",
+      "replace": "菲涅耳繞射",
+      "when": "Fresnel diffraction"
+    },
+    {
+      "find": "弗裡德曼",
+      "replace": "傅里德曼",
+      "when": "Friedmann"
+    },
+    {
+      "find": "函式",
+      "replace": "函數",
+      "when": "function"
+    },
+    {
+      "find": "聚變反應",
+      "replace": "融合反應",
+      "when": "Fusion reaction"
+    },
+    {
+      "find": "蓋-呂薩克",
+      "replace": "給呂薩克",
+      "when": "Gay-Lussac"
+    },
+    {
+      "find": "蓋革計數器",
+      "replace": "蓋格計數器",
+      "when": "Geiger counter"
+    },
+    {
+      "find": "格拉赫",
+      "replace": "革拉赫",
+      "when": "Gerlach, Walther"
+    },
+    {
+      "find": "大統一理論",
+      "replace": "大一統理論",
+      "when": "Grand Unified Theory"
+    },
+    {
+      "find": "引力波",
+      "replace": "重力波",
+      "when": "Gravitational wave"
+    },
+    {
+      "find": "亥維賽",
+      "replace": "黑維塞",
+      "when": "Heaviside"
+    },
+    {
+      "find": "氦聚變",
+      "replace": "氦融合",
+      "when": "Helium fusion"
+    },
+    {
+      "find": "全息",
+      "replace": "全像",
+      "when": "Holography"
+    },
+    {
+      "find": "胡克",
+      "replace": "虎克",
+      "when": "Hooke"
+    },
+    {
+      "find": "哈勃",
+      "replace": "哈伯",
+      "when": "Hubble"
+    },
+    {
+      "find": "氫聚變",
+      "replace": "氫融合",
+      "when": "Hydrogen fusion"
+    },
+    {
+      "find": "相互作用",
+      "replace": "交互作用",
+      "when": "Interaction"
+    },
+    {
+      "find": "電離輻射",
+      "replace": "游離輻射",
+      "when": "Ionizing radiation"
+    },
+    {
+      "find": "伊辛",
+      "replace": "易辛",
+      "when": "Ising"
+    },
+    {
+      "find": "同量異位素",
+      "replace": "同量素",
+      "when": "isobar"
+    },
+    {
+      "find": "同質異能躍遷",
+      "replace": "異構物躍遷",
+      "when": "isomeric transition"
+    },
+    {
+      "find": "同中子異荷素",
+      "replace": "同中素",
+      "when": "isotone"
+    },
+    {
+      "find": "湯姆孫",
+      "replace": "湯木生",
+      "when": "J. J. Thomson"
+    },
+    {
+      "find": "湯姆森",
+      "replace": "湯木生",
+      "when": "J. J. Thomson"
+    },
+    {
+      "find": "開爾文",
+      "replace": "克耳文",
+      "when": "Kelvin"
+    },
+    {
+      "find": "開普勒",
+      "replace": "克卜勒",
+      "when": "Kepler"
+    },
+    {
+      "find": "刻卜勒",
+      "replace": "克卜勒",
+      "when": "Kepler"
+    },
+    {
+      "find": "右矢",
+      "replace": "括量",
+      "when": "Ket"
+    },
+    {
+      "find": "基爾霍夫",
+      "replace": "克希荷夫",
+      "when": "Kirchhoff"
+    },
+    {
+      "find": "朗繆爾",
+      "replace": "朗繆耳",
+      "when": "Langmuir"
+    },
+    {
+      "find": "勒讓德變換",
+      "replace": "勒壤得轉換",
+      "when": "Legendre transformation"
+    },
+    {
+      "find": "楞次",
+      "replace": "冷次",
+      "when": "Lenz"
+    },
+    {
+      "find": "李納",
+      "replace": "黎納",
+      "when": "Liénard"
+    },
+    {
+      "find": "洛倫茲",
+      "replace": "勞侖茲",
+      "when": "Lorentz"
+    },
+    {
+      "find": "洛倫茨",
+      "replace": "勞侖次",
+      "when": "Lorenz"
+    },
+    {
+      "find": "宏觀量",
+      "replace": "巨觀量",
+      "when": "Macroscopic quantities"
+    },
+    {
+      "find": "磁懸浮",
+      "replace": "磁浮",
+      "when": "Maglev"
+    },
+    {
+      "find": "磁疇",
+      "replace": "磁域",
+      "when": "Magnetic domain"
+    },
+    {
+      "find": "瑪麗亞·居里",
+      "replace": "瑪麗亞·居禮",
+      "when": "Maria Curie"
+    },
+    {
+      "find": "瑪麗·居里",
+      "replace": "瑪麗·居禮",
+      "when": "Marie Curie"
+    },
+    {
+      "find": "激微波",
+      "replace": "邁射",
+      "when": "Maser"
+    },
+    {
+      "find": "麥克斯韋",
+      "replace": "馬克士威",
+      "when": "Maxwell"
+    },
+    {
+      "find": "平均自由程",
+      "replace": "平均自由徑",
+      "when": "Mean free path"
+    },
+    {
+      "find": "邁克耳孫",
+      "replace": "邁克生",
+      "when": "Michelson"
+    },
+    {
+      "find": "密立根",
+      "replace": "密立坎",
+      "when": "Millikan"
+    },
+    {
+      "find": "閔可夫斯基",
+      "replace": "閔考斯基",
+      "when": "Minkowski"
+    },
+    {
+      "find": "摩爾",
+      "replace": "莫耳",
+      "when": "Mole"
+    },
+    {
+      "find": "莫塞萊",
+      "replace": "莫色勒",
+      "when": "Moseley"
+    },
+    {
+      "find": "穆斯堡爾",
+      "replace": "梅斯堡",
+      "when": "Mossbauer"
+    },
+    {
+      "find": "電動機",
+      "replace": "馬達",
+      "when": "motor"
+    },
+    {
+      "find": "馬達",
+      "replace": "電動機",
+      "when": "motor"
+    },
+    {
+      "find": "μ子",
+      "replace": "緲子",
+      "when": "Muon"
+    },
+    {
+      "find": "μ中微子",
+      "replace": "緲微中子",
+      "when": "Muon neutrino"
+    },
+    {
+      "find": "中微子",
+      "replace": "微中子",
+      "when": "Neutrino"
+    },
+    {
+      "find": "噪聲",
+      "replace": "雜訊",
+      "when": "Noise"
+    },
+    {
+      "find": "變速圓周運動",
+      "replace": "變速率圓周運動",
+      "when": "Non-uniform circular motion"
+    },
+    {
+      "find": "核裂變",
+      "replace": "核分裂",
+      "when": "Nuclear fission"
+    },
+    {
+      "find": "核聚變",
+      "replace": "核融合",
+      "when": "Nuclear fusion"
+    },
+    {
+      "find": "核同質異能素",
+      "replace": "同核異構物",
+      "when": "Nuclear isomer"
+    },
+    {
+      "find": "核嬗變",
+      "replace": "核轉換",
+      "when": "Nuclear transmutation"
+    },
+    {
+      "find": "核素",
+      "replace": "核種",
+      "when": "Nuclide"
+    },
+    {
+      "find": "奧本海默",
+      "replace": "歐本海默",
+      "when": "Oppenheimer"
+    },
+    {
+      "find": "佯謬",
+      "replace": "悖論",
+      "when": "Paradox"
+    },
+    {
+      "find": "泡利",
+      "replace": "包立",
+      "when": "Pauli"
+    },
+    {
+      "find": "彭羅斯",
+      "replace": "潘洛斯",
+      "when": "Penrose"
+    },
+    {
+      "find": "珀羅",
+      "replace": "培若",
+      "when": "Perot"
+    },
+    {
+      "find": "攝動",
+      "replace": "微擾",
+      "when": "Perturbation"
+    },
+    {
+      "find": "物理常量",
+      "replace": "物理常數",
+      "when": "Physical constant"
+    },
+    {
+      "find": "皮埃爾·居里",
+      "replace": "皮耶·居禮",
+      "when": "Pierre Curie"
+    },
+    {
+      "find": "皮埃爾·居禮",
+      "replace": "皮耶·居禮",
+      "when": "Pierre Curie"
+    },
+    {
+      "find": "等離子體",
+      "replace": "電漿體",
+      "when": "Plasma"
+    },
+    {
+      "find": "等離子區",
+      "replace": "電漿",
+      "when": "Plasma"
+    },
+    {
+      "find": "等離子態",
+      "replace": "電漿態",
+      "when": "Plasma state"
+    },
+    {
+      "find": "泊松",
+      "replace": "卜瓦松",
+      "when": "Poisson"
+    },
+    {
+      "find": "電子偶素",
+      "replace": "正子電子偶",
+      "when": "Positronium"
+    },
+    {
+      "find": "勢能",
+      "replace": "位能",
+      "when": "Potential energy"
+    },
+    {
+      "find": "坡印亭",
+      "replace": "坡印廷",
+      "when": "Poynting"
+    },
+    {
+      "find": "壓強",
+      "replace": "壓力",
+      "when": "pressure"
+    },
+    {
+      "find": "固有時",
+      "replace": "原時",
+      "when": "Proper time"
+    },
+    {
+      "find": "夸克-膠子等離子體",
+      "replace": "夸克-膠子漿",
+      "when": "quark-gluon plasma"
+    },
+    {
+      "find": "瑞利",
+      "replace": "瑞立",
+      "when": "Rayleigh"
+    },
+    {
+      "find": "雷斯勒",
+      "replace": "萊斯納",
+      "when": "Reissner"
+    },
+    {
+      "find": "盧瑟福",
+      "replace": "拉塞福",
+      "when": "Rutherford"
+    },
+    {
+      "find": "裡德伯",
+      "replace": "芮得柏",
+      "when": "Rydberg"
+    },
+    {
+      "find": "薩哈羅夫",
+      "replace": "沙卡洛夫",
+      "when": "Sakharov"
+    },
+    {
+      "find": "薩伐爾",
+      "replace": "沙伐",
+      "when": "Savart"
+    },
+    {
+      "find": "標量",
+      "replace": "純量",
+      "when": "Scalar"
+    },
+    {
+      "find": "標勢",
+      "replace": "純量勢",
+      "when": "Scalar potential"
+    },
+    {
+      "find": "薛定諤",
+      "replace": "薛丁格",
+      "when": "Schrödinger"
+    },
+    {
+      "find": "奇點",
+      "replace": "奇異點",
+      "when": "Singularity"
+    },
+    {
+      "find": "斯涅爾",
+      "replace": "司乃耳",
+      "when": "Snell"
+    },
+    {
+      "find": "固體物理學",
+      "replace": "固態物理學",
+      "when": "Solid-state physics"
+    },
+    {
+      "find": "斯坦福",
+      "replace": "史丹佛",
+      "when": "Stanford"
+    },
+    {
+      "find": "斯塔克",
+      "replace": "史塔克",
+      "when": "Stark"
+    },
+    {
+      "find": "超靜定",
+      "replace": "靜不定",
+      "when": "Statically indeterminate"
+    },
+    {
+      "find": "斯特藩",
+      "replace": "斯特凡",
+      "when": "Stefan"
+    },
+    {
+      "find": "斯特恩-革拉赫實驗",
+      "replace": "史頓-加立克實驗",
+      "when": "Stern—Gerlach experiment"
+    },
+    {
+      "find": "施特恩",
+      "replace": "斯特恩",
+      "when": "Stern, Otto"
+    },
+    {
+      "find": "亞原子",
+      "replace": "次原子",
+      "when": "subatom"
+    },
+    {
+      "find": "薩斯坎德",
+      "replace": "色斯金",
+      "when": "Susskind"
+    },
+    {
+      "find": "快子",
+      "replace": "迅子",
+      "when": "Tachyon"
+    },
+    {
+      "find": "τ中微子",
+      "replace": "濤微中子",
+      "when": "Tau neutrino"
+    },
+    {
+      "find": "τ子",
+      "replace": "陶子",
+      "when": "Tauon"
+    },
+    {
+      "find": "做的功",
+      "replace": "作的功",
+      "when": "the work you do"
+    },
+    {
+      "find": "熱成像",
+      "replace": "熱影像",
+      "when": "Thermographic"
+    },
+    {
+      "find": "隧穿",
+      "replace": "穿隧",
+      "when": "Tunnelling"
+    },
+    {
+      "find": "湍流",
+      "replace": "亂流",
+      "when": "Turbulence"
+    },
+    {
+      "find": "不確定性原理",
+      "replace": "測不準原理",
+      "when": "Uncertainty principle"
+    },
+    {
+      "find": "欠阻尼",
+      "replace": "次阻尼",
+      "when": "Underdamped"
+    },
+    {
+      "find": "勻速圓周運動",
+      "replace": "等速率圓周運動",
+      "when": "Uniform circular motion"
+    },
+    {
+      "find": "等速圓周運動",
+      "replace": "等速率圓周運動",
+      "when": "Uniform circular motion"
+    },
+    {
+      "find": "勻速直線運動",
+      "replace": "等速直線運動",
+      "when": "Uniform linear motion"
+    },
+    {
+      "find": "勻速運動",
+      "replace": "等速運動",
+      "when": "Uniform motion"
+    },
+    {
+      "find": "唯一性定理",
+      "replace": "唯一定理",
+      "when": "Uniqueness theorem"
+    },
+    {
+      "find": "范德瓦耳斯",
+      "replace": "凡得瓦",
+      "when": "Van der Waals"
+    },
+    {
+      "find": "範德華方程",
+      "replace": "凡得瓦方程式",
+      "when": "van der Waals equation"
+    },
+    {
+      "find": "矢勢",
+      "replace": "向量勢",
+      "when": "Vector potential"
+    },
+    {
+      "find": "馮諾依曼",
+      "replace": "馮諾伊曼",
+      "when": "Von Neumann"
+    },
+    {
+      "find": "沃爾克",
+      "replace": "沃克",
+      "when": "Walker"
+    },
+    {
+      "find": "波矢",
+      "replace": "波向量",
+      "when": "Wave vector"
+    },
+    {
+      "find": "維恩",
+      "replace": "維因",
+      "when": "Wien"
+    },
+    {
+      "find": "威耳孫",
+      "replace": "威爾森",
+      "when": "Wilson"
+    },
+    {
+      "find": "威滕",
+      "replace": "維騰",
+      "when": "Witten"
+    },
+    {
+      "find": "沃爾夫岡",
+      "replace": "沃夫岡",
+      "when": "Wolfgang"
+    },
+    {
+      "find": "貝塔",
+      "replace": "貝他",
+      "when": "Β，β，beta"
+    },
+    {
+      "find": "伽馬",
+      "replace": "伽瑪",
+      "when": "Γ，γ，gamma"
+    }
+  ]
+}

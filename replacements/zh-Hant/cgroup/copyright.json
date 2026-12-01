@@ -1,0 +1,109 @@
+{
+  "name": "著作權用語（Wikipedia CGroup/Copyright）",
+  "description": "改編自中文維基百科 Module:CGroup/Copyright（revision 95292453），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Copyright",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "署名",
+      "replace": "姓名標示",
+      "when": "Attribution"
+    },
+    {
+      "find": "知識共享",
+      "replace": "創用CC",
+      "when": "Creative Commons"
+    },
+    {
+      "find": "知識共享公共許可協議",
+      "replace": "創用CC公眾授權條款",
+      "when": "Creative Commons Public License"
+    },
+    {
+      "find": "創用共用公眾授權條款",
+      "replace": "創用CC 公眾授權條款",
+      "when": "Creative Commons Public License"
+    },
+    {
+      "find": "自由軟體許可協議",
+      "replace": "自由軟體授權",
+      "when": "Free software licenses"
+    },
+    {
+      "find": "自由文件許可證",
+      "replace": "自由文件授權條款",
+      "when": "GNU Free Documentation License"
+    },
+    {
+      "find": "GNU寬通用公共許可證",
+      "replace": "GNU較寬鬆公共許可證",
+      "when": "GNU Lesser General Public License"
+    },
+    {
+      "find": "許可協議",
+      "replace": "授權條款",
+      "when": "license"
+    },
+    {
+      "find": "許可證",
+      "replace": "授權條款",
+      "when": "license"
+    },
+    {
+      "find": "許可協議",
+      "replace": "授權合約",
+      "when": "license agreement"
+    },
+    {
+      "find": "許可",
+      "replace": "授權",
+      "when": "license terms"
+    },
+    {
+      "find": "許可條款",
+      "replace": "授權條款",
+      "when": "license terms"
+    },
+    {
+      "find": "本地化",
+      "replace": "在地化",
+      "when": "Localization"
+    },
+    {
+      "find": "禁止演繹",
+      "replace": "禁止改作",
+      "when": "NoDerivs"
+    },
+    {
+      "find": "非商業性使用",
+      "replace": "非商業性",
+      "when": "NonCommercial"
+    },
+    {
+      "find": "公共許可協議",
+      "replace": "公眾授權條款",
+      "when": "public license"
+    },
+    {
+      "find": "公共授權條款",
+      "replace": "公眾授權條款",
+      "when": "public license"
+    },
+    {
+      "find": "公共許可證",
+      "replace": "公眾授權條款",
+      "when": "public license"
+    },
+    {
+      "find": "相同方式共享",
+      "replace": "相同方式分享",
+      "when": "ShareAlike"
+    },
+    {
+      "find": "世界版權公約",
+      "replace": "世界著作權公約",
+      "when": "Universal Copyright Convention"
+    }
+  ]
+}

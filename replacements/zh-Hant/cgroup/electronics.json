@@ -1,0 +1,719 @@
+{
+  "name": "電子學用語（Wikipedia CGroup/Electronics）",
+  "description": "改編自中文維基百科 Module:CGroup/Electronics（revision 94545340），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Electronics",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "受主",
+      "replace": "受體",
+      "when": "Acceptor"
+    },
+    {
+      "find": "有源",
+      "replace": "主動",
+      "when": "Active"
+    },
+    {
+      "find": "放大區",
+      "replace": "主動區",
+      "when": "Active region"
+    },
+    {
+      "find": "模擬數字轉換器",
+      "replace": "類比數位轉換器",
+      "when": "ADC"
+    },
+    {
+      "find": "光刻機",
+      "replace": "曝光機",
+      "when": "Aligner"
+    },
+    {
+      "find": "模擬",
+      "replace": "類比",
+      "when": "Analog"
+    },
+    {
+      "find": "與門",
+      "replace": "及閘",
+      "when": "AND gate"
+    },
+    {
+      "find": "特殊應用積體電路",
+      "replace": "特定應用積體電路",
+      "when": "ASIC"
+    },
+    {
+      "find": "專用積體電路",
+      "replace": "特定應用積體電路",
+      "when": "ASIC"
+    },
+    {
+      "find": "雪崩擊穿",
+      "replace": "突崩潰",
+      "when": "Avalanche breakdown"
+    },
+    {
+      "find": "雪崩光電二極體",
+      "replace": "雪崩光二極體",
+      "when": "Avalanche photodiode"
+    },
+    {
+      "find": "後道工序",
+      "replace": "後段製程",
+      "when": "BEOL"
+    },
+    {
+      "find": "後道工藝",
+      "replace": "後段製程",
+      "when": "BEOL"
+    },
+    {
+      "find": "偏置",
+      "replace": "偏壓",
+      "when": "Biasing"
+    },
+    {
+      "find": "擊穿電壓",
+      "replace": "崩潰電壓",
+      "when": "Breakdown voltage"
+    },
+    {
+      "find": "快取記憶體",
+      "replace": "快取",
+      "when": "cache"
+    },
+    {
+      "find": "載流子",
+      "replace": "載子",
+      "when": "Carrier"
+    },
+    {
+      "find": "溝道",
+      "replace": "通道",
+      "when": "Channel"
+    },
+    {
+      "find": "時鐘門控",
+      "replace": "時脈閘控",
+      "when": "Clock gating"
+    },
+    {
+      "find": "時間脈衝訊號",
+      "replace": "時鐘訊號",
+      "when": "Clock signal"
+    },
+    {
+      "find": "集電極",
+      "replace": "集極",
+      "when": "Collector"
+    },
+    {
+      "find": "集電極結",
+      "replace": "集極接面",
+      "when": "Collector junction"
+    },
+    {
+      "find": "集電結",
+      "replace": "集極接面",
+      "when": "Collector junction"
+    },
+    {
+      "find": "共模抑制比",
+      "replace": "共模拒斥比",
+      "when": "Common-mode rejection ratio"
+    },
+    {
+      "find": "節能燈",
+      "replace": "省電燈泡",
+      "when": "Compact fluorescent lamp"
+    },
+    {
+      "find": "元器件",
+      "replace": "元件",
+      "when": "Component"
+    },
+    {
+      "find": "數字模擬轉換器",
+      "replace": "數位類比轉換器",
+      "when": "DAC"
+    },
+    {
+      "find": "耗盡",
+      "replace": "空乏",
+      "when": "Depletion"
+    },
+    {
+      "find": "耗盡層",
+      "replace": "空乏層",
+      "when": "Depletion layer"
+    },
+    {
+      "find": "耗盡區",
+      "replace": "空乏區",
+      "when": "Depletion region"
+    },
+    {
+      "find": "器件",
+      "replace": "元件",
+      "when": "Device"
+    },
+    {
+      "find": "數字",
+      "replace": "數位",
+      "when": "Digital"
+    },
+    {
+      "find": "分立器件",
+      "replace": "離散元件",
+      "when": "Discrete component"
+    },
+    {
+      "find": "施主",
+      "replace": "施體",
+      "when": "Donor"
+    },
+    {
+      "find": "漏極",
+      "replace": "汲極",
+      "when": "Drain"
+    },
+    {
+      "find": "數字訊號處理器",
+      "replace": "數位訊號處理器",
+      "when": "DSP"
+    },
+    {
+      "find": "厄利效應",
+      "replace": "爾利效應",
+      "when": "Early effect"
+    },
+    {
+      "find": "鎮流器",
+      "replace": "安定器",
+      "when": "Electrical ballast"
+    },
+    {
+      "find": "電氣工程",
+      "replace": "電機工程",
+      "when": "Electrical engineering"
+    },
+    {
+      "find": "空穴",
+      "replace": "電洞",
+      "when": "Electron hole"
+    },
+    {
+      "find": "電子遷移率",
+      "replace": "電子移動率",
+      "when": "Electron mobility"
+    },
+    {
+      "find": "發射極",
+      "replace": "射極",
+      "when": "Emitter"
+    },
+    {
+      "find": "射極跟隨器",
+      "replace": "射極隨耦器",
+      "when": "Emitter follower"
+    },
+    {
+      "find": "發射極結",
+      "replace": "射極接面",
+      "when": "Emitter junction"
+    },
+    {
+      "find": "發射結",
+      "replace": "射極接面",
+      "when": "Emitter junction"
+    },
+    {
+      "find": "外延",
+      "replace": "磊晶",
+      "when": "Epitaxy"
+    },
+    {
+      "find": "刻蝕",
+      "replace": "蝕刻",
+      "when": "Etching"
+    },
+    {
+      "find": "激勵表",
+      "replace": "激發表",
+      "when": "Excitation table"
+    },
+    {
+      "find": "飛兆半導體公司",
+      "replace": "快捷半導體公司",
+      "when": "Fairchild Semiconductor"
+    },
+    {
+      "find": "反饋",
+      "replace": "回饋",
+      "when": "Feedback"
+    },
+    {
+      "find": "前道工序",
+      "replace": "前段製程",
+      "when": "FEOL"
+    },
+    {
+      "find": "前道工藝",
+      "replace": "前段製程",
+      "when": "FEOL"
+    },
+    {
+      "find": "場效應電晶體",
+      "replace": "場效電晶體",
+      "when": "Field Effect Transistor"
+    },
+    {
+      "find": "柔性製造系統",
+      "replace": "彈性製造系統",
+      "when": "Flexible Manufacturing System"
+    },
+    {
+      "find": "觸發器",
+      "replace": "正反器",
+      "when": "Flip-flop"
+    },
+    {
+      "find": "熒光",
+      "replace": "螢光",
+      "when": "Fluorescent"
+    },
+    {
+      "find": "正向",
+      "replace": "順向",
+      "when": "Forward"
+    },
+    {
+      "find": "十四段數碼管",
+      "replace": "十四段顯示器",
+      "when": "Fourteen-segment display"
+    },
+    {
+      "find": "柵極",
+      "replace": "閘極",
+      "when": "Gate"
+    },
+    {
+      "find": "發生器",
+      "replace": "產生器",
+      "when": "generator"
+    },
+    {
+      "find": "格芯",
+      "replace": "格羅方德",
+      "when": "GlobalFoundries"
+    },
+    {
+      "find": "硬烘乾",
+      "replace": "硬烤",
+      "when": "Hard baking??"
+    },
+    {
+      "find": "異質結",
+      "replace": "異質接面",
+      "when": "Heterojunction"
+    },
+    {
+      "find": "金滷燈",
+      "replace": "高強度氣體放電燈",
+      "when": "High-intensity discharge"
+    },
+    {
+      "find": "絕緣柵雙極電晶體",
+      "replace": "絕緣閘雙極電晶體",
+      "when": "IGBT"
+    },
+    {
+      "find": "離子注入",
+      "replace": "離子佈植",
+      "when": "Ion implantation"
+    },
+    {
+      "find": "IP核",
+      "replace": "矽智財",
+      "when": "IP core"
+    },
+    {
+      "find": "結型場效電晶體",
+      "replace": "接面場效電晶體",
+      "when": "JFET"
+    },
+    {
+      "find": "結電容",
+      "replace": "接面電容",
+      "when": "Junction capacitance"
+    },
+    {
+      "find": "結型",
+      "replace": "接面型",
+      "when": "Junctional"
+    },
+    {
+      "find": "鎖存器",
+      "replace": "閂鎖",
+      "when": "Latch"
+    },
+    {
+      "find": "邏輯器件",
+      "replace": "邏輯裝置",
+      "when": "logic device"
+    },
+    {
+      "find": "邏輯綜合",
+      "replace": "邏輯合成",
+      "when": "logic synthesis"
+    },
+    {
+      "find": "大規模積體電路",
+      "replace": "大型積體電路",
+      "when": "LSI"
+    },
+    {
+      "find": "掩模",
+      "replace": "光罩",
+      "when": "Mask"
+    },
+    {
+      "find": "掩膜",
+      "replace": "光罩",
+      "when": "Mask"
+    },
+    {
+      "find": "光掩模",
+      "replace": "光罩",
+      "when": "Mask"
+    },
+    {
+      "find": "混合訊號",
+      "replace": "混訊",
+      "when": "Mixed-singal"
+    },
+    {
+      "find": "金氧半導體場效電晶體",
+      "replace": "金屬氧化物半導體場效電晶體",
+      "when": "MOSFET"
+    },
+    {
+      "find": "資料選擇器",
+      "replace": "數據多工器",
+      "when": "Multiplexer"
+    },
+    {
+      "find": "多諧振盪器",
+      "replace": "複振器",
+      "when": "Multivibrator"
+    },
+    {
+      "find": "與非門",
+      "replace": "反及閘",
+      "when": "NAND gate"
+    },
+    {
+      "find": "與非邏輯",
+      "replace": "反及邏輯",
+      "when": "NAND logic"
+    },
+    {
+      "find": "九段數碼管",
+      "replace": "九段顯示器",
+      "when": "Nine-segment display"
+    },
+    {
+      "find": "數字管",
+      "replace": "數位管",
+      "when": "Nixie tube"
+    },
+    {
+      "find": "數碼管",
+      "replace": "數位管",
+      "when": "Nixie tube"
+    },
+    {
+      "find": "噪聲",
+      "replace": "雜訊",
+      "when": "Noise"
+    },
+    {
+      "find": "或非門",
+      "replace": "反或閘",
+      "when": "NOR gate"
+    },
+    {
+      "find": "或非邏輯",
+      "replace": "反或邏輯",
+      "when": "NOR logic"
+    },
+    {
+      "find": "非門",
+      "replace": "反閘",
+      "when": "NOT gate gate"
+    },
+    {
+      "find": "或門",
+      "replace": "或閘",
+      "when": "OR gate"
+    },
+    {
+      "find": "無源濾波器",
+      "replace": "被動式濾波器",
+      "when": "Passive filter"
+    },
+    {
+      "find": "光刻",
+      "replace": "微影",
+      "when": "Photolithography"
+    },
+    {
+      "find": "光掩模",
+      "replace": "光罩",
+      "when": "Photomask"
+    },
+    {
+      "find": "光刻膠",
+      "replace": "光阻劑",
+      "when": "Photoresist"
+    },
+    {
+      "find": "太陽能光伏",
+      "replace": "太陽能光電",
+      "when": "Photovoltaics"
+    },
+    {
+      "find": "光伏",
+      "replace": "太陽能光電",
+      "when": "Photovoltaics"
+    },
+    {
+      "find": "夾斷",
+      "replace": "夹止",
+      "when": "Pinch off"
+    },
+    {
+      "find": "P-N結",
+      "replace": "P-N接面",
+      "when": "PN junction"
+    },
+    {
+      "find": "功率因數",
+      "replace": "功率因素",
+      "when": "Power factor"
+    },
+    {
+      "find": "逆變器",
+      "replace": "變流器",
+      "when": "Power inverter"
+    },
+    {
+      "find": "脈衝逆變器",
+      "replace": "變流器",
+      "when": "Power inverter"
+    },
+    {
+      "find": "工頻",
+      "replace": "電源頻率",
+      "when": "Power line frequency"
+    },
+    {
+      "find": "工藝",
+      "replace": "製程",
+      "when": "Process"
+    },
+    {
+      "find": "可程式設計",
+      "replace": "可程式化",
+      "when": "programmable"
+    },
+    {
+      "find": "可程式設計陣列邏輯",
+      "replace": "可程式化陣列邏輯",
+      "when": "Programmable Array Logic"
+    },
+    {
+      "find": "可程式設計邏輯閘陣列",
+      "replace": "可程式化邏輯閘陣列",
+      "when": "Programmable Gate Array"
+    },
+    {
+      "find": "可程式設計邏輯陣列",
+      "replace": "可程式化邏輯陣列",
+      "when": "Programmable Logic Array"
+    },
+    {
+      "find": "保護繼電器",
+      "replace": "保護電驛",
+      "when": "Protective relay"
+    },
+    {
+      "find": "競爭冒險",
+      "replace": "競爭危害",
+      "when": "Race harzard"
+    },
+    {
+      "find": "只讀儲存器",
+      "replace": "唯讀記憶體",
+      "when": "RAM"
+    },
+    {
+      "find": "可重構計算",
+      "replace": "可重組計算",
+      "when": "Reconfigurable computing"
+    },
+    {
+      "find": "反向",
+      "replace": "逆向",
+      "when": "Reverse"
+    },
+    {
+      "find": "紋波",
+      "replace": "漣波",
+      "when": "Ripple"
+    },
+    {
+      "find": "取樣",
+      "replace": "抽樣",
+      "when": "Sampling"
+    },
+    {
+      "find": "標量",
+      "replace": "純量",
+      "when": "Scalar"
+    },
+    {
+      "find": "肖特基",
+      "replace": "蕭特基",
+      "when": "Schottky"
+    },
+    {
+      "find": "讀出放大器",
+      "replace": "感測放大器",
+      "when": "sense amplifier"
+    },
+    {
+      "find": "時序邏輯",
+      "replace": "序向邏輯",
+      "when": "Sequential logic"
+    },
+    {
+      "find": "七段數碼管",
+      "replace": "七段顯示器",
+      "when": "Seven-segment display"
+    },
+    {
+      "find": "可控矽",
+      "replace": "矽控整流器",
+      "when": "Silicon controlled rectifier"
+    },
+    {
+      "find": "十六段數碼管",
+      "replace": "十六段顯示器",
+      "when": "Sixteen-segment display"
+    },
+    {
+      "find": "軟烘乾",
+      "replace": "軟烤",
+      "when": "Soft baking??"
+    },
+    {
+      "find": "啟輝器",
+      "replace": "啟動器",
+      "when": "Starting"
+    },
+    {
+      "find": "襯底",
+      "replace": "基板",
+      "when": "Substrate"
+    },
+    {
+      "find": "亞閾值",
+      "replace": "次臨界",
+      "when": "Subthreshold"
+    },
+    {
+      "find": "疊加定理",
+      "replace": "重疊定理",
+      "when": "Superposition theorem"
+    },
+    {
+      "find": "封裝內系統",
+      "replace": "封裝體系",
+      "when": "System in package, SiP"
+    },
+    {
+      "find": "單片系統",
+      "replace": "單晶片系統",
+      "when": "System on a chip, SoC"
+    },
+    {
+      "find": "流片",
+      "replace": "下線",
+      "when": "Tape-out"
+    },
+    {
+      "find": "傳輸門",
+      "replace": "傳輸閘",
+      "when": "Transmission gate"
+    },
+    {
+      "find": "臺灣積體電路製造",
+      "replace": "台灣積體電路製造",
+      "when": "TSM(C)"
+    },
+    {
+      "find": "單相串勵電動機",
+      "replace": "交流整流子電動機",
+      "when": "Universal motor"
+    },
+    {
+      "find": "工頻",
+      "replace": "電源頻率",
+      "when": "Utility frequency"
+    },
+    {
+      "find": "超大規模積體電路",
+      "replace": "超大型積體電路",
+      "when": "VLSI"
+    },
+    {
+      "find": "引線鍵合",
+      "replace": "打線接合",
+      "when": "Wire bonding"
+    },
+    {
+      "find": "同或門",
+      "replace": "反互斥或閘",
+      "when": "XNOR gate"
+    },
+    {
+      "find": "同或邏輯",
+      "replace": "反互斥或邏輯",
+      "when": "XNOR logic"
+    },
+    {
+      "find": "異或",
+      "replace": "互斥或",
+      "when": "XOR"
+    },
+    {
+      "find": "異或門",
+      "replace": "互斥或閘",
+      "when": "XOR gate"
+    },
+    {
+      "find": "異或邏輯",
+      "replace": "互斥或邏輯",
+      "when": "XOR logic"
+    },
+    {
+      "find": "齊納二極體",
+      "replace": "稽納二極體",
+      "when": "Zener diode"
+    }
+  ]
+}

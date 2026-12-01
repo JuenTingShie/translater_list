@@ -1,0 +1,39 @@
+{
+  "name": "哲學用語（Wikipedia CGroup/Philosophy）",
+  "description": "改編自中文維基百科 Module:CGroup/Philosophy（revision 84805772），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Philosophy",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "阿爾都塞",
+      "replace": "阿圖塞",
+      "when": "Althusser"
+    },
+    {
+      "find": "加繆",
+      "replace": "卡繆",
+      "when": "Camus"
+    },
+    {
+      "find": "奧伊肯",
+      "replace": "倭鏗",
+      "when": "Eucken"
+    },
+    {
+      "find": "拉康",
+      "replace": "拉岡",
+      "when": "Lacan"
+    },
+    {
+      "find": "薩特",
+      "replace": "沙特",
+      "when": "Sartre, Jean-Paul"
+    },
+    {
+      "find": "伊壁鳩魯",
+      "replace": "伊比鳩魯",
+      "when": "Ἐπίκουρος"
+    }
+  ]
+}

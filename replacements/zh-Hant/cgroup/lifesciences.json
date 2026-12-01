@@ -1,0 +1,3084 @@
+{
+  "name": "生命科學用語（Wikipedia CGroup/Lifesciences）",
+  "description": "改編自中文維基百科 Module:CGroup/Lifesciences（revision 94946150），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Lifesciences",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "碳糖",
+      "replace": "碳醣",
+      "when": "-ose"
+    },
+    {
+      "find": "榛蚶",
+      "replace": "船魁蛤",
+      "when": "<i>A. avellana</i>"
+    },
+    {
+      "find": "布氏蚶",
+      "replace": "布氏魁蛤",
+      "when": "<i>A. boucardi</i>"
+    },
+    {
+      "find": "中國海大銼蛤",
+      "replace": "大黃狐蛤",
+      "when": "<i>A. marissinica</i>"
+    },
+    {
+      "find": "舟蚶",
+      "replace": "鷹翼魁蛤",
+      "when": "<i>A. navicularis</i>"
+    },
+    {
+      "find": "偏脹蚶",
+      "replace": "鞋魁蛤",
+      "when": "<i>A. ventricosa</i>"
+    },
+    {
+      "find": "擬南芥",
+      "replace": "阿拉伯芥",
+      "when": "<i>Arabidopsis thaliana</i>"
+    },
+    {
+      "find": "蚶屬",
+      "replace": "魁蛤屬",
+      "when": "<i>Arca</i>"
+    },
+    {
+      "find": "劍蟶屬",
+      "replace": "刀蟶屬",
+      "when": "<i>Ensis</i>"
+    },
+    {
+      "find": "線形蟲動物門",
+      "replace": "線形動物門",
+      "when": "<i>Nematomorpha</i>"
+    },
+    {
+      "find": "脫落酸",
+      "replace": "離層素",
+      "when": "abscisic acid"
+    },
+    {
+      "find": "穎蠟蟬科",
+      "replace": "小頭飛蝨科",
+      "when": "Achilidae"
+    },
+    {
+      "find": "仁蚧科",
+      "replace": "仁介殼蟲科",
+      "when": "Aclerdidae"
+    },
+    {
+      "find": "啟用",
+      "replace": "活化",
+      "when": "activate"
+    },
+    {
+      "find": "啟用劑",
+      "replace": "活化劑",
+      "when": "activator"
+    },
+    {
+      "find": "接頭蛋白",
+      "replace": "轉接蛋白",
+      "when": "adaptor protein"
+    },
+    {
+      "find": "促腎上腺皮質激素",
+      "replace": "促腎上腺皮質素",
+      "when": "adrenocorticotropic hormone"
+    },
+    {
+      "find": "瓊脂",
+      "replace": "洋菜",
+      "when": "agar"
+    },
+    {
+      "find": "森林漏斗蛛",
+      "replace": "緣草蛛",
+      "when": "Agelena silvatica"
+    },
+    {
+      "find": "漏斗蛛",
+      "replace": "草蛛",
+      "when": "Agelenid"
+    },
+    {
+      "find": "激動劑",
+      "replace": "促效劑",
+      "when": "agonist"
+    },
+    {
+      "find": "闊莢合歡",
+      "replace": "大葉合歡",
+      "when": "Albizia lebbeck"
+    },
+    {
+      "find": "醛糖",
+      "replace": "醛醣",
+      "when": "aldose"
+    },
+    {
+      "find": "華麗異漏蛛",
+      "replace": "小草蛛",
+      "when": "Allagelena opulenta"
+    },
+    {
+      "find": "別構",
+      "replace": "異位",
+      "when": "allosteric"
+    },
+    {
+      "find": "榿木屬",
+      "replace": "赤楊屬",
+      "when": "Alnus"
+    },
+    {
+      "find": "臺灣榿木",
+      "replace": "臺灣赤楊",
+      "when": "Alnus formosana"
+    },
+    {
+      "find": "尼泊爾榿木",
+      "replace": "尼泊爾赤楊",
+      "when": "Alnus nepalensis"
+    },
+    {
+      "find": "尖尾芋",
+      "replace": "尖尾姑婆芋",
+      "when": "Alocasia cucullata"
+    },
+    {
+      "find": "熱亞海芋",
+      "replace": "蘭嶼姑婆芋",
+      "when": "Alocasia macrorrhizos"
+    },
+    {
+      "find": "氨基",
+      "replace": "胺基",
+      "when": "amino group"
+    },
+    {
+      "find": "氨醯",
+      "replace": "胺醯",
+      "when": "aminoacyl-"
+    },
+    {
+      "find": "氨肽酶",
+      "replace": "胺肽酶",
+      "when": "aminopeptidase"
+    },
+    {
+      "find": "兩棲綱",
+      "replace": "兩生綱",
+      "when": "Amphibia"
+    },
+    {
+      "find": "草腹鏈蛇",
+      "replace": "花浪蛇",
+      "when": "Amphiesma stolata"
+    },
+    {
+      "find": "澱粉樣物質",
+      "replace": "類澱粉蛋白",
+      "when": "amyloid"
+    },
+    {
+      "find": "蛋白同化甾類",
+      "replace": "同化類固醇",
+      "when": "anabolic steroid"
+    },
+    {
+      "find": "香青屬",
+      "replace": "籟簫屬",
+      "when": "Anaphalis"
+    },
+    {
+      "find": "永澤香青",
+      "replace": "永澤籟蕭",
+      "when": "Anaphalis nagasawae"
+    },
+    {
+      "find": "尼泊爾香青",
+      "replace": "尼泊爾籟簫",
+      "when": "Anaphalis nepalensis"
+    },
+    {
+      "find": "須彌香青",
+      "replace": "能高籟簫",
+      "when": "Anaphalis royleana"
+    },
+    {
+      "find": "地蜂科",
+      "replace": "地花蜂科",
+      "when": "Andrenidae"
+    },
+    {
+      "find": "阿內蛛屬",
+      "replace": "粗腳姬蛛屬",
+      "when": "Anelosimus"
+    },
+    {
+      "find": "蓮座蕨",
+      "replace": "觀音座蓮",
+      "when": "Angiopteris"
+    },
+    {
+      "find": "血管緊張素",
+      "replace": "血管收縮素",
+      "when": "angiotensin"
+    },
+    {
+      "find": "臺灣銀線蘭",
+      "replace": "臺灣金線蓮",
+      "when": "Anoectochilus formosanus"
+    },
+    {
+      "find": "巨圓臀大蜓",
+      "replace": "無霸勾蜓",
+      "when": "Anotogaster sieboldii"
+    },
+    {
+      "find": "蟻形甲",
+      "replace": "蟻形蟲",
+      "when": "Anthicidae"
+    },
+    {
+      "find": "山地五月茶",
+      "replace": "枯里珍",
+      "when": "Antidesma montanum"
+    },
+    {
+      "find": "抗原呈遞細胞",
+      "replace": "抗原呈現細胞",
+      "when": "antigen-presenting cell"
+    },
+    {
+      "find": "蚜科",
+      "replace": "常蚜科",
+      "when": "Aphididae"
+    },
+    {
+      "find": "脊冠葉蟬科",
+      "replace": "緣脊葉蟬科",
+      "when": "Aphrodidae"
+    },
+    {
+      "find": "脫輔基酶",
+      "replace": "去輔基酶",
+      "when": "apoenzyme"
+    },
+    {
+      "find": "質體外途徑",
+      "replace": "原生質體外路徑",
+      "when": "apoplast pathway"
+    },
+    {
+      "find": "質體外運輸",
+      "replace": "原生質體外運輸",
+      "when": "apoplast transport"
+    },
+    {
+      "find": "園蛛科",
+      "replace": "金蛛科",
+      "when": "Araneidae"
+    },
+    {
+      "find": "蚶科",
+      "replace": "魁蛤科",
+      "when": "Arcidae"
+    },
+    {
+      "find": "蚶目",
+      "replace": "魁蛤目",
+      "when": "Arcoida"
+    },
+    {
+      "find": "桄榔屬",
+      "replace": "山棕屬",
+      "when": "Arenga"
+    },
+    {
+      "find": "天冬醯胺",
+      "replace": "天門冬醯胺",
+      "when": "asparagine"
+    },
+    {
+      "find": "天冬醯氨醯",
+      "replace": "天門冬醯胺醯",
+      "when": "asparaginyl-"
+    },
+    {
+      "find": "天冬胺酸",
+      "replace": "天門冬胺酸",
+      "when": "aspartic acid"
+    },
+    {
+      "find": "天冬氨醯",
+      "replace": "天門冬胺醯",
+      "when": "aspartyl-"
+    },
+    {
+      "find": "阿爾泰狗娃花",
+      "replace": "臺東鐵桿蒿",
+      "when": "Aster altaicus"
+    },
+    {
+      "find": "普陀狗娃花",
+      "replace": "濱狗娃花",
+      "when": "Aster arenarius"
+    },
+    {
+      "find": "臺巖紫菀",
+      "replace": "臺灣山白蘭",
+      "when": "Aster formosanus"
+    },
+    {
+      "find": "大埔紫菀",
+      "replace": "大武山紫菀",
+      "when": "Aster itsunboshi"
+    },
+    {
+      "find": "山馬蘭",
+      "replace": "傷食草",
+      "when": "Aster lautureanus"
+    },
+    {
+      "find": "臺北狗娃花",
+      "replace": "臺灣狗娃花",
+      "when": "Aster oldhamii"
+    },
+    {
+      "find": "氈毛馬蘭",
+      "replace": "島田氏雞兒腸",
+      "when": "Aster shimadae"
+    },
+    {
+      "find": "鏈蚧",
+      "replace": "鏈介殼蟲",
+      "when": "Asterolecaniidae"
+    },
+    {
+      "find": "星球屬",
+      "replace": "有星屬",
+      "when": "Astrophytum"
+    },
+    {
+      "find": "瑞鳳玉",
+      "replace": "多角仙人球",
+      "when": "Astrophytum capricorne"
+    },
+    {
+      "find": "鸞鳳玉",
+      "replace": "多蕊仙人球",
+      "when": "Astrophytum myriostigma"
+    },
+    {
+      "find": "般若",
+      "replace": "裝飾仙人球",
+      "when": "Astrophytum ornatum"
+    },
+    {
+      "find": "心房鈉尿肽",
+      "replace": "心房排鈉肽",
+      "when": "atrial natriuretic peptide"
+    },
+    {
+      "find": "卷象科",
+      "replace": "捲葉象鼻蟲科",
+      "when": "Attelabidae"
+    },
+    {
+      "find": "常染色體",
+      "replace": "體染色體",
+      "when": "autosome"
+    },
+    {
+      "find": "自養",
+      "replace": "自營",
+      "when": "autotroph"
+    },
+    {
+      "find": "簕竹屬",
+      "replace": "蓬萊竹屬",
+      "when": "Bambusa"
+    },
+    {
+      "find": "印度簕竹",
+      "replace": "茨竹",
+      "when": "Bambusa bambos"
+    },
+    {
+      "find": "吊絲球竹",
+      "replace": "南洋竹",
+      "when": "Bambusa beecheyana"
+    },
+    {
+      "find": "孝順竹",
+      "replace": "蓬萊竹",
+      "when": "Bambusa multiplex"
+    },
+    {
+      "find": "米篩竹",
+      "replace": "八芝蘭竹",
+      "when": "Bambusa pachinensis"
+    },
+    {
+      "find": "玉蕊屬",
+      "replace": "棋盤腳樹屬",
+      "when": "Barringtonia"
+    },
+    {
+      "find": "嗜鹼性粒細胞",
+      "replace": "嗜鹼性球",
+      "when": "basophil granulocyte"
+    },
+    {
+      "find": "臺灣尾溪蟌",
+      "replace": "短尾幽蟌",
+      "when": "Bayadera brevicauda"
+    },
+    {
+      "find": "雙名法",
+      "replace": "二名法",
+      "when": "binomial nomenclature"
+    },
+    {
+      "find": "壺苞苔",
+      "replace": "壺包蘚",
+      "when": "Blasiales"
+    },
+    {
+      "find": "血細胞",
+      "replace": "血球",
+      "when": "blood cell"
+    },
+    {
+      "find": "印跡",
+      "replace": "墨點",
+      "when": "blot"
+    },
+    {
+      "find": "水篩屬",
+      "replace": "簀藻屬",
+      "when": "Blyxa"
+    },
+    {
+      "find": "無尾水篩",
+      "replace": "瘤果簀藻",
+      "when": "Blyxa aubertii"
+    },
+    {
+      "find": "隆金龜科",
+      "replace": "厚角金龜科",
+      "when": "Bolboceratidae"
+    },
+    {
+      "find": "穴甲",
+      "replace": "長蕈蟲",
+      "when": "Bothrideridae"
+    },
+    {
+      "find": "伯樂樹",
+      "replace": "鐘萼木",
+      "when": "Bretschneidera"
+    },
+    {
+      "find": "蘚類植物門",
+      "replace": "苔類植物門",
+      "when": "Bryophyta"
+    },
+    {
+      "find": "吉丁科",
+      "replace": "吉丁蟲科",
+      "when": "Buprestidae"
+    },
+    {
+      "find": "蝦脊蘭",
+      "replace": "根節蘭",
+      "when": "Calanthe"
+    },
+    {
+      "find": "澤瀉蝦脊蘭",
+      "replace": "細點根節蘭",
+      "when": "Calanthe alismifolia"
+    },
+    {
+      "find": "流蘇蝦脊蘭",
+      "replace": "羽唇根節蘭",
+      "when": "Calanthe alpina"
+    },
+    {
+      "find": "弧距蝦脊蘭",
+      "replace": "尾唇根節蘭",
+      "when": "Calanthe arcuata"
+    },
+    {
+      "find": "臺灣蝦脊蘭",
+      "replace": "阿里山根節蘭",
+      "when": "Calanthe arisanensis"
+    },
+    {
+      "find": "劍葉蝦脊蘭",
+      "replace": "長葉根節蘭",
+      "when": "Calanthe davidii"
+    },
+    {
+      "find": "鉤距蝦脊蘭",
+      "replace": "細花根節蘭",
+      "when": "Calanthe graciliflora"
+    },
+    {
+      "find": "鐮萼蝦脊蘭",
+      "replace": "反捲根節蘭",
+      "when": "Calanthe puberula"
+    },
+    {
+      "find": "大黃花蝦脊蘭",
+      "replace": "黃根節蘭",
+      "when": "Calanthe striata"
+    },
+    {
+      "find": "三稜蝦脊蘭",
+      "replace": "三板根節蘭",
+      "when": "Calanthe tricarinata"
+    },
+    {
+      "find": "鈣通道",
+      "replace": "鈣離子通道",
+      "when": "calcium channel"
+    },
+    {
+      "find": "扇角甲科",
+      "replace": "細櫛角蟲科",
+      "when": "Callirhipidae"
+    },
+    {
+      "find": "紅千層屬",
+      "replace": "瓶刷子樹屬",
+      "when": "Callistemon"
+    },
+    {
+      "find": "茉欒藤屬",
+      "replace": "耳節藤屬",
+      "when": "Camonea"
+    },
+    {
+      "find": "茉欒藤",
+      "replace": "毛耳節藤",
+      "when": "Camonea pilosa"
+    },
+    {
+      "find": "傘花茉欒藤",
+      "replace": "繖花耳節藤",
+      "when": "Camonea umbellata"
+    },
+    {
+      "find": "掌葉茉欒藤",
+      "replace": "掌葉耳節藤",
+      "when": "Camonea vitifolia"
+    },
+    {
+      "find": "清溪蟹",
+      "replace": "明溪蟹",
+      "when": "Candidiopotamon"
+    },
+    {
+      "find": "花螢科",
+      "replace": "菊虎科",
+      "when": "Cantharidae"
+    },
+    {
+      "find": "步甲",
+      "replace": "步行蟲",
+      "when": "Carabidae"
+    },
+    {
+      "find": "氨甲酸",
+      "replace": "胺甲酸",
+      "when": "carbamic acid"
+    },
+    {
+      "find": "氨甲醯",
+      "replace": "胺甲醯",
+      "when": "carbamoyl-"
+    },
+    {
+      "find": "糖類",
+      "replace": "醣類",
+      "when": "carbohydrate"
+    },
+    {
+      "find": "糖化學",
+      "replace": "醣化學",
+      "when": "carbohydrate chemistry"
+    },
+    {
+      "find": "鵝耳櫪屬",
+      "replace": "千金榆屬",
+      "when": "Carpinus"
+    },
+    {
+      "find": "太魯閣鵝耳櫪",
+      "replace": "太魯閣千金榆",
+      "when": "Carpinus hebestroma"
+    },
+    {
+      "find": "阿里山鵝耳櫪",
+      "replace": "阿里山千金榆",
+      "when": "Carpinus kawakamii"
+    },
+    {
+      "find": "黑貓跳蛛",
+      "replace": "橙黃蠅虎",
+      "when": "Carrhotus xanthogramma"
+    },
+    {
+      "find": "裂木蝨科",
+      "replace": "錦葵木蝨科",
+      "when": "Carsidaridae"
+    },
+    {
+      "find": "凱氏帶",
+      "replace": "卡氏帶",
+      "when": "Casparian strip"
+    },
+    {
+      "find": "錐栗屬",
+      "replace": "栲屬",
+      "when": "Castanopsis"
+    },
+    {
+      "find": "百金花屬",
+      "replace": "百金屬",
+      "when": "Centaurium"
+    },
+    {
+      "find": "黃蘭屬",
+      "replace": "肖頭蕊蘭屬",
+      "when": "Cephalantheropsis"
+    },
+    {
+      "find": "鈴花黃蘭",
+      "replace": "細葉肖頭蕊蘭",
+      "when": "Cephalantheropsis halconensis"
+    },
+    {
+      "find": "白花黃蘭",
+      "replace": "三伯肖頭蕊蘭",
+      "when": "Cephalantheropsis longipes"
+    },
+    {
+      "find": "鏈式反應",
+      "replace": "連鎖反應",
+      "when": "chain reaction"
+    },
+    {
+      "find": "鏈反應",
+      "replace": "連鎖反應",
+      "when": "chain reaction"
+    },
+    {
+      "find": "查戈夫",
+      "replace": "查加夫",
+      "when": "Chargaff"
+    },
+    {
+      "find": "叉柱蘭屬",
+      "replace": "指柱蘭屬",
+      "when": "Cheirostylis"
+    },
+    {
+      "find": "縮頭甲",
+      "replace": "縮頭花蚤",
+      "when": "Chelonariidae"
+    },
+    {
+      "find": "衣原體",
+      "replace": "披衣菌",
+      "when": "Chlamydia"
+    },
+    {
+      "find": "衣原體門",
+      "replace": "披衣菌門",
+      "when": "Chlamydiae"
+    },
+    {
+      "find": "葉甲科",
+      "replace": "金花蟲科",
+      "when": "Chrysomelidae"
+    },
+    {
+      "find": "麗蛛屬",
+      "replace": "金姬蛛屬",
+      "when": "Chrysso"
+    },
+    {
+      "find": "肉桂醛",
+      "replace": "桂皮醛",
+      "when": "cinnamaldehyde"
+    },
+    {
+      "find": "菱蠟蟬科",
+      "replace": "菱飛蝨科",
+      "when": "Cixiidae"
+    },
+    {
+      "find": "拳甲科",
+      "replace": "拳蕈蟲科",
+      "when": "Clambidae"
+    },
+    {
+      "find": "細葉黃皮",
+      "replace": "短柱黃皮",
+      "when": "Clausena anisum-olens"
+    },
+    {
+      "find": "假黃皮",
+      "replace": "過山香",
+      "when": "Clausena excavata"
+    },
+    {
+      "find": "郭公甲",
+      "replace": "郭公蟲",
+      "when": "Cleridae"
+    },
+    {
+      "find": "刺胞動物門",
+      "replace": "刺絲胞動物門",
+      "when": "Cnidaria"
+    },
+    {
+      "find": "刺胞動物",
+      "replace": "刺絲胞動物",
+      "when": "cnidarian"
+    },
+    {
+      "find": "瓢甲科",
+      "replace": "瓢蟲科",
+      "when": "Coccinellidae"
+    },
+    {
+      "find": "鞘腹蛛屬",
+      "replace": "鞘腹姬蛛屬",
+      "when": "Coleosoma"
+    },
+    {
+      "find": "丘腹蛛屬",
+      "replace": "菱蛛屬",
+      "when": "Coleosoma"
+    },
+    {
+      "find": "遊蛇科",
+      "replace": "黃頷蛇科",
+      "when": "Colubridae"
+    },
+    {
+      "find": "伴胞",
+      "replace": "伴細胞",
+      "when": "companion cell"
+    },
+    {
+      "find": "可的松",
+      "replace": "可體松",
+      "when": "cortisone"
+    },
+    {
+      "find": "假還陽參",
+      "replace": "假黃鵪菜",
+      "when": "Crepidiastrum"
+    },
+    {
+      "find": "克勞森甲",
+      "replace": "克勞森蟲",
+      "when": "Crowsoniellidae"
+    },
+    {
+      "find": "隱食甲",
+      "replace": "吸木蟲",
+      "when": "Cryptophagidae"
+    },
+    {
+      "find": "蚱蟬屬",
+      "replace": "熊蟬屬",
+      "when": "Cryptotympana"
+    },
+    {
+      "find": "南蚱蟬",
+      "replace": "臺灣熊蟬",
+      "when": "Cryptotympana holsti"
+    },
+    {
+      "find": "橙蚱蟬",
+      "replace": "高砂熊蟬",
+      "when": "Cryptotympana takasagona"
+    },
+    {
+      "find": "晶狀體",
+      "replace": "水晶體",
+      "when": "crystalline lens"
+    },
+    {
+      "find": "象甲科",
+      "replace": "象鼻蟲科",
+      "when": "Curculionidae"
+    },
+    {
+      "find": "莪術",
+      "replace": "莪朮",
+      "when": "Curcuma zedoaria"
+    },
+    {
+      "find": "環狀糖",
+      "replace": "環狀醣",
+      "when": "cyclic carbohydrate"
+    },
+    {
+      "find": "週期蛋白",
+      "replace": "週期素",
+      "when": "cyclin"
+    },
+    {
+      "find": "燭大蚊",
+      "replace": "錐大蚊",
+      "when": "Cylindrotomidae"
+    },
+    {
+      "find": "杓蘭屬",
+      "replace": "喜普鞋蘭屬",
+      "when": "Cypripedium"
+    },
+    {
+      "find": "D型糖",
+      "replace": "D型醣",
+      "when": "D sugar"
+    },
+    {
+      "find": "脫氨",
+      "replace": "去胺",
+      "when": "deamination"
+    },
+    {
+      "find": "脫氫",
+      "replace": "去氫",
+      "when": "dehydrogen-"
+    },
+    {
+      "find": "脫碘",
+      "replace": "去碘",
+      "when": "deiodina-"
+    },
+    {
+      "find": "飛蝨科",
+      "replace": "稻蝨科",
+      "when": "Delphacidae"
+    },
+    {
+      "find": "樹突狀細胞",
+      "replace": "樹突細胞",
+      "when": "dendritic cell"
+    },
+    {
+      "find": "牡竹屬",
+      "replace": "麻竹屬",
+      "when": "Dendrocalamus"
+    },
+    {
+      "find": "大葉慈",
+      "replace": "梁山慈",
+      "when": "Dendrocalamus farinosus"
+    },
+    {
+      "find": "脫氧糖",
+      "replace": "去氧醣",
+      "when": "deoxy sugars"
+    },
+    {
+      "find": "脫氧",
+      "replace": "去氧",
+      "when": "deoxy-"
+    },
+    {
+      "find": "脫氧核糖",
+      "replace": "去氧核糖",
+      "when": "deoxyribose"
+    },
+    {
+      "find": "袖蠟蟬科",
+      "replace": "長翅飛蝨科",
+      "when": "Derbidae"
+    },
+    {
+      "find": "皮蠹",
+      "replace": "鰹節蟲",
+      "when": "Dermestidae"
+    },
+    {
+      "find": "盾蚧科",
+      "replace": "盾介殼蟲科",
+      "when": "Diaspididae"
+    },
+    {
+      "find": "叉舌蟾科",
+      "replace": "叉舌蛙科",
+      "when": "Dicroglossidae"
+    },
+    {
+      "find": "五椏果科",
+      "replace": "第倫桃科",
+      "when": "Dilleniaceae"
+    },
+    {
+      "find": "五椏果目",
+      "replace": "第倫桃目",
+      "when": "Dilleniales"
+    },
+    {
+      "find": "雙糖",
+      "replace": "雙醣",
+      "when": "disaccharide"
+    },
+    {
+      "find": "隱頦象科",
+      "replace": "椰象鼻蟲科",
+      "when": "Dryophthoridae"
+    },
+    {
+      "find": "泥甲",
+      "replace": "泥蟲",
+      "when": "Dryopidae"
+    },
+    {
+      "find": "外泌汗腺",
+      "replace": "滲泌汗腺",
+      "when": "eccrine sweat gland"
+    },
+    {
+      "find": "生態系統",
+      "replace": "生態系",
+      "when": "ecosystem"
+    },
+    {
+      "find": "叩甲",
+      "replace": "叩頭蟲",
+      "when": "Elateridae"
+    },
+    {
+      "find": "溪泥甲",
+      "replace": "長角泥蟲",
+      "when": "Elmidae"
+    },
+    {
+      "find": "增強子",
+      "replace": "強化子",
+      "when": "enhancer"
+    },
+    {
+      "find": "溶組織內阿米巴",
+      "replace": "痢疾阿米巴",
+      "when": "Entamoeba histolytica"
+    },
+    {
+      "find": "嗜酸性粒細胞",
+      "replace": "嗜酸性球",
+      "when": "eosinophil granulocyte"
+    },
+    {
+      "find": "虎舌蘭屬",
+      "replace": "上鬚蘭屬",
+      "when": "Epipogium"
+    },
+    {
+      "find": "裂唇虎舌蘭",
+      "replace": "無葉上鬚蘭",
+      "when": "Epipogium aphyllum"
+    },
+    {
+      "find": "日本虎舌蘭",
+      "replace": "日本上鬚蘭",
+      "when": "Epipogium japonicum"
+    },
+    {
+      "find": "虎舌蘭",
+      "replace": "泛亞上鬚蘭",
+      "when": "Epipogium roseum"
+    },
+    {
+      "find": "麒麟葉屬",
+      "replace": "拎樹藤屬",
+      "when": "Epipremnum"
+    },
+    {
+      "find": "綠蘿",
+      "replace": "黃金葛",
+      "when": "Epipremnum aureum"
+    },
+    {
+      "find": "麒麟葉",
+      "replace": "拎樹藤",
+      "when": "Epipremnum pinnatum"
+    },
+    {
+      "find": "赤蘚糖醇",
+      "replace": "赤藻糖醇",
+      "when": "erythritol"
+    },
+    {
+      "find": "血紅血球",
+      "replace": "紅血球",
+      "when": "erythrocyte"
+    },
+    {
+      "find": "赤蘚糖",
+      "replace": "赤藻糖",
+      "when": "erythrose"
+    },
+    {
+      "find": "赤蘚酮糖",
+      "replace": "赤藻酮糖",
+      "when": "erythrulose"
+    },
+    {
+      "find": "食管",
+      "replace": "食道",
+      "when": "esophagus"
+    },
+    {
+      "find": "廣葉桉",
+      "replace": "山藍桉",
+      "when": "Eucalyptus amplifolia"
+    },
+    {
+      "find": "葡萄桉",
+      "replace": "鹽風桉",
+      "when": "Eucalyptus botryoides"
+    },
+    {
+      "find": "大桉",
+      "replace": "玫瑰桉",
+      "when": "Eucalyptus grandis"
+    },
+    {
+      "find": "斑皮桉",
+      "replace": "斑桉",
+      "when": "Eucalyptus maculata"
+    },
+    {
+      "find": "斑葉桉",
+      "replace": "灰桉",
+      "when": "Eucalyptus maculata"
+    },
+    {
+      "find": "小帽桉",
+      "replace": "脂桉",
+      "when": "Eucalyptus microcorys"
+    },
+    {
+      "find": "柳葉桉",
+      "replace": "雪梨藍桉",
+      "when": "Eucalyptus saligna"
+    },
+    {
+      "find": "毛葉桉",
+      "replace": "托列里桉",
+      "when": "Eucalyptus torelliana"
+    },
+    {
+      "find": "擎爪泥甲科",
+      "replace": "角胸泥蟲科",
+      "when": "Eulichadidae"
+    },
+    {
+      "find": "美冠蘭屬",
+      "replace": "芋蘭屬",
+      "when": "Eulophia"
+    },
+    {
+      "find": "寶島美冠蘭",
+      "replace": "紫芋蘭",
+      "when": "Eulophia dentata"
+    },
+    {
+      "find": "美冠蘭",
+      "replace": "禾草芋蘭",
+      "when": "Eulophia graminea"
+    },
+    {
+      "find": "美花美冠蘭",
+      "replace": "南洋芋蘭",
+      "when": "Eulophia pulchra"
+    },
+    {
+      "find": "無葉美冠蘭",
+      "replace": "山芋蘭",
+      "when": "Eulophia zollingeri"
+    },
+    {
+      "find": "斑蛛屬",
+      "replace": "侏斑蛛屬",
+      "when": "Euophrys"
+    },
+    {
+      "find": "多花澤蘭",
+      "replace": "腺葉澤蘭",
+      "when": "Eupatorium amabile"
+    },
+    {
+      "find": "臺灣溪蟌",
+      "replace": "短腹幽蟌",
+      "when": "Euphaea formosa"
+    },
+    {
+      "find": "溪蟌",
+      "replace": "幽蟌",
+      "when": "Euphaeidae"
+    },
+    {
+      "find": "匍匐大戟",
+      "replace": "伏生大戟",
+      "when": "Euphorbia prostrata"
+    },
+    {
+      "find": "藻百年屬",
+      "replace": "紫芳草屬",
+      "when": "Exacum"
+    },
+    {
+      "find": "表達",
+      "replace": "表現",
+      "when": "expression"
+    },
+    {
+      "find": "易化擴散",
+      "replace": "促進性擴散",
+      "when": "facilitated diffusion"
+    },
+    {
+      "find": "大吳風草屬",
+      "replace": "山菊屬",
+      "when": "Farfugium"
+    },
+    {
+      "find": "成纖維細胞",
+      "replace": "纖維母細胞",
+      "when": "fibroblast"
+    },
+    {
+      "find": "熒光",
+      "replace": "螢光",
+      "when": "fluorescent"
+    },
+    {
+      "find": "促卵泡激素",
+      "replace": "濾泡刺激素",
+      "when": "follicle-stimulating hormone"
+    },
+    {
+      "find": "卵泡刺激素",
+      "replace": "濾泡刺激素",
+      "when": "follicle-stimulating hormone"
+    },
+    {
+      "find": "寶島蟬屬",
+      "replace": "爺蟬屬",
+      "when": "Formotosena"
+    },
+    {
+      "find": "黑麗寶島蟬",
+      "replace": "臺灣爺蟬",
+      "when": "Formotosena seebohmi"
+    },
+    {
+      "find": "小葉苔",
+      "replace": "小葉蘚",
+      "when": "Fossombroniales"
+    },
+    {
+      "find": "官能團",
+      "replace": "官能基",
+      "when": "functional group"
+    },
+    {
+      "find": "呋喃糖",
+      "replace": "呋喃醣",
+      "when": "furanose"
+    },
+    {
+      "find": "棘腹蛛屬",
+      "replace": "棘蛛屬",
+      "when": "Gasteracantha"
+    },
+    {
+      "find": "庫氏棘腹蛛",
+      "replace": "古氏棘蛛",
+      "when": "Gasteracantha kuhli"
+    },
+    {
+      "find": "索氏棘腹蛛",
+      "replace": "梭德氏棘蛛",
+      "when": "Gasteracantha sauteri"
+    },
+    {
+      "find": "基因表達",
+      "replace": "基因表現",
+      "when": "gene expression"
+    },
+    {
+      "find": "基因敲除",
+      "replace": "基因剔除",
+      "when": "gene knockout"
+    },
+    {
+      "find": "赤黴屬",
+      "replace": "赤黴菌屬",
+      "when": "Gibberella"
+    },
+    {
+      "find": "赤黴素",
+      "replace": "吉貝素",
+      "when": "gibberellin"
+    },
+    {
+      "find": "全球變暖",
+      "replace": "全球暖化",
+      "when": "global warming"
+    },
+    {
+      "find": "腎小球",
+      "replace": "腎絲球",
+      "when": "glomerulus"
+    },
+    {
+      "find": "胰高血糖素",
+      "replace": "升糖素",
+      "when": "glucagon"
+    },
+    {
+      "find": "糖異生",
+      "replace": "糖質新生",
+      "when": "gluconeogenesis"
+    },
+    {
+      "find": "谷氨",
+      "replace": "麩胺",
+      "when": "glutamic"
+    },
+    {
+      "find": "麩醯胺酸醯",
+      "replace": "麩胺醯胺醯",
+      "when": "glutaminyl-"
+    },
+    {
+      "find": "谷氨醯",
+      "replace": "麩胺醯",
+      "when": "glutamyl-"
+    },
+    {
+      "find": "谷胱甘肽",
+      "replace": "麩胱甘肽",
+      "when": "glutathione"
+    },
+    {
+      "find": "聚糖",
+      "replace": "聚醣",
+      "when": "glycan"
+    },
+    {
+      "find": "糖生物學",
+      "replace": "醣生物學",
+      "when": "glycobiology"
+    },
+    {
+      "find": "糖原",
+      "replace": "肝糖",
+      "when": "glycogen"
+    },
+    {
+      "find": "糖原磷酸化酶",
+      "replace": "肝糖磷解酶",
+      "when": "glycogen phosphorylase"
+    },
+    {
+      "find": "糖酵解",
+      "replace": "糖解",
+      "when": "glycolysis"
+    },
+    {
+      "find": "糖組",
+      "replace": "醣體",
+      "when": "glycome"
+    },
+    {
+      "find": "糖組學",
+      "replace": "醣體學",
+      "when": "glycomics"
+    },
+    {
+      "find": "糖蛋白",
+      "replace": "醣蛋白",
+      "when": "glycoprotein"
+    },
+    {
+      "find": "糖苷",
+      "replace": "醣苷",
+      "when": "glycosid-"
+    },
+    {
+      "find": "葡糖苷酶",
+      "replace": "葡萄糖苷酶",
+      "when": "glycosidase"
+    },
+    {
+      "find": "糖基",
+      "replace": "醣苷基",
+      "when": "glycosyl"
+    },
+    {
+      "find": "糖基化",
+      "replace": "醣基化",
+      "when": "glycosylation"
+    },
+    {
+      "find": "高爾基",
+      "replace": "高基",
+      "when": "Golgi"
+    },
+    {
+      "find": "高爾基體",
+      "replace": "高基氏體",
+      "when": "Golgi apparatus"
+    },
+    {
+      "find": "糯米糰屬",
+      "replace": "石薯屬",
+      "when": "Gonostegia"
+    },
+    {
+      "find": "粒細胞",
+      "replace": "顆粒球",
+      "when": "granulocyte"
+    },
+    {
+      "find": "腦回",
+      "replace": "腦迴",
+      "when": "gyrus"
+    },
+    {
+      "find": "沼梭甲",
+      "replace": "小頭水蟲",
+      "when": "Haliplidae"
+    },
+    {
+      "find": "喜鹽草屬",
+      "replace": "鹽藻屬",
+      "when": "Halophila"
+    },
+    {
+      "find": "貝克喜鹽草",
+      "replace": "貝氏鹽藻",
+      "when": "Halophila beccarii"
+    },
+    {
+      "find": "毛葉喜鹽草",
+      "replace": "毛葉鹽藻",
+      "when": "Halophila decipiens"
+    },
+    {
+      "find": "喜鹽草",
+      "replace": "卵葉鹽藻",
+      "when": "Halophila ovalis"
+    },
+    {
+      "find": "裸蒴苔",
+      "replace": "裸蒴蘚",
+      "when": "Haplomitriopsida"
+    },
+    {
+      "find": "蛤莫蛛屬",
+      "replace": "蛤蟆蛛屬",
+      "when": "Harmochirus"
+    },
+    {
+      "find": "鰓蛤莫蛛",
+      "replace": "鰓蛤蟆蛛",
+      "when": "Harmochirus brachiatus"
+    },
+    {
+      "find": "哈沙蛛屬",
+      "replace": "遜蠅虎屬",
+      "when": "Hasarius"
+    },
+    {
+      "find": "花哈沙蛛",
+      "replace": "安德遜蠅虎",
+      "when": "Hasarius adansoni"
+    },
+    {
+      "find": "蠟斑甲",
+      "replace": "大吸木甲",
+      "when": "Helotidae"
+    },
+    {
+      "find": "血紅素",
+      "replace": "血基質",
+      "when": "heme"
+    },
+    {
+      "find": "間吸鰍",
+      "replace": "間爬岩鰍",
+      "when": "Hemimyzon"
+    },
+    {
+      "find": "長泥甲科",
+      "replace": "四節泥蟲科",
+      "when": "Heteroceridae"
+    },
+    {
+      "find": "異養",
+      "replace": "異營",
+      "when": "heterotroph"
+    },
+    {
+      "find": "己糖",
+      "replace": "己醣",
+      "when": "hexose"
+    },
+    {
+      "find": "海馬體",
+      "replace": "海馬迴",
+      "when": "hippocampus"
+    },
+    {
+      "find": "組胺",
+      "replace": "組織胺",
+      "when": "histamine"
+    },
+    {
+      "find": "閻甲科",
+      "replace": "閻魔蟲科",
+      "when": "Histeridae"
+    },
+    {
+      "find": "組蛋白",
+      "replace": "組織蛋白",
+      "when": "histone"
+    },
+    {
+      "find": "千年健屬",
+      "replace": "扁葉芋屬",
+      "when": "Homalomena"
+    },
+    {
+      "find": "臺灣千年健",
+      "replace": "基隆扁葉芋",
+      "when": "Homalomena kelungensis"
+    },
+    {
+      "find": "角苔",
+      "replace": "角蘚",
+      "when": "hornworts"
+    },
+    {
+      "find": "平唇水龜科",
+      "replace": "細牙蟲科",
+      "when": "Hydraenidae"
+    },
+    {
+      "find": "黑藻",
+      "replace": "水王孫",
+      "when": "Hydrilla"
+    },
+    {
+      "find": "氫化可的松",
+      "replace": "氫化可體松",
+      "when": "hydrocortisone"
+    },
+    {
+      "find": "呂宋天胡荽",
+      "replace": "菲島天胡荽",
+      "when": "Hydrocotyle benguetensis"
+    },
+    {
+      "find": "毛柄天胡荽",
+      "replace": "毛天胡荽",
+      "when": "Hydrocotyle dichondroides"
+    },
+    {
+      "find": "紅馬蹄草",
+      "replace": "乞食碗",
+      "when": "Hydrocotyle nepalensis"
+    },
+    {
+      "find": "刺毛天胡荽",
+      "replace": "阿里山天胡荽",
+      "when": "Hydrocotyle setulosa"
+    },
+    {
+      "find": "牙甲科",
+      "replace": "牙蟲科",
+      "when": "Hydrophilidae"
+    },
+    {
+      "find": "鏽革孔菌",
+      "replace": "刺革菌",
+      "when": "Hymenochaetaceae"
+    },
+    {
+      "find": "縮小膜殼絛蟲",
+      "replace": "縮小絛蟲",
+      "when": "Hymenolepis diminuta"
+    },
+    {
+      "find": "三角蛛屬",
+      "replace": "扇網蛛屬",
+      "when": "Hyptiotes"
+    },
+    {
+      "find": "近親三角蛛",
+      "replace": "扇網蛛",
+      "when": "Hyptiotes affinis"
+    },
+    {
+      "find": "印記",
+      "replace": "銘印",
+      "when": "imprinting"
+    },
+    {
+      "find": "內因子",
+      "replace": "內在因子",
+      "when": "intrinsic factor"
+    },
+    {
+      "find": "瓢蠟蟬科",
+      "replace": "圓飛蝨科",
+      "when": "Issidae"
+    },
+    {
+      "find": "葉苔",
+      "replace": "葉蘚",
+      "when": "Jungermanniopsida"
+    },
+    {
+      "find": "酮糖",
+      "replace": "酮醣",
+      "when": "ketose"
+    },
+    {
+      "find": "殺傷細胞",
+      "replace": "殺手細胞",
+      "when": "killer cell"
+    },
+    {
+      "find": "庫普弗細胞",
+      "replace": "庫佛氏細胞",
+      "when": "Kupffer cell"
+    },
+    {
+      "find": "碧眼原指樹蛙",
+      "replace": "碧眼樹蛙",
+      "when": "Kurixalus berylliniris"
+    },
+    {
+      "find": "琉球原指樹蛙",
+      "replace": "艾氏樹蛙",
+      "when": "Kurixalus eiffingeri"
+    },
+    {
+      "find": "面天原指樹蛙",
+      "replace": "面天樹蛙",
+      "when": "Kurixalus idiootocus"
+    },
+    {
+      "find": "王氏原指樹蛙",
+      "replace": "王氏樹蛙",
+      "when": "Kurixalus wangi"
+    },
+    {
+      "find": "L型糖",
+      "replace": "L型醣",
+      "when": "L sugar"
+    },
+    {
+      "find": "後隨鏈",
+      "replace": "延遲股",
+      "when": "lagging strand"
+    },
+    {
+      "find": "粗葉木族",
+      "replace": "雞屎樹族",
+      "when": "Lasiantheae"
+    },
+    {
+      "find": "粗葉木屬",
+      "replace": "雞屎樹屬",
+      "when": "Lasianthus"
+    },
+    {
+      "find": "薪甲",
+      "replace": "姬薪蟲",
+      "when": "Latridiidae"
+    },
+    {
+      "find": "前導鏈",
+      "replace": "領先股",
+      "when": "leading strand"
+    },
+    {
+      "find": "祝蛾",
+      "replace": "折角蛾",
+      "when": "Lecithoceridae"
+    },
+    {
+      "find": "猴缽樹屬",
+      "replace": "玉蕊屬",
+      "when": "Lecythis"
+    },
+    {
+      "find": "細鱗苔科",
+      "replace": "細鱗蘚科",
+      "when": "Lejeuneaceae"
+    },
+    {
+      "find": "浮萍屬",
+      "replace": "青萍屬",
+      "when": "Lemna"
+    },
+    {
+      "find": "晶狀體",
+      "replace": "水晶體",
+      "when": "lens"
+    },
+    {
+      "find": "香菇多糖",
+      "replace": "蘑菇多糖",
+      "when": "lentinan"
+    },
+    {
+      "find": "勒託病毒",
+      "replace": "勒托病毒",
+      "when": "Letovirus"
+    },
+    {
+      "find": "富白胺酸重複",
+      "replace": "多白胺酸重複",
+      "when": "leucine-rich repeat"
+    },
+    {
+      "find": "亮氨醯",
+      "replace": "白胺醯",
+      "when": "leucyl-"
+    },
+    {
+      "find": "澤甲科",
+      "replace": "微泥蟲科",
+      "when": "Limnichidae"
+    },
+    {
+      "find": "水蛛花屬",
+      "replace": "南美海綿屬",
+      "when": "Limnobium"
+    },
+    {
+      "find": "中華石龍尾",
+      "replace": "紫蘇草",
+      "when": "Limnophila aromatica"
+    },
+    {
+      "find": "沼大蚊",
+      "replace": "亮大蚊",
+      "when": "Limoniidae"
+    },
+    {
+      "find": "窗大蚊",
+      "replace": "平大蚊",
+      "when": "Limoniidae"
+    },
+    {
+      "find": "柯屬",
+      "replace": "石櫟屬",
+      "when": "Lithocarpus"
+    },
+    {
+      "find": "油葉柯",
+      "replace": "小西氏石櫟",
+      "when": "Lithocarpus konishii"
+    },
+    {
+      "find": "亨利氏環",
+      "replace": "亨耳環管",
+      "when": "loop of Henle"
+    },
+    {
+      "find": "鎧甲動物門",
+      "replace": "兜甲動物門",
+      "when": "Loricifera"
+    },
+    {
+      "find": "鎧甲動物",
+      "replace": "兜甲動物",
+      "when": "loriciferan"
+    },
+    {
+      "find": "鎧甲蟲",
+      "replace": "兜甲蟲",
+      "when": "loriciferan"
+    },
+    {
+      "find": "鍬甲科",
+      "replace": "鍬形蟲科",
+      "when": "Lucanidae"
+    },
+    {
+      "find": "半月苔",
+      "replace": "半月蘚",
+      "when": "Lunulariales"
+    },
+    {
+      "find": "黃體生成素",
+      "replace": "黃體成長激素",
+      "when": "luteinizing hormone"
+    },
+    {
+      "find": "黃體化激素",
+      "replace": "黃體成長激素",
+      "when": "luteinizing hormone"
+    },
+    {
+      "find": "裂合酶",
+      "replace": "解離酶",
+      "when": "lyase"
+    },
+    {
+      "find": "筒蠹",
+      "replace": "筒蠹蟲",
+      "when": "Lymexylidae"
+    },
+    {
+      "find": "淋巴細胞",
+      "replace": "淋巴球",
+      "when": "lymphocyte"
+    },
+    {
+      "find": "沼芋屬",
+      "replace": "水芭蕉屬",
+      "when": "Lysichiton"
+    },
+    {
+      "find": "溶酶體",
+      "replace": "溶體",
+      "when": "lysosome"
+    },
+    {
+      "find": "賴氨醯",
+      "replace": "離胺醯",
+      "when": "lysyl-"
+    },
+    {
+      "find": "潤楠屬",
+      "replace": "楨楠屬",
+      "when": "Machilus"
+    },
+    {
+      "find": "針葉櫻桃",
+      "replace": "西印度櫻桃",
+      "when": "Malpighia emarginata"
+    },
+    {
+      "find": "亮葉金虎尾",
+      "replace": "黃褥花",
+      "when": "Malpighia glabra"
+    },
+    {
+      "find": "橫紋蠅獅",
+      "replace": "橫紋蠅虎",
+      "when": "Marpissa pulla"
+    },
+    {
+      "find": "延髓",
+      "replace": "延腦",
+      "when": "medulla oblongata"
+    },
+    {
+      "find": "脈蠟蟬科",
+      "replace": "縞飛蝨科",
+      "when": "Meenoplidae"
+    },
+    {
+      "find": "千層樹",
+      "replace": "白千層屬",
+      "when": "Melaleuca"
+    },
+    {
+      "find": "芫菁科",
+      "replace": "地膽科",
+      "when": "Meloidae"
+    },
+    {
+      "find": "長腹蒙蛛",
+      "replace": "箭形蠅虎",
+      "when": "Mendoza elongata"
+    },
+    {
+      "find": "魚黃草屬",
+      "replace": "菜欒藤屬",
+      "when": "Merremia"
+    },
+    {
+      "find": "金花魚黃草",
+      "replace": "菜欒藤",
+      "when": "Merremia gemella"
+    },
+    {
+      "find": "毛山豬菜",
+      "replace": "變葉姬旋花",
+      "when": "Merremia hirta"
+    },
+    {
+      "find": "傘花茉欒藤",
+      "replace": "繖花菜欒藤",
+      "when": "Merremia umbellata"
+    },
+    {
+      "find": "魚黃草族",
+      "replace": "菜欒藤族",
+      "when": "Merremieae"
+    },
+    {
+      "find": "梅塞爾森",
+      "replace": "梅瑟生",
+      "when": "Meselson"
+    },
+    {
+      "find": "瘦木蝨屬",
+      "replace": "中尾突木蝨屬",
+      "when": "Mesohomotoma"
+    },
+    {
+      "find": "叉苔",
+      "replace": "叉蘚",
+      "when": "Metzgeriales"
+    },
+    {
+      "find": "長蟱蛛屬",
+      "replace": "夜蛛屬",
+      "when": "Miagrammopes"
+    },
+    {
+      "find": "長蟱蛛",
+      "replace": "長夜蛛",
+      "when": "Miagrammopes oblongus"
+    },
+    {
+      "find": "東方長蟱蛛",
+      "replace": "東亞夜蛛",
+      "when": "Miagrammopes orientalis"
+    },
+    {
+      "find": "線粒體",
+      "replace": "粒線體",
+      "when": "mitochondrion"
+    },
+    {
+      "find": "摩爾",
+      "replace": "莫耳",
+      "when": "mole"
+    },
+    {
+      "find": "單核細胞",
+      "replace": "單核球",
+      "when": "monocyte"
+    },
+    {
+      "find": "單糖",
+      "replace": "單醣",
+      "when": "monosaccharide"
+    },
+    {
+      "find": "球棒甲",
+      "replace": "出尾扁甲",
+      "when": "Monotomidae"
+    },
+    {
+      "find": "花葉病毒",
+      "replace": "鑲嵌病毒",
+      "when": "mosaic virus"
+    },
+    {
+      "find": "黎豆屬",
+      "replace": "血藤屬",
+      "when": "Mucuna"
+    },
+    {
+      "find": "小蕈甲",
+      "replace": "小蕈蟲",
+      "when": "Mycetophagidae"
+    },
+    {
+      "find": "肌紅蛋白",
+      "replace": "肌紅素",
+      "when": "myoglobin"
+    },
+    {
+      "find": "貽貝科",
+      "replace": "殼菜蛤科",
+      "when": "Mytilidae"
+    },
+    {
+      "find": "茨藻屬",
+      "replace": "拂尾藻屬",
+      "when": "Najas"
+    },
+    {
+      "find": "草茨藻",
+      "replace": "拂尾藻",
+      "when": "Najas graminea"
+    },
+    {
+      "find": "水遊蛇科",
+      "replace": "水游蛇科",
+      "when": "Natricidae"
+    },
+    {
+      "find": "自然殺傷細胞",
+      "replace": "自然殺手細胞",
+      "when": "natural killer cell"
+    },
+    {
+      "find": "叉托苔",
+      "replace": "叉托蘚",
+      "when": "Neohodgsoniales"
+    },
+    {
+      "find": "新烏檀屬",
+      "replace": "欖仁舅屬",
+      "when": "Neonauclea"
+    },
+    {
+      "find": "臺灣新烏檀",
+      "replace": "欖仁舅",
+      "when": "Neonauclea truncata"
+    },
+    {
+      "find": "關山對葉蘭",
+      "replace": "關山雙葉蘭",
+      "when": "Neottia kuanshanensis"
+    },
+    {
+      "find": "梅峰對葉蘭",
+      "replace": "梅峰雙葉蘭",
+      "when": "Neottia meifongensis"
+    },
+    {
+      "find": "淺裂對葉蘭",
+      "replace": "玉山雙葉蘭",
+      "when": "Neottia morrisonicola"
+    },
+    {
+      "find": "臺灣對葉蘭",
+      "replace": "南湖雙葉蘭",
+      "when": "Neottia nankomontana"
+    },
+    {
+      "find": "耳唇對葉蘭",
+      "replace": "假日本雙葉蘭",
+      "when": "Neottia pseudonipponica"
+    },
+    {
+      "find": "無毛對葉蘭",
+      "replace": "三角雙葉蘭",
+      "when": "Neottia suzukii"
+    },
+    {
+      "find": "小花對葉蘭",
+      "replace": "大山雙葉蘭",
+      "when": "Neottia taizanensis"
+    },
+    {
+      "find": "腎單位",
+      "replace": "腎元",
+      "when": "nephron"
+    },
+    {
+      "find": "芋蘭屬",
+      "replace": "脈葉蘭屬",
+      "when": "Nervilia"
+    },
+    {
+      "find": "廣佈芋蘭",
+      "replace": "東亞脈葉蘭",
+      "when": "Nervilia aragoana"
+    },
+    {
+      "find": "白脈芋蘭",
+      "replace": "四重溪脈葉蘭",
+      "when": "Nervilia crociformis"
+    },
+    {
+      "find": "流蘇芋蘭",
+      "replace": "古氏脈葉蘭",
+      "when": "Nervilia cumberlegei"
+    },
+    {
+      "find": "蘭嶼芋蘭",
+      "replace": "蘭嶼脈葉蘭",
+      "when": "Nervilia lanyuensis"
+    },
+    {
+      "find": "毛葉芋蘭",
+      "replace": "紫花脈葉蘭",
+      "when": "Nervilia plicata"
+    },
+    {
+      "find": "神經氨酸",
+      "replace": "神經胺酸",
+      "when": "neuraminic acid"
+    },
+    {
+      "find": "神經遞質",
+      "replace": "神經傳導物質",
+      "when": "neurotransmitter"
+    },
+    {
+      "find": "遞質",
+      "replace": "傳遞質",
+      "when": "neurotransmitter"
+    },
+    {
+      "find": "中性粒細胞",
+      "replace": "嗜中性球",
+      "when": "neutrophil granulocyte"
+    },
+    {
+      "find": "煙酸",
+      "replace": "菸鹼酸",
+      "when": "niacin"
+    },
+    {
+      "find": "假酸漿屬",
+      "replace": "炮仔草屬",
+      "when": "Nicandra"
+    },
+    {
+      "find": "假酸漿",
+      "replace": "大本炮仔草",
+      "when": "Nicandra physalodes"
+    },
+    {
+      "find": "煙醯胺",
+      "replace": "菸鹼醯胺",
+      "when": "nicotinamide"
+    },
+    {
+      "find": "尼氏體",
+      "replace": "尼斯小體",
+      "when": "Nissl body"
+    },
+    {
+      "find": "露尾甲",
+      "replace": "出尾蟲",
+      "when": "Nitidulidae"
+    },
+    {
+      "find": "郎飛結",
+      "replace": "郎氏結",
+      "when": "node of Ranvier"
+    },
+    {
+      "find": "去甲腎上腺素",
+      "replace": "正腎上腺素",
+      "when": "norepinephrine"
+    },
+    {
+      "find": "北方印跡",
+      "replace": "北方墨點",
+      "when": "northern blot"
+    },
+    {
+      "find": "Northern印跡",
+      "replace": "北方墨點",
+      "when": "northern blot"
+    },
+    {
+      "find": "刺渦蛛",
+      "replace": "棘渦蛛",
+      "when": "Octonoba spinosa"
+    },
+    {
+      "find": "奧鍬甲屬",
+      "replace": "豔鍬形蟲屬",
+      "when": "Odontolabis"
+    },
+    {
+      "find": "西奧鍬甲屬",
+      "replace": "鬼豔鍬形蟲",
+      "when": "Odontolabis siva"
+    },
+    {
+      "find": "寡糖",
+      "replace": "寡醣",
+      "when": "oligosaccharide"
+    },
+    {
+      "find": "低聚糖",
+      "replace": "低聚醣",
+      "when": "oligosaccharide"
+    },
+    {
+      "find": "眼甲科",
+      "replace": "眼甲蟲科",
+      "when": "Ommatidae"
+    },
+    {
+      "find": "麻哈魚屬",
+      "replace": "鉤吻鮭屬",
+      "when": "Oncorhynchus"
+    },
+    {
+      "find": "食慾肽",
+      "replace": "食慾素",
+      "when": "orexin"
+    },
+    {
+      "find": "細胞器",
+      "replace": "胞器",
+      "when": "organelle"
+    },
+    {
+      "find": "帶葉苔",
+      "replace": "帶葉蘚",
+      "when": "Pallaviciniales"
+    },
+    {
+      "find": "副刺尾魚",
+      "replace": "擬刺尾鯛",
+      "when": "Paracanthurus"
+    },
+    {
+      "find": "擬海百合綱",
+      "replace": "副海百合綱",
+      "when": "Paracrinoidea"
+    },
+    {
+      "find": "海馬旁回",
+      "replace": "海馬旁迴",
+      "when": "parahippocampal gyrus"
+    },
+    {
+      "find": "甲狀旁腺",
+      "replace": "副甲狀腺",
+      "when": "parathyroid gland"
+    },
+    {
+      "find": "甲狀旁腺激素",
+      "replace": "副甲狀腺素",
+      "when": "parathyroid hormone"
+    },
+    {
+      "find": "阿里山鈍頭蛇",
+      "replace": "駒井氏鈍頭蛇",
+      "when": "Pareas komaii"
+    },
+    {
+      "find": "溪苔",
+      "replace": "溪蘚",
+      "when": "Pelliales"
+    },
+    {
+      "find": "戊糖",
+      "replace": "戊醣",
+      "when": "pentose"
+    },
+    {
+      "find": "大蠊屬",
+      "replace": "家蠊屬",
+      "when": "Periplaneta"
+    },
+    {
+      "find": "美洲大蠊",
+      "replace": "美洲家蠊",
+      "when": "Periplaneta americana"
+    },
+    {
+      "find": "澳洲大蠊",
+      "replace": "澳洲家蠊",
+      "when": "Periplaneta australasiae"
+    },
+    {
+      "find": "褐斑大蠊",
+      "replace": "棕色家蠊",
+      "when": "Periplaneta brunnea"
+    },
+    {
+      "find": "黑胸大蠊",
+      "replace": "黑褐家蠊",
+      "when": "Periplaneta fuliginosa"
+    },
+    {
+      "find": "過氧化物酶體",
+      "replace": "過氧化體",
+      "when": "peroxisome"
+    },
+    {
+      "find": "帚菊屬",
+      "replace": "高野帚屬",
+      "when": "Pertya"
+    },
+    {
+      "find": "紫花鶴頂蘭",
+      "replace": "細莖鶴頂蘭",
+      "when": "Phaius mishmensis"
+    },
+    {
+      "find": "喜蟱蛛屬",
+      "replace": "菲蛛屬",
+      "when": "Philoponella"
+    },
+    {
+      "find": "隆喜蟱蛛",
+      "replace": "隆背菲蛛",
+      "when": "Philoponella prominens"
+    },
+    {
+      "find": "金蟬蛛屬",
+      "replace": "黑條蠅虎屬",
+      "when": "Phintella"
+    },
+    {
+      "find": "異金蟬蛛",
+      "replace": "異常黑條蠅虎",
+      "when": "Phintella abnormis"
+    },
+    {
+      "find": "刺葵屬",
+      "replace": "海棗屬",
+      "when": "Phoenix"
+    },
+    {
+      "find": "帚蟲動物",
+      "replace": "箒形動物",
+      "when": "phoronid"
+    },
+    {
+      "find": "帚蟲動物門",
+      "replace": "箒形動物門",
+      "when": "Phoronida"
+    },
+    {
+      "find": "系統發生學",
+      "replace": "種系發生學",
+      "when": "phylogenetics"
+    },
+    {
+      "find": "擬隙蛛",
+      "replace": "副隙蛛",
+      "when": "Pireneitega"
+    },
+    {
+      "find": "垂體",
+      "replace": "腦垂腺",
+      "when": "pituitary gland"
+    },
+    {
+      "find": "腦垂體",
+      "replace": "腦垂腺",
+      "when": "pituitary gland"
+    },
+    {
+      "find": "腦下垂體",
+      "replace": "腦垂腺",
+      "when": "pituitary gland"
+    },
+    {
+      "find": "質粒",
+      "replace": "質體",
+      "when": "plasmid"
+    },
+    {
+      "find": "胞間連絲",
+      "replace": "原生質絲",
+      "when": "plasmodesma"
+    },
+    {
+      "find": "腹胚亞目",
+      "replace": "抱卵亞目",
+      "when": "Pleocyemata"
+    },
+    {
+      "find": "紫葉苔",
+      "replace": "紫葉蘚",
+      "when": "Pleuroziales"
+    },
+    {
+      "find": "蠅虎屬",
+      "replace": "條斑蠅虎屬",
+      "when": "Plexippus"
+    },
+    {
+      "find": "錐頭蛛",
+      "replace": "尖鼻蛛",
+      "when": "Poltys"
+    },
+    {
+      "find": "復新翅類",
+      "replace": "複新翅類",
+      "when": "Polyneoptera"
+    },
+    {
+      "find": "布氏泛樹蛙",
+      "replace": "布氏樹蛙",
+      "when": "Polypedates braueri"
+    },
+    {
+      "find": "斑腿泛樹蛙",
+      "replace": "斑腿樹蛙",
+      "when": "Polypedates megacephalus"
+    },
+    {
+      "find": "多糖",
+      "replace": "多醣",
+      "when": "polysaccharide"
+    },
+    {
+      "find": "螂蟬屬",
+      "replace": "騷蟬屬",
+      "when": "Pomponia"
+    },
+    {
+      "find": "八重山螂蟬",
+      "replace": "臺灣騷蟬",
+      "when": "Pomponia yayeyamana"
+    },
+    {
+      "find": "腦橋",
+      "replace": "橋腦",
+      "when": "pons"
+    },
+    {
+      "find": "種群",
+      "replace": "族群",
+      "when": "population"
+    },
+    {
+      "find": "光萼苔",
+      "replace": "光萼蘚",
+      "when": "Porellales"
+    },
+    {
+      "find": "多孔動物門",
+      "replace": "海綿動物門",
+      "when": "Porifera"
+    },
+    {
+      "find": "多孔動物",
+      "replace": "海綿動物",
+      "when": "poriferan"
+    },
+    {
+      "find": "卟啉",
+      "replace": "紫質",
+      "when": "porphyrin"
+    },
+    {
+      "find": "中央後回",
+      "replace": "中央後迴",
+      "when": "postcentral gyrus"
+    },
+    {
+      "find": "石柑族",
+      "replace": "柚葉藤族",
+      "when": "Potheae"
+    },
+    {
+      "find": "假石柑屬",
+      "replace": "假柚葉藤屬",
+      "when": "Pothoidium"
+    },
+    {
+      "find": "假石柑",
+      "replace": "假柚葉藤",
+      "when": "Pothoidium lobbianum"
+    },
+    {
+      "find": "石柑屬",
+      "replace": "柚葉藤屬",
+      "when": "Pothos"
+    },
+    {
+      "find": "石柑子",
+      "replace": "柚葉藤",
+      "when": "Pothos chinensis"
+    },
+    {
+      "find": "中央前回",
+      "replace": "中央前迴",
+      "when": "precentral gyrus"
+    },
+    {
+      "find": "豆腐柴屬",
+      "replace": "臭魚木屬",
+      "when": "Premna"
+    },
+    {
+      "find": "原發性主動運輸",
+      "replace": "初級主動運輸",
+      "when": "primary active transport"
+    },
+    {
+      "find": "引物",
+      "replace": "引子",
+      "when": "primer"
+    },
+    {
+      "find": "扁核木屬",
+      "replace": "假皂莢屬",
+      "when": "Prinsepia"
+    },
+    {
+      "find": "朊毒體",
+      "replace": "普里昂",
+      "when": "prion"
+    },
+    {
+      "find": "朊蛋白",
+      "replace": "普里昂蛋白",
+      "when": "prion protein"
+    },
+    {
+      "find": "多板盾尾魚",
+      "replace": "鋸尾鯛",
+      "when": "Prionurus"
+    },
+    {
+      "find": "孕激素",
+      "replace": "助孕素",
+      "when": "progestogen"
+    },
+    {
+      "find": "蛋白質組",
+      "replace": "蛋白質體",
+      "when": "proteome"
+    },
+    {
+      "find": "李屬",
+      "replace": "梅屬",
+      "when": "Prunus"
+    },
+    {
+      "find": "紫沙蛇",
+      "replace": "茶斑蛇",
+      "when": "Psammodynastes pulverulentus"
+    },
+    {
+      "find": "擬常染色體區",
+      "replace": "偽體染色體區",
+      "when": "pseudoautosomal region"
+    },
+    {
+      "find": "花尾斜鱗蛇",
+      "replace": "史丹吉氏斜鱗蛇",
+      "when": "Pseudoxenodon stejnegeri"
+    },
+    {
+      "find": "毛葉苔",
+      "replace": "毛葉蘚",
+      "when": "Ptilidiales"
+    },
+    {
+      "find": "纓甲科",
+      "replace": "櫻毛蕈蟲科",
+      "when": "Ptiliidae"
+    },
+    {
+      "find": "毛泥甲",
+      "replace": "長花蚤",
+      "when": "Ptilodactylidae"
+    },
+    {
+      "find": "普魯蘭多糖",
+      "replace": "聚三葡萄糖",
+      "when": "pullulan"
+    },
+    {
+      "find": "浦肯野纖維",
+      "replace": "浦金耶[氏]纖維",
+      "when": "Purkinje fiber"
+    },
+    {
+      "find": "吡喃糖",
+      "replace": "吡喃醣",
+      "when": "pyranose"
+    },
+    {
+      "find": "還原糖",
+      "replace": "還原醣",
+      "when": "reducing sugar"
+    },
+    {
+      "find": "巖芋屬",
+      "replace": "目賊芋屬",
+      "when": "Remusatia"
+    },
+    {
+      "find": "爬行綱",
+      "replace": "爬蟲綱",
+      "when": "Reptilia"
+    },
+    {
+      "find": "爬行類",
+      "replace": "爬蟲類",
+      "when": "Reptilia"
+    },
+    {
+      "find": "逆轉錄",
+      "replace": "反轉錄",
+      "when": "reverse transcription"
+    },
+    {
+      "find": "崖角藤屬",
+      "replace": "利牟芋屬",
+      "when": "Rhaphidophora"
+    },
+    {
+      "find": "獅子尾",
+      "replace": "香港針房藤",
+      "when": "Rhaphidophora hongkongensis"
+    },
+    {
+      "find": "稈柄",
+      "replace": "莖脛",
+      "when": "rhizome neck"
+    },
+    {
+      "find": "條脊甲",
+      "replace": "背條蟲",
+      "when": "Rhysodidae"
+    },
+    {
+      "find": "視杆細胞",
+      "replace": "視桿細胞",
+      "when": "rod cell"
+    },
+    {
+      "find": "粗麵內質網",
+      "replace": "粗糙內質網",
+      "when": "rough endoplasmic reticulum"
+    },
+    {
+      "find": "跳蛛科",
+      "replace": "蠅虎科",
+      "when": "Salticidae"
+    },
+    {
+      "find": "補救途徑",
+      "replace": "再利用路徑",
+      "when": "salvage pathway"
+    },
+    {
+      "find": "補救合成",
+      "replace": "再利用合成",
+      "when": "salvage synthesis"
+    },
+    {
+      "find": "接骨草",
+      "replace": "冇骨消",
+      "when": "Sambucus chinensis"
+    },
+    {
+      "find": "裂盾目",
+      "replace": "裂體目",
+      "when": "Schizomida"
+    },
+    {
+      "find": "盾蝽科",
+      "replace": "盾背蝽科",
+      "when": "Scutelleridae"
+    },
+    {
+      "find": "繼發性主動運輸",
+      "replace": "次級主動運輸",
+      "when": "secondary active transport"
+    },
+    {
+      "find": "促胰液素",
+      "replace": "胰泌素",
+      "when": "secretin"
+    },
+    {
+      "find": "薄葉卷柏",
+      "replace": "全緣卷柏",
+      "when": "Selaginella delicatula"
+    },
+    {
+      "find": "深綠卷柏",
+      "replace": "生根卷柏",
+      "when": "Selaginella doederleinii doederleinii"
+    },
+    {
+      "find": "擬伏地卷柏",
+      "replace": "擬日本卷柏",
+      "when": "Selaginella helvetica pseudonipponica"
+    },
+    {
+      "find": "異穗卷柏",
+      "replace": "姬卷柏",
+      "when": "Selaginella heterostachys"
+    },
+    {
+      "find": "兗州卷柏",
+      "replace": "密葉卷柏",
+      "when": "Selaginella involvens"
+    },
+    {
+      "find": "細葉卷柏",
+      "replace": "玉山卷柏",
+      "when": "Selaginella labordei"
+    },
+    {
+      "find": "江南卷柏",
+      "replace": "異葉卷柏",
+      "when": "Selaginella moellendorffii"
+    },
+    {
+      "find": "伏地卷柏",
+      "replace": "日本卷柏",
+      "when": "Selaginella nipponica"
+    },
+    {
+      "find": "旱生卷柏",
+      "replace": "擬密葉卷柏",
+      "when": "Selaginella stauntoniana"
+    },
+    {
+      "find": "大葉玉山假瘤蕨",
+      "replace": "大葉玉山茀蕨",
+      "when": "Selliguea echinospora"
+    },
+    {
+      "find": "恩氏假瘤蕨",
+      "replace": "恩氏茀蕨",
+      "when": "Selliguea engleri"
+    },
+    {
+      "find": "金雞腳假瘤蕨",
+      "replace": "三葉茀蕨",
+      "when": "Selliguea hastata"
+    },
+    {
+      "find": "展羽假瘤蕨",
+      "replace": "玉山茀蕨",
+      "when": "Selliguea quasidivaricata"
+    },
+    {
+      "find": "臺灣假瘤蕨",
+      "replace": "臺灣茀蕨",
+      "when": "Selliguea taiwanensis"
+    },
+    {
+      "find": "屋久假瘤蕨",
+      "replace": "姬茀蕨",
+      "when": "Selliguea yakushimensis"
+    },
+    {
+      "find": "生精小管",
+      "replace": "細精管",
+      "when": "seminiferous tubule"
+    },
+    {
+      "find": "千里光屬",
+      "replace": "黃菀屬",
+      "when": "Senecio"
+    },
+    {
+      "find": "測序",
+      "replace": "定序",
+      "when": "sequencing"
+    },
+    {
+      "find": "穀草轉氨酶",
+      "replace": "麩草轉胺酶",
+      "when": "serum glutamic oxaloacetic transaminase"
+    },
+    {
+      "find": "伴性遺傳",
+      "replace": "性聯遺傳",
+      "when": "sex linkage"
+    },
+    {
+      "find": "黑頭劍蛇",
+      "replace": "黑頭蛇",
+      "when": "Sibynophis chinensis"
+    },
+    {
+      "find": "藍子魚",
+      "replace": "臭肚魚",
+      "when": "Siganidae"
+    },
+    {
+      "find": "訊號識別顆粒",
+      "replace": "訊息確認顆粒",
+      "when": "signal recognition particle"
+    },
+    {
+      "find": "訊號轉導",
+      "replace": "訊息傳遞",
+      "when": "signal transduction"
+    },
+    {
+      "find": "訊號分子",
+      "replace": "傳訊分子",
+      "when": "signaling molecules"
+    },
+    {
+      "find": "葬甲科",
+      "replace": "埋葬蟲科",
+      "when": "Silphidae"
+    },
+    {
+      "find": "鋸谷盜科",
+      "replace": "細扁甲科",
+      "when": "Silvanidae"
+    },
+    {
+      "find": "簡單眼",
+      "replace": "單眼",
+      "when": "simple eyes"
+    },
+    {
+      "find": "華螢叩甲屬",
+      "replace": "華光叩頭蟲科",
+      "when": "Sinopyrophoridae"
+    },
+    {
+      "find": "光面內質網",
+      "replace": "平滑內質網",
+      "when": "smooth endoplasmic reticulum"
+    },
+    {
+      "find": "鈉鉀泵",
+      "replace": "鈉鉀幫浦",
+      "when": "sodium-potassium pump"
+    },
+    {
+      "find": "截蟶科",
+      "replace": "毛蟶科",
+      "when": "Solecurtidae"
+    },
+    {
+      "find": "體細胞高頻突變",
+      "replace": "體細胞超突變",
+      "when": "somatic hypermutation"
+    },
+    {
+      "find": "生長抑素",
+      "replace": "體抑素",
+      "when": "somatostatin"
+    },
+    {
+      "find": "Southern印跡",
+      "replace": "南方墨點",
+      "when": "southern blot"
+    },
+    {
+      "find": "種加詞",
+      "replace": "種小名",
+      "when": "specific name"
+    },
+    {
+      "find": "毛牙甲科",
+      "replace": "毛牙蟲科",
+      "when": "Spercheidae"
+    },
+    {
+      "find": "囊果苔",
+      "replace": "囊果蘚",
+      "when": "Sphaerocarpales"
+    },
+    {
+      "find": "鞘氨醇",
+      "replace": "鞘胺醇",
+      "when": "sphingosine"
+    },
+    {
+      "find": "刺突蛋白",
+      "replace": "棘蛋白",
+      "when": "spike protein"
+    },
+    {
+      "find": "紫萍屬",
+      "replace": "浮萍屬",
+      "when": "Spirodela"
+    },
+    {
+      "find": "斯塔爾",
+      "replace": "史達",
+      "when": "Stahl"
+    },
+    {
+      "find": "隱翅甲科",
+      "replace": "隱翅蟲科",
+      "when": "Staphylinidae"
+    },
+    {
+      "find": "金葡菌激酶",
+      "replace": "葡萄球菌激酶",
+      "when": "staphylokinase"
+    },
+    {
+      "find": "直鏈糖",
+      "replace": "直鏈醣",
+      "when": "straight-chain carbohydrate"
+    },
+    {
+      "find": "棘層",
+      "replace": "棘狀層",
+      "when": "stratum spinosum"
+    },
+    {
+      "find": "底物",
+      "replace": "受質",
+      "when": "substrate"
+    },
+    {
+      "find": "底物水平磷酸化",
+      "replace": "受質級磷酸化",
+      "when": "substrate-level phosphorylation"
+    },
+    {
+      "find": "獐牙菜屬",
+      "replace": "當藥屬",
+      "when": "Swertia"
+    },
+    {
+      "find": "共質體途徑",
+      "replace": "原生質體內路徑",
+      "when": "symplast pathway"
+    },
+    {
+      "find": "共質體運輸",
+      "replace": "原生質體內運輸",
+      "when": "symplast transport"
+    },
+    {
+      "find": "蒲桃屬",
+      "replace": "赤楠屬",
+      "when": "Syzygium"
+    },
+    {
+      "find": "螗蟬屬",
+      "replace": "暮蟬屬",
+      "when": "Tanna"
+    },
+    {
+      "find": "金翅螗蟬",
+      "replace": "黃羽暮蟬",
+      "when": "Tanna auripennis"
+    },
+    {
+      "find": "南方紋翅螗蟬",
+      "replace": "阿里山紋翅暮蟬",
+      "when": "Tanna infuscata"
+    },
+    {
+      "find": "綠螗蟬",
+      "replace": "小暮蟬",
+      "when": "Tanna viridis"
+    },
+    {
+      "find": "棚蛛",
+      "replace": "隅蛛",
+      "when": "Tegenaria"
+    },
+    {
+      "find": "擬步甲科",
+      "replace": "擬步行蟲科",
+      "when": "Tenebrionidae"
+    },
+    {
+      "find": "筒穴甲科",
+      "replace": "筒長蕈蟲科",
+      "when": "Teredidae"
+    },
+    {
+      "find": "丁糖",
+      "replace": "丁醣",
+      "when": "tetrose"
+    },
+    {
+      "find": "丘腦",
+      "replace": "視丘",
+      "when": "thalamus"
+    },
+    {
+      "find": "球蛛科",
+      "replace": "姬蛛科",
+      "when": "Theridiidae"
+    },
+    {
+      "find": "球蛛屬",
+      "replace": "姬蛛屬",
+      "when": "Theridion"
+    },
+    {
+      "find": "谷蛾科",
+      "replace": "蕈蛾科",
+      "when": "Tineidae"
+    },
+    {
+      "find": "Toll樣受體",
+      "replace": "類鐸受體",
+      "when": "Toll-like receptor"
+    },
+    {
+      "find": "電鰩",
+      "replace": "電鱝",
+      "when": "Torpedinidae"
+    },
+    {
+      "find": "臺灣電鰩",
+      "replace": "臺灣電鱝",
+      "when": "Torpedo formosa"
+    },
+    {
+      "find": "維管植物",
+      "replace": "維管束植物",
+      "when": "Tracheophyta"
+    },
+    {
+      "find": "轉氨酶",
+      "replace": "轉胺酶",
+      "when": "transaminase"
+    },
+    {
+      "find": "翻譯",
+      "replace": "轉譯",
+      "when": "translation"
+    },
+    {
+      "find": "蒸騰",
+      "replace": "蒸散",
+      "when": "transpiration"
+    },
+    {
+      "find": "陶氏苔",
+      "replace": "陶氏蘚",
+      "when": "Treubiales"
+    },
+    {
+      "find": "毛束草屬",
+      "replace": "碧果草屬",
+      "when": "Trichodesma"
+    },
+    {
+      "find": "毛束草",
+      "replace": "假酸漿",
+      "when": "Trichodesma calycosum"
+    },
+    {
+      "find": "甘油三酯",
+      "replace": "三酸甘油酯",
+      "when": "triglyceride"
+    },
+    {
+      "find": "竹葉青蛇屬",
+      "replace": "竹葉青屬",
+      "when": "Trimeresurus"
+    },
+    {
+      "find": "臺灣竹葉青蛇",
+      "replace": "菊池氏龜殼花",
+      "when": "Trimeresurus gracilis"
+    },
+    {
+      "find": "福建竹葉青蛇",
+      "replace": "赤尾青竹絲",
+      "when": "Trimeresurus stejnegeri"
+    },
+    {
+      "find": "丙糖",
+      "replace": "丙醣",
+      "when": "triose"
+    },
+    {
+      "find": "個木蝨科",
+      "replace": "叉木蝨科",
+      "when": "Triozidae"
+    },
+    {
+      "find": "活動體",
+      "replace": "滋養體",
+      "when": "trophozoite"
+    },
+    {
+      "find": "扁蠟蟬科",
+      "replace": "軍配飛蝨科",
+      "when": "Tropiduchidae"
+    },
+    {
+      "find": "犁頭尖屬",
+      "replace": "土半夏屬",
+      "when": "Typhonium"
+    },
+    {
+      "find": "犁頭尖",
+      "replace": "土半夏",
+      "when": "Typhonium blumei"
+    },
+    {
+      "find": "蟱蛛科",
+      "replace": "渦蛛科",
+      "when": "Uloboridae"
+    },
+    {
+      "find": "液泡",
+      "replace": "液胞",
+      "when": "vacuole"
+    },
+    {
+      "find": "暗天牛科",
+      "replace": "太古天牛科",
+      "when": "Vesperidae"
+    },
+    {
+      "find": "Western印跡",
+      "replace": "西方墨點",
+      "when": "western blot"
+    },
+    {
+      "find": "擺動鹼基對",
+      "replace": "搖擺鹼基對",
+      "when": "wobble base pair"
+    },
+    {
+      "find": "擺動配對",
+      "replace": "搖擺配對",
+      "when": "wobble pairing"
+    },
+    {
+      "find": "玉山竹屬",
+      "replace": "玉山箭竹屬",
+      "when": "Yushania"
+    },
+    {
+      "find": "玉山竹",
+      "replace": "玉山箭竹",
+      "when": "Yushania niitakayamensis"
+    },
+    {
+      "find": "馬蹄蓮",
+      "replace": "海芋",
+      "when": "Zantedeschia aethiopica"
+    },
+    {
+      "find": "幽甲科",
+      "replace": "瘤擬步行蟲科",
+      "when": "Zopheridae"
+    },
+    {
+      "find": "結實腰蟱蛛",
+      "replace": "膝形渦蛛",
+      "when": "Zosis geniculata"
+    }
+  ]
+}

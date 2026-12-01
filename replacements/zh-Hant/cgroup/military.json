@@ -1,0 +1,619 @@
+{
+  "name": "軍事用語（Wikipedia CGroup/Military）",
+  "description": "改編自中文維基百科 Module:CGroup/Military（revision 95830765），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。",
+  "license": "CC BY-SA 4.0",
+  "homepage": "https://zh.wikipedia.org/wiki/Module:CGroup/Military",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "宙斯盾",
+      "replace": "神盾",
+      "when": "Aegis combat system"
+    },
+    {
+      "find": "航母",
+      "replace": "航艦",
+      "when": "aircraft carrier"
+    },
+    {
+      "find": "基地組織",
+      "replace": "蓋達組織",
+      "when": "Al-Qaeda"
+    },
+    {
+      "find": "兩棲攻擊艦",
+      "replace": "兩棲突擊艦",
+      "when": "amphibious assault ship"
+    },
+    {
+      "find": "反彈道導彈",
+      "replace": "反彈道飛彈",
+      "when": "Anti-ballistic missile"
+    },
+    {
+      "find": "反導導彈",
+      "replace": "反彈道飛彈",
+      "when": "Anti-ballistic missile"
+    },
+    {
+      "find": "集團軍",
+      "replace": "軍團",
+      "when": "army"
+    },
+    {
+      "find": "集團軍群",
+      "replace": "集團軍",
+      "when": "army group"
+    },
+    {
+      "find": "澳新軍團",
+      "replace": "澳紐軍團",
+      "when": "Australian and New Zealand Army Corps"
+    },
+    {
+      "find": "紐澳軍團",
+      "replace": "澳紐軍團",
+      "when": "Australian and New Zealand Army Corps"
+    },
+    {
+      "find": "紐澳",
+      "replace": "澳紐",
+      "when": "Australian and New Zealand Army Corps"
+    },
+    {
+      "find": "戰列巡洋艦",
+      "replace": "戰鬥巡洋艦",
+      "when": "Battlecruiser"
+    },
+    {
+      "find": "戰列艦",
+      "replace": "戰艦",
+      "when": "Battleship"
+    },
+    {
+      "find": "貝雷塔",
+      "replace": "貝瑞塔",
+      "when": "Beretta"
+    },
+    {
+      "find": "波音防務、空間與安全",
+      "replace": "波音國防太空安全",
+      "when": "Boeing Defense, Space & Security, BDS"
+    },
+    {
+      "find": "博福斯",
+      "replace": "波佛斯",
+      "when": "Bofors"
+    },
+    {
+      "find": "布拉德利",
+      "replace": "布雷德利",
+      "when": "Bradley"
+    },
+    {
+      "find": "勃朗寧",
+      "replace": "白朗寧",
+      "when": "Browning"
+    },
+    {
+      "find": "無托結構",
+      "replace": "犢牛式",
+      "when": "Bullpup"
+    },
+    {
+      "find": "近程防禦武器系統",
+      "replace": "近迫武器系統",
+      "when": "Close-in weapon system"
+    },
+    {
+      "find": "海岸警衛隊",
+      "replace": "海岸巡防隊",
+      "when": "Coast Guard"
+    },
+    {
+      "find": "菲律賓海岸警衛隊",
+      "replace": "菲律賓海巡署",
+      "when": "Coast Guard, Philippine"
+    },
+    {
+      "find": "邊防軍海岸警衛隊",
+      "replace": "邊防軍海巡隊",
+      "when": "Coast Guard, Russia"
+    },
+    {
+      "find": "俄羅斯海岸警衛",
+      "replace": "俄羅斯海巡",
+      "when": "Coast Guard, Russia"
+    },
+    {
+      "find": "柯爾特",
+      "replace": "柯特",
+      "when": "Colt"
+    },
+    {
+      "find": "柴燃聯合動力方式",
+      "replace": "柴油燃氣渦輪系統",
+      "when": "Combined diesel and gas"
+    },
+    {
+      "find": "保型",
+      "replace": "適型",
+      "when": "Conformal fuel"
+    },
+    {
+      "find": "巡航導彈",
+      "replace": "巡弋飛彈",
+      "when": "Cruise missile"
+    },
+    {
+      "find": "達索",
+      "replace": "達梭",
+      "when": "Dassault"
+    },
+    {
+      "find": "達索航空",
+      "replace": "達梭航太",
+      "when": "Dassault Aviation"
+    },
+    {
+      "find": "陣風戰鬥機",
+      "replace": "飆風戰鬥機",
+      "when": "Dassault Rafale"
+    },
+    {
+      "find": "武裝黨衛隊",
+      "replace": "武裝親衛隊",
+      "when": "Die Waffen Schutzstaffel"
+    },
+    {
+      "find": "灑佈",
+      "replace": "灑撤",
+      "when": "Dispenser"
+    },
+    {
+      "find": "灑佈器",
+      "replace": "灑撤系統",
+      "when": "Dispenser System"
+    },
+    {
+      "find": "鄧尼茨",
+      "replace": "鄧尼茲",
+      "when": "Dönitz"
+    },
+    {
+      "find": "恩菲爾德",
+      "replace": "恩飛",
+      "when": "Enfield"
+    },
+    {
+      "find": "曼施坦因",
+      "replace": "曼斯坦",
+      "when": "Erich von Manstein"
+    },
+    {
+      "find": "相控陣",
+      "replace": "相位陣列",
+      "when": "ESA"
+    },
+    {
+      "find": "FIM-92毒刺行動式防空導彈",
+      "replace": "FIM-92刺針便攜式防空飛彈",
+      "when": "FIM-92 Stinger"
+    },
+    {
+      "find": "發射後不管",
+      "replace": "射後不理",
+      "when": "Fire-and-Forget"
+    },
+    {
+      "find": "發焰筒",
+      "replace": "信號彈",
+      "when": "flare"
+    },
+    {
+      "find": "平射",
+      "replace": "低伸彈道",
+      "when": "flat trajectory"
+    },
+    {
+      "find": "復進助推器",
+      "replace": "槍機助進器",
+      "when": "Forward assist"
+    },
+    {
+      "find": "護衛艦",
+      "replace": "巡防艦",
+      "when": "Frigate"
+    },
+    {
+      "find": "英呎",
+      "replace": "英尺",
+      "when": "ft"
+    },
+    {
+      "find": "通用電氣",
+      "replace": "奇異",
+      "when": "General Electric"
+    },
+    {
+      "find": "格蘭茨",
+      "replace": "葛蘭茲",
+      "when": "Glantz"
+    },
+    {
+      "find": "格洛克",
+      "replace": "克拉克",
+      "when": "Glock"
+    },
+    {
+      "find": "古德里安",
+      "replace": "古德林",
+      "when": "Guderian"
+    },
+    {
+      "find": "制導",
+      "replace": "導引",
+      "when": "Guidance"
+    },
+    {
+      "find": "海灣戰爭",
+      "replace": "波斯灣戰爭",
+      "when": "Gulf War"
+    },
+    {
+      "find": "哈爾西",
+      "replace": "海爾賽",
+      "when": "Halsey"
+    },
+    {
+      "find": "哈馬斯",
+      "replace": "哈瑪斯",
+      "when": "Hamas"
+    },
+    {
+      "find": "直升機",
+      "replace": "直昇機",
+      "when": "Helicopter"
+    },
+    {
+      "find": "集團軍群",
+      "replace": "集團軍",
+      "when": "herrsgruppe"
+    },
+    {
+      "find": "破甲彈",
+      "replace": "反戰車高爆彈",
+      "when": "High-explosive anti-tank warheads"
+    },
+    {
+      "find": "全息",
+      "replace": "全像",
+      "when": "Holographic"
+    },
+    {
+      "find": "英吋",
+      "replace": "英寸",
+      "when": "in"
+    },
+    {
+      "find": "曲射火力",
+      "replace": "間接射擊",
+      "when": "Indirect fire"
+    },
+    {
+      "find": "步兵戰車",
+      "replace": "裝步戰車",
+      "when": "Infantry fighting vehicle"
+    },
+    {
+      "find": "步兵坦克",
+      "replace": "步兵戰車",
+      "when": "Infantry tank"
+    },
+    {
+      "find": "噴氣",
+      "replace": "噴射",
+      "when": "Jet"
+    },
+    {
+      "find": "噴氣發動機",
+      "replace": "噴射發動機",
+      "when": "Jet engine"
+    },
+    {
+      "find": "赫魯曉夫",
+      "replace": "赫魯雪夫",
+      "when": "Khrushchev"
+    },
+    {
+      "find": "朝鮮戰爭",
+      "replace": "韓戰",
+      "when": "Korean War"
+    },
+    {
+      "find": "雷射",
+      "replace": "鐳射",
+      "when": "Laser"
+    },
+    {
+      "find": "勃列日涅夫",
+      "replace": "布里茲涅夫",
+      "when": "Leonid Brezhnev"
+    },
+    {
+      "find": "瀕海戰鬥艦",
+      "replace": "濱海戰鬥艦",
+      "when": "Littoral combat ship"
+    },
+    {
+      "find": "魔術空對空導彈",
+      "replace": "魔法飛彈",
+      "when": "Magic"
+    },
+    {
+      "find": "馬蓋普",
+      "replace": "馬格普",
+      "when": "Magpul"
+    },
+    {
+      "find": "馬卡洛夫",
+      "replace": "馬卡羅夫",
+      "when": "Makarov"
+    },
+    {
+      "find": "英哩",
+      "replace": "英里",
+      "when": "mi"
+    },
+    {
+      "find": "幻影",
+      "replace": "幻象",
+      "when": "Mirage"
+    },
+    {
+      "find": "導彈",
+      "replace": "飛彈",
+      "when": "Missile"
+    },
+    {
+      "find": "米契爾",
+      "replace": "密茲契",
+      "when": "Mitscher"
+    },
+    {
+      "find": "燃燒瓶",
+      "replace": "汽油彈",
+      "when": "Molotov Cocktail"
+    },
+    {
+      "find": "尼韋勒",
+      "replace": "尼維爾",
+      "when": "Nivelle"
+    },
+    {
+      "find": "尼韋勒攻勢",
+      "replace": "尼維爾攻勢",
+      "when": "Nivelle Offensive"
+    },
+    {
+      "find": "核動力",
+      "replace": "核子動力",
+      "when": "nuclear power"
+    },
+    {
+      "find": "核武器",
+      "replace": "核子武器",
+      "when": "nuclear weapon"
+    },
+    {
+      "find": "厄利孔",
+      "replace": "奧瑞岡",
+      "when": "Oerlikon"
+    },
+    {
+      "find": "狂風攻擊機",
+      "replace": "龍捲風攻擊機",
+      "when": "Panavia Tornado"
+    },
+    {
+      "find": "裝甲叢集",
+      "replace": "裝甲集團",
+      "when": "Panzer Group"
+    },
+    {
+      "find": "佩裡級",
+      "replace": "派里級",
+      "when": "Perry class"
+    },
+    {
+      "find": "佩裡級護衛艦",
+      "replace": "派里級巡防艦",
+      "when": "Perry class frigate"
+    },
+    {
+      "find": "密集陣近程",
+      "replace": "方陣近迫",
+      "when": "Phalanx CIWS"
+    },
+    {
+      "find": "密集陣近防系統",
+      "replace": "方陣快砲",
+      "when": "Phalanx CIWS"
+    },
+    {
+      "find": "吊艙",
+      "replace": "莢艙",
+      "when": "Pod"
+    },
+    {
+      "find": "噴水推進器",
+      "replace": "噴射泵",
+      "when": "Pump-jet"
+    },
+    {
+      "find": "陣風",
+      "replace": "飆風",
+      "when": "Rafale"
+    },
+    {
+      "find": "拉姆導彈",
+      "replace": "滾體飛彈",
+      "when": "RAM"
+    },
+    {
+      "find": "俄羅斯空天軍",
+      "replace": "俄羅斯航空太空軍",
+      "when": "Russian Aerospace Forces"
+    },
+    {
+      "find": "黨衛隊",
+      "replace": "親衛隊",
+      "when": "Schutzstaffel"
+    },
+    {
+      "find": "黨衛軍",
+      "replace": "親衛隊",
+      "when": "Schutzstaffel"
+    },
+    {
+      "find": "自行火炮",
+      "replace": "自走砲",
+      "when": "Self-propelled artillery"
+    },
+    {
+      "find": "塞瓦斯托波爾",
+      "replace": "塞凡堡",
+      "when": "Sevastopol"
+    },
+    {
+      "find": "錐形裝藥",
+      "replace": "成形裝藥",
+      "when": "Shaped charge"
+    },
+    {
+      "find": "炮彈",
+      "replace": "砲彈",
+      "when": "Shell"
+    },
+    {
+      "find": "瞄準具",
+      "replace": "照準器",
+      "when": "Sight (device)"
+    },
+    {
+      "find": "西科斯基",
+      "replace": "塞考斯基",
+      "when": "Sikorsky"
+    },
+    {
+      "find": "史密夫韋森",
+      "replace": "史密斯威森",
+      "when": "Smith & Wesson"
+    },
+    {
+      "find": "隱身",
+      "replace": "匿蹤",
+      "when": "Stealth technology"
+    },
+    {
+      "find": "潛艇",
+      "replace": "潛艦",
+      "when": "Submarine"
+    },
+    {
+      "find": "面對空導彈",
+      "replace": "面對空飛彈",
+      "when": "Surface-to-Air Missile"
+    },
+    {
+      "find": "坦克",
+      "replace": "戰車",
+      "when": "Tank"
+    },
+    {
+      "find": "坦克殲擊車",
+      "replace": "驅逐戰車",
+      "when": "Tank destroyer"
+    },
+    {
+      "find": "陶魯斯",
+      "replace": "金牛座",
+      "when": "Taurus"
+    },
+    {
+      "find": "熱成像儀",
+      "replace": "熱影像儀",
+      "when": "Thermographic camera"
+    },
+    {
+      "find": "熱成像",
+      "replace": "熱影像",
+      "when": "Thermography"
+    },
+    {
+      "find": "提爾皮茨",
+      "replace": "鐵必制",
+      "when": "Tirpitz"
+    },
+    {
+      "find": "狂風",
+      "replace": "龍捲風",
+      "when": "Tornado"
+    },
+    {
+      "find": "U型潛艇",
+      "replace": "U艇",
+      "when": "U-boat"
+    },
+    {
+      "find": "武裝黨衛隊",
+      "replace": "武裝親衛隊",
+      "when": "Waffen-SS"
+    },
+    {
+      "find": "布勞希奇",
+      "replace": "布勞齊區",
+      "when": "Walther von Brauchitsch"
+    },
+    {
+      "find": "真人CS",
+      "replace": "生存遊戲",
+      "when": "Wargame"
+    },
+    {
+      "find": "戰鬥部",
+      "replace": "彈頭",
+      "when": "warhead"
+    },
+    {
+      "find": "波導",
+      "replace": "導波",
+      "when": "Waveguide"
+    },
+    {
+      "find": "韋伯利",
+      "replace": "威百利",
+      "when": "Webley"
+    },
+    {
+      "find": "德國國防軍",
+      "replace": "德意志國防軍",
+      "when": "Wehrmacht"
+    },
+    {
+      "find": "默爾德爾斯",
+      "replace": "莫德士",
+      "when": "Werner Mölders"
+    },
+    {
+      "find": "捷格加廖夫",
+      "replace": "狄格帖諾夫",
+      "when": "Дегтярёв/Degtyaryova"
+    },
+    {
+      "find": "卡拉什尼科夫",
+      "replace": "卡拉希尼柯夫",
+      "when": "Калашников/Kalashnikov"
+    }
+  ]
+}
