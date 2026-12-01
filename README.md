@@ -18,17 +18,28 @@ https://raw.githubusercontent.com/JuenTingShie/translater_list/main/replacements
 
 資料夾依清單種類和目標語言分類：`replacements/<目標語言>/` 放譯文取代，詞彙表日後放在 `glossary/<來源語言>-<目標語言>/`。
 
-## 重新產生
+## 從舊版擴充功能升級
 
-這兩份清單由 translater repo 的 `rules/` 轉出來。把兩個 repo clone 在同一層後執行：
+舊版的擴充功能內建台灣用語，也有「資訊科技用詞」勾選框。新版把這兩份拿掉了，改成上面兩份清單：升級後請在「譯文取代」下方訂閱 `terms.json`；以前有勾選「資訊科技用詞」的話，再訂閱 `it-terms.json`。這樣就會恢復原本的用語修正。兩份清單現在是分開的訂閱，在極少數兩邊規則重疊的地方，清單排在上面的優先。設定頁的「推薦清單」連結會連到這裡。
+
+## 維護
+
+這個 repo 就是這兩份清單的來源，不再從擴充功能轉出。
+
+- `terms.json` 手動編輯。每一筆除了 `find`、`replace`，還要寫 `example`（含有 `find` 的例句）和 `expected`（套用後的句子），`note`（為什麼這樣換）可省略。擴充功能讀檔時會忽略 `example`、`expected`、`note`。
+  - `find` 要寫成**經過 OpenCC `cn → twp` 轉換後**的繁體寫法，因為擴充功能是在轉換之後比對。例如簡體的「账户」會先變成「賬戶」，所以要寫「賬」。可以用 `node -e "import('opencc-js').then(O => console.log(O.Converter({ from: 'cn', to: 'twp' })('账户')))"` 確認。
+  - 規則會套用在所有譯文上、沒有語境判斷。一個詞有多種意思時，改用帶上下文的詞組，例如「第三季度」而不是「季度」；或加上 `when`，只在原文出現某個英文詞時才換。
+  - `replace` 是英文時（例如「谷歌」→「Google」），擴充功能會自動和前後的中文隔一個空格，`expected` 要照這樣寫。
+- `it-terms.json` 不要手動修改，用 `npm run update-it-terms` 從中文維基百科重新抓取產生。
+- `npm test` 檢查兩份清單：每一筆都有必要的欄位，`terms.json` 的例句含有 `find`、`expected` 含有 `replace`。
 
 ```sh
-# 要更新 IT 用語時，先在 translater 裡從 Wikipedia 重新抓取
-(cd ../translater && npm run update-it-terms)
-node scripts/export-term-lists.mjs
+npm install
+npm run update-it-terms   # 更新 IT 用語
+npm test
 ```
 
-也可以指定路徑：`node scripts/export-term-lists.mjs <rules 資料夾> <輸出資料夾>`。
+新增外部詞表時，先確認授權：CC BY-SA 的資料放在獨立檔案並沿用同一授權，寫一支產生腳本放在清單旁邊（例如 `replacements/zh-Hant/update-it-terms.mjs`），不要手動複製貼上，並在下方「授權」寫明來源。
 
 ## 檔案格式
 
@@ -65,7 +76,7 @@ entries:
 - Regex 照寫的內容執行：區分大小寫，也不會自動加上整字邊界（需要時寫 `(?i:...)`、`\b`）。替換文字可以用 `$1`、`$<name>`。pattern 最長 200 字，會比對到空字串的不接受。
 - 詞彙表的譯法不支援 `` $` `` 和 `$'`，會照字面保留。這兩個符號代表比對到的詞前後的整段原文，但譯法只用來取代那一個詞：放進去只會在譯文裡多出一段沒翻譯的原文，還可能帶進內部的佔位標記。譯文取代可以使用，因為它只看得到那一段譯文。
 - 有問題的筆數（缺語言、欄位空白、regex 有誤、`when` 不是文字）會略過並顯示是哪幾列。檔案上限 2 MB、20,000 筆。
-- 套用順序：自己在設定頁填的 > 訂閱（清單越上面越優先）> 擴充功能內建。重疊時先比優先順序，再比比對到的長度。
+- 套用順序：自己在設定頁填的 > 訂閱（清單越上面越優先）。重疊時先比優先順序，再比比對到的長度。
 
 ## 授權
 
