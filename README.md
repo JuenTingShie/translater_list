@@ -7,7 +7,7 @@
 | 資料夾 | 種類 | 說明 |
 |---|---|---|
 | [replacements/](replacements/README.md) | 譯文取代 | 檔案格式，依目標語言分資料夾 |
-| [replacements/zh-Hant/](replacements/zh-Hant/README.md) | 譯文取代 | 繁體中文：台灣用語、資訊科技用語；訂閱網址、維護方式和授權都在這裡 |
+| [replacements/zh-Hant/](replacements/zh-Hant/README.md) | 譯文取代 | 繁體中文：台灣用語，以及資訊科技、數學、醫學等領域的用語；訂閱網址、維護方式和授權都在這裡 |
 
 詞彙表日後放在 `glossary/<來源語言>-<目標語言>/`。
 
