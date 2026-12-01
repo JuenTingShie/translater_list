@@ -1,0 +1,13 @@
+{
+  "name": "translater-list-zh-hant",
+  "private": true,
+  "type": "module",
+  "description": "Traditional Chinese replacement lists for the translater Firefox add-on",
+  "scripts": {
+    "update-it-terms": "node update-it-terms.mjs",
+    "test": "node check.mjs"
+  },
+  "dependencies": {
+    "opencc-js": "^1.4.2"
+  }
+}
