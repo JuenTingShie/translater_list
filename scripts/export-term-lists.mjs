@@ -7,8 +7,8 @@
 // Relative paths are taken from this script's folder.
 //
 // Writes:
-//   zh-tw-terms.json     Taiwan wording that OpenCC misses (rules/zh-tw-terms.json)
-//   zh-tw-it-terms.json  Wikipedia's IT conversion group (rules/zh-tw-it-terms.json), each rule
+//   terms.json           Taiwan wording that OpenCC misses (rules/zh-tw-terms.json)
+//   it-terms.json        Wikipedia's IT conversion group (rules/zh-tw-it-terms.json), each rule
 //                        with `when`: it applies only where the source uses the English term.
 // To refresh the IT list, first run `npm run update-it-terms` in the add-on repo, then this.
 import { readFileSync, writeFileSync } from 'node:fs';
@@ -25,7 +25,7 @@ const write = (name, list) => {
 };
 
 const taiwan = read('zh-tw-terms.json');
-write('zh-tw-terms.json', {
+write('terms.json', {
   name: '台灣用語補充',
   description: 'OpenCC 台灣詞彙表沒有涵蓋、但機器翻譯常出現的大陸用語，以 OpenCC 轉換後的繁體字形比對。',
   to: 'zh-Hant',
@@ -33,7 +33,7 @@ write('zh-tw-terms.json', {
 });
 
 const it = read('zh-tw-it-terms.json');
-write('zh-tw-it-terms.json', {
+write('it-terms.json', {
   name: '資訊科技用語（Wikipedia CGroup/IT）',
   description: `改編自中文維基百科 Module:CGroup/IT（revision ${it.revision}），由其貢獻者編寫。每一條只在原文出現對應的英文術語時才取代。`,
   license: 'CC BY-SA 4.0',

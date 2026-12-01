@@ -6,14 +6,14 @@
 
 | 檔案 | 種類 | 內容 | 授權 |
 |---|---|---|---|
-| [replacements/zh-Hant/zh-tw-terms.json](replacements/zh-Hant/zh-tw-terms.json) | 譯文取代 | OpenCC 台灣詞彙表沒有涵蓋、但機器翻譯常出現的大陸用語（14 筆） | — |
-| [replacements/zh-Hant/zh-tw-it-terms.json](replacements/zh-Hant/zh-tw-it-terms.json) | 譯文取代 | 資訊科技用語，改編自中文維基百科 [Module:CGroup/IT](https://zh.wikipedia.org/wiki/Module:CGroup/IT)（920 筆）。每一筆只在原文出現對應的英文術語時才取代 | CC BY-SA 4.0 |
+| [replacements/zh-Hant/terms.json](replacements/zh-Hant/terms.json) | 譯文取代 | OpenCC 台灣詞彙表沒有涵蓋、但機器翻譯常出現的大陸用語（14 筆） | — |
+| [replacements/zh-Hant/it-terms.json](replacements/zh-Hant/it-terms.json) | 譯文取代 | 資訊科技用語，改編自中文維基百科 [Module:CGroup/IT](https://zh.wikipedia.org/wiki/Module:CGroup/IT)（920 筆）。每一筆只在原文出現對應的英文術語時才取代 | CC BY-SA 4.0 |
 
 訂閱網址：
 
 ```
-https://raw.githubusercontent.com/JuenTingShie/translater_list/main/replacements/zh-Hant/zh-tw-terms.json
-https://raw.githubusercontent.com/JuenTingShie/translater_list/main/replacements/zh-Hant/zh-tw-it-terms.json
+https://raw.githubusercontent.com/JuenTingShie/translater_list/main/replacements/zh-Hant/terms.json
+https://raw.githubusercontent.com/JuenTingShie/translater_list/main/replacements/zh-Hant/it-terms.json
 ```
 
 資料夾依清單種類和目標語言分類：`replacements/<目標語言>/` 放譯文取代，詞彙表日後放在 `glossary/<來源語言>-<目標語言>/`。
@@ -69,4 +69,4 @@ entries:
 
 ## 授權
 
-`zh-tw-it-terms.json` 改編自中文維基百科 Module:CGroup/IT，由其貢獻者編寫，依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授權；轉換方式是把每個大陸用語經過 OpenCC 的 `cn → twp` 轉換，再與模組中的台灣用語配對。改編後的清單以相同授權分享。
+`replacements/zh-Hant/it-terms.json` 改編自中文維基百科 Module:CGroup/IT，由其貢獻者編寫，依 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 授權；轉換方式是把每個大陸用語經過 OpenCC 的 `cn → twp` 轉換，再與模組中的台灣用語配對。改編後的清單以相同授權分享。
