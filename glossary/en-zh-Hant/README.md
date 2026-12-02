@@ -16,11 +16,11 @@ https://raw.githubusercontent.com/JuenTingShie/translater_list/main/glossary/en-
 
 ### hardware.json 涵蓋的說法
 
-離線模型常把口語的 gigs、megs 當成別的字，例如 `16 gigs of RAM` 會譯成「16吉處理器記憶體」，`a 256-gig SSD` 會譯成「256英寸的筆記型電腦固態硬碟」。這個清單在翻譯前把它們改回 GB、MB：
+離線模型常把口語的 gigs、megs 當成別的字，例如 `a 256-gig SSD` 會譯成「256公斤的SSD」，`500 gigs of data` 會譯成「500 千千千千千千千千千千千千」。這個清單在翻譯前把它們改回 GB、MB：
 
 - **容量 + 用途**：`16 gigs of RAM`、`12 gigs of VRAM`、`512 gigs of storage`、`10 gigs of data` 這類「數字 + gigs / megs of + 硬體或資料」，改成 `16GB 記憶體` 的形式。
 - **容量在名詞前**：`a 256-gig SSD`、`an 8-gig flash drive`，只換數字和單位，名詞留給引擎翻。
-- **頻率**：`3.2 gigahertz`、`144 hertz` 統一成 `3.2GHz`、`144Hz`。引擎原本的「千兆赫茲」意思沒錯，只是寫法不同，所以這幾筆是統一寫法，不是修誤譯。
+- **頻率**：`3.2 gigahertz`、`144 hertz` 統一成 `3.2GHz`、`144Hz`。`3.2 gigahertz` 會被誤譯成「3.2 GB 的赫茲處理器」；其他的（「400兆赫」「44.1 千赫」「144 赫茲」）意思沒錯，只是寫法不同，這幾筆是統一寫法。
 
 完整的說法看 [hardware.json](hardware.json) 裡每一筆的 `example`。
 

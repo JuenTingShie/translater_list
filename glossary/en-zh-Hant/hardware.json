@@ -2,7 +2,7 @@
   "name": "硬體規格（英文 → 繁體中文）",
   "license": "CC BY 4.0",
   "homepage": "https://github.com/JuenTingShie/translater_list",
-  "description": "機器翻譯常把 gigs 誤譯成「吉」的硬體容量說法，例如 16 gigs of RAM、512 gigs of SSD、a 256-gig SSD，以及 gigahertz、hertz 這類頻率單位。",
+  "description": "機器翻譯常把 gigs 誤譯成別的字（「千」「公斤」「張」）的硬體容量說法，例如 16 gigs of RAM、512 gigs of SSD、a 256-gig SSD，以及 gigahertz、hertz 這類頻率單位。",
   "from": "en",
   "to": "zh-Hant",
   "entries": [
@@ -10,9 +10,13 @@
       "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of (?:RAM|memory))",
       "target": "$1GB 記憶體",
       "regex": true,
+      "sentences": [
+        "a Core i5 CPU and 16 gigs of RAM",
+        "The laptop comes with 16 gigs of RAM."
+      ],
       "example": "a Core i5 CPU and 16 gigs of RAM",
       "expected": "a Core i5 CPU and 16GB 記憶體",
-      "note": "gigs 是口語的 GB；引擎會誤譯成「16吉處理器」"
+      "note": "gigs 是口語的 GB；引擎在句子裡會留下英文的 RAM（「16 GB 的 RAM」）"
     },
     {
       "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of (?:storage|disk)(?: space)?)",
@@ -20,7 +24,7 @@
       "regex": true,
       "example": "a Core i5 CPU and just 512 gigs of storage",
       "expected": "a Core i5 CPU and just 512GB 儲存空間",
-      "note": "同上；引擎會誤譯成「512吉儲存」。連後面的 space 一起吃掉，不然會剩下 512GB 儲存空間 space"
+      "note": "gigs 是口語的 GB；連後面的 space 一起吃掉，不然會剩下 512GB 儲存空間 space"
     },
     {
       "source": "(?i:\\b(?:a|one) gig of (?:RAM|memory))",
@@ -124,7 +128,7 @@
       "regex": true,
       "example": "The new laptop comes with a 3.2 gigahertz processor.",
       "expected": "The new laptop comes with a 3.2GHz processor.",
-      "note": "固定寫成 GHz，不讓引擎譯成「吉赫」或「千兆赫」"
+      "note": "固定寫成 GHz；引擎會誤譯成「3.2 GB 的赫茲處理器」"
     },
     {
       "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]?megahertz\\b)",
@@ -132,7 +136,7 @@
       "regex": true,
       "example": "The old CPU ran at 400 megahertz.",
       "expected": "The old CPU ran at 400MHz.",
-      "note": "同上"
+      "note": "固定寫成 MHz；引擎寫「400兆赫」，意思沒錯，只是統一寫法"
     },
     {
       "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]?kilohertz\\b)",
@@ -140,7 +144,7 @@
       "regex": true,
       "example": "Audio is sampled at 44.1 kilohertz.",
       "expected": "Audio is sampled at 44.1kHz.",
-      "note": "同上；k 小寫是 kHz 的標準寫法"
+      "note": "固定寫成 kHz（k 小寫是標準寫法）；引擎寫「44.1 千赫」，意思沒錯，只是統一寫法"
     },
     {
       "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]?hertz\\b)",
