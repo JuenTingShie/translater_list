@@ -2,7 +2,7 @@
   "name": "硬體規格（英文 → 繁體中文）",
   "license": "CC BY 4.0",
   "homepage": "https://github.com/JuenTingShie/translater_list",
-  "description": "機器翻譯常把 gigs 誤譯成「吉」的硬體容量說法，例如 16 gigs of RAM。",
+  "description": "機器翻譯常把 gigs 誤譯成「吉」的硬體容量說法，例如 16 gigs of RAM、512 gigs of SSD、a 256-gig SSD，以及 gigahertz、hertz 這類頻率單位。",
   "from": "en",
   "to": "zh-Hant",
   "entries": [
@@ -10,17 +10,145 @@
       "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of (?:RAM|memory))",
       "target": "$1GB 記憶體",
       "regex": true,
-      "example": "a Core i5 CPU, 16 gigs of RAM and just 512 gigs of storage",
-      "expected": "a Core i5 CPU, 16GB 記憶體 and just 512 gigs of storage",
+      "example": "a Core i5 CPU and 16 gigs of RAM",
+      "expected": "a Core i5 CPU and 16GB 記憶體",
       "note": "gigs 是口語的 GB；引擎會誤譯成「16吉處理器」"
     },
     {
-      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of (?:storage|disk space))",
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of (?:storage|disk)(?: space)?)",
       "target": "$1GB 儲存空間",
       "regex": true,
-      "example": "a Core i5 CPU, 16 gigs of RAM and just 512 gigs of storage",
-      "expected": "a Core i5 CPU, 16 gigs of RAM and just 512GB 儲存空間",
-      "note": "同上；引擎會誤譯成「512吉儲存」"
+      "example": "a Core i5 CPU and just 512 gigs of storage",
+      "expected": "a Core i5 CPU and just 512GB 儲存空間",
+      "note": "同上；引擎會誤譯成「512吉儲存」。連後面的 space 一起吃掉，不然會剩下 512GB 儲存空間 space"
+    },
+    {
+      "source": "(?i:\\b(?:a|one) gig of (?:RAM|memory))",
+      "target": "1GB 記憶體",
+      "regex": true,
+      "example": "The old laptop shipped with a gig of RAM and a slow disk",
+      "expected": "The old laptop shipped with 1GB 記憶體 and a slow disk",
+      "note": "a gig 就是 1 GB；前面的 \\b 避免吃到別的字尾"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of ((?:LP)?DDR\\d+X?) (?:RAM|memory))",
+      "target": "$1GB $2 記憶體",
+      "regex": true,
+      "example": "This board takes 32 gigs of DDR5 RAM at most",
+      "expected": "This board takes 32GB DDR5 記憶體 at most",
+      "note": "記憶體規格夾在中間（DDR5、LPDDR5X），上面兩筆比對不到"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of (?:VRAM|(?:video|GPU|graphics) memory))",
+      "target": "$1GB 顯示記憶體",
+      "regex": true,
+      "example": "The card has 12 gigs of VRAM",
+      "expected": "The card has 12GB 顯示記憶體",
+      "note": "顯示卡的記憶體；上面的 of RAM 規則比對不到 VRAM"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of unified (?:RAM|memory))",
+      "target": "$1GB 統一記憶體",
+      "regex": true,
+      "example": "The base Mac has 16 gigs of unified memory",
+      "expected": "The base Mac has 16GB 統一記憶體",
+      "note": "Apple 晶片的統一記憶體（unified memory）"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) megs? of (?:RAM|memory))",
+      "target": "$1MB 記憶體",
+      "regex": true,
+      "example": "Back then 64 megs of RAM was a lot",
+      "expected": "Back then 64MB 記憶體 was a lot",
+      "note": "megs 是口語的 MB，老機器常見"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of (SSD|NVMe|HDD)(?: storage| space)?)",
+      "target": "$1GB $2 儲存空間",
+      "regex": true,
+      "example": "It has 256 gigs of NVMe storage",
+      "expected": "It has 256GB NVMe 儲存空間",
+      "note": "儲存裝置類型夾在中間，of storage 的規則比對不到"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of internal storage)",
+      "target": "$1GB 內部儲存空間",
+      "regex": true,
+      "example": "The phone comes with 128 gigs of internal storage",
+      "expected": "The phone comes with 128GB 內部儲存空間",
+      "note": "手機規格常見的說法"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]gigs?(?= (?:SSD|HDD|NVMe|RAM|(?:flash|thumb|USB) drive|USB stick|(?:micro)?SD card|memory card)))",
+      "target": "$1GB",
+      "regex": true,
+      "example": "I bought a 256-gig SSD for the laptop",
+      "expected": "I bought a 256GB SSD for the laptop",
+      "note": "容量放在名詞前面（256-gig SSD）；用 lookahead 只換數字和單位，名詞不在比對範圍內，才會照常被引擎翻譯"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of (?:mobile|cellular) data)",
+      "target": "$1GB 行動數據",
+      "regex": true,
+      "example": "I burn through 10 gigs of mobile data a month",
+      "expected": "I burn through 10GB 行動數據 a month",
+      "note": "手機方案的流量"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of data)",
+      "target": "$1GB 資料",
+      "regex": true,
+      "example": "The backup holds 500 gigs of data",
+      "expected": "The backup holds 500GB 資料",
+      "note": "不分流量或資料量，都譯成「資料」，避免猜錯語境；明確寫 mobile data 的由上一筆處理"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?) gigs? of internal memory)",
+      "target": "$1GB 內建記憶體",
+      "regex": true,
+      "example": "The old tablet has 16 gigs of internal memory",
+      "expected": "The old tablet has 16GB 內建記憶體",
+      "note": "internal memory 可能指儲存空間也可能指 RAM，所以只照字面譯，不替它選一邊"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]gigs?(?= (?:CPU|processor)))",
+      "target": "$1GHz",
+      "regex": true,
+      "example": "The laptop has a 3.5 gig processor",
+      "expected": "The laptop has a 3.5GHz processor",
+      "note": "後面接 CPU、processor 時，gig 指的是 GHz，不是容量；同樣用 lookahead，processor 才會被翻譯"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]?gigahertz\\b)",
+      "target": "$1GHz",
+      "regex": true,
+      "example": "The new laptop comes with a 3.2 gigahertz processor.",
+      "expected": "The new laptop comes with a 3.2GHz processor.",
+      "note": "固定寫成 GHz，不讓引擎譯成「吉赫」或「千兆赫」"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]?megahertz\\b)",
+      "target": "$1MHz",
+      "regex": true,
+      "example": "The old CPU ran at 400 megahertz.",
+      "expected": "The old CPU ran at 400MHz.",
+      "note": "同上"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]?kilohertz\\b)",
+      "target": "$1kHz",
+      "regex": true,
+      "example": "Audio is sampled at 44.1 kilohertz.",
+      "expected": "Audio is sampled at 44.1kHz.",
+      "note": "同上；k 小寫是 kHz 的標準寫法"
+    },
+    {
+      "source": "(?i:(\\d+(?:\\.\\d+)?)[- ]?hertz\\b)",
+      "target": "$1Hz",
+      "regex": true,
+      "example": "This monitor has a 144 hertz refresh rate.",
+      "expected": "This monitor has a 144Hz refresh rate.",
+      "note": "螢幕更新率常寫成 120 hertz；gigahertz 等前綴不會比對到這筆，因為數字後面直接接的不是 hertz"
     }
   ]
 }
