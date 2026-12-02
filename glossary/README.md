@@ -26,4 +26,5 @@
 
 - `from: any` 表示任何來源語言，`to: keep` 表示保留原文不翻。
 - 譯法可以用 `$1`、`$<name>` 引用 regex 的群組，但不支援 `` $` `` 和 `$'`（會照字面保留）。
-- 擴充功能讀檔時會忽略 `example`、`expected`、`note`。
+- 擴充功能讀檔時會忽略 `sentences`、`example`、`expected`、`note`。
+- `example`（或多句的 `sentences` 陣列）是來源語言的例句。[translater-term-check](https://github.com/JuenTingShie/translater/tree/main/packages/term-check) 會用真的模型翻它，驗證這一筆有沒有必要。

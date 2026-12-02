@@ -31,7 +31,8 @@ npm run update-cgroup-terms   # 重新產生 cgroup/ 的清單
 npm test                      # 檢查所有清單（執行 check.mjs）
 ```
 
-- `terms.json` 手動編輯。每一筆除了 `find`、`replace`，還要寫 `example`（含有 `find` 的例句）和 `expected`（套用後的句子），`note`（為什麼這樣換）可省略。擴充功能讀檔時會忽略 `example`、`expected`、`note`。
+- `terms.json` 手動編輯。每一筆除了 `find`、`replace`，還要寫 `example`（含有 `find` 的例句）和 `expected`（套用後的句子），`note`（為什麼這樣換）可省略。擴充功能讀檔時會忽略 `sentences`、`sentence`、`example`、`expected`、`note`。
+  - `sentence`（或多句的 `sentences` 陣列）是會讓引擎翻出 `find` 的英文例句，給 [translater-term-check](https://github.com/JuenTingShie/translater/tree/main/packages/term-check) 用真的模型驗證這一筆有沒有必要。`example` 是翻譯後的中文，不能拿去翻。
   - `find` 要寫成**經過 OpenCC `cn → twp` 轉換後**的繁體寫法，因為擴充功能是在轉換之後比對。例如簡體的「账户」會先變成「賬戶」，所以要寫「賬」。可以用 `node -e "import('opencc-js').then(O => console.log(O.Converter({ from: 'cn', to: 'twp' })('账户')))"` 確認。
   - 規則會套用在所有譯文上、沒有語境判斷。一個詞有多種意思時，改用帶上下文的詞組，例如「第三季度」而不是「季度」；或加上 `when`，只在原文出現某個英文詞時才換。
   - `replace` 是英文時（例如「谷歌」→「Google」），擴充功能會自動和前後的中文隔一個空格，`expected` 要照這樣寫。
