@@ -2,7 +2,7 @@
   "name": "台灣用語補充",
   "license": "CC BY 4.0",
   "homepage": "https://github.com/JuenTingShie/translater_list",
-  "description": "OpenCC 台灣詞彙表沒有涵蓋、但機器翻譯常出現的大陸用語，以 OpenCC 轉換後的繁體字形比對。",
+  "description": "OpenCC 台灣詞彙表沒有涵蓋、但繁中譯文常出現的大陸用語：簡中頁面轉繁中時需要，英文等翻成繁中時，zh-Hant 模型多半已經寫對。以譯文的繁體字形比對。",
   "to": "zh-Hant",
   "entries": [
     {

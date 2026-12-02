@@ -23,7 +23,9 @@ const TAIWAN = ['zh-tw', 'zh-hant'];
 /** Single-character finds would change far too much ordinary text. */
 const MIN_FIND_CHARS = 2;
 
-// The translator's output has been through this same conversion, so finds are matched in that form.
+// The add-on's Simplified → Traditional output is this same conversion, so finds are matched in that form. Its
+// English → Traditional output (zh-Hant model, then tw → twp) shares the phrase table, but matches only where the
+// model writes the same characters (it writes 帳, so finds with 賬 stay Simplified-page only).
 const toTaiwan = OpenCC.Converter({ from: 'cn', to: 'twp' });
 
 /** Turns one module's Lua source into [english, find, replace] rules; the first rule for a term and wording wins. */

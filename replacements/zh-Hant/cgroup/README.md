@@ -27,7 +27,8 @@ npm run update-cgroup-terms -- Math Weather        # 新增或更新指定的模
 - 後面接模組名稱就會抓 `Module:CGroup/<名稱>`；`Math`、`CGroup/Math`、`Module:CGroup/Math` 都可以。輸出是 `<小寫名稱>.json`，檔案已存在就更新並保留原本的清單名稱。
 - 有些模組只是轉向另一個模組（例如 Medical），會自動跟過去。名稱打錯或模組沒有規則時會報錯，不會寫出空檔案。
 - 維基百科的 API 會限制連續請求，所以每個模組之間會等幾秒；重新產生全部要幾分鐘。
-- 腳本是 [update.mjs](update.mjs)。它把每個大陸用語經過 OpenCC 的 `cn → twp` 轉換後當作 `find`（擴充功能是在轉換之後比對），以模組中的台灣用語當 `replace`，模組裡的英文術語當 `when`；單字的 `find` 會略過。
+- 腳本是 [update.mjs](update.mjs)。它把每個大陸用語經過 OpenCC 的 `cn → twp` 轉換後當作 `find`，以模組中的台灣用語當 `replace`，模組裡的英文術語當 `when`；單字的 `find` 會略過。
+- 這樣產生的 `find` 和簡中頁面 → 繁中的譯文（只有 OpenCC `cn → twp`）寫法通常一致，只是 OpenCC 在句子裡斷詞可能不同（見 [上一層的 README](../README.md#維護)）。英文 → 繁中的譯文來自 zh-Hant 模型，最後也經過同一張台灣詞彙表（`tw → twp`），但模型寫出的字形要相同才比對得到：例如模型寫「帳」，含「賬」的 `find`（「社交賬號」等）就只對簡中頁面有效。
 
 ## 授權
 
