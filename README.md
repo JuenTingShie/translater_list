@@ -9,6 +9,14 @@
 | [replacements/](replacements/README.md) | 譯文取代   | 檔案格式，依目標語言分資料夾                  |
 | [glossary/](glossary/README.md)         | 自訂詞彙表 | 檔案格式，依 `<來源語言>-<目標語言>` 分資料夾 |
 
+## Regex 的寫法
+
+詞彙表和譯文取代的 `regex: true` 規則都照這個寫：
+
+- 區分大小寫，也不會自動加整字邊界，需要時寫 `(?i:...)`、`\b`。
+- JSON 裡的反斜線要寫兩次（`\\d`）。用腳本改檔時特別容易被吃掉，改完要跑該資料夾的檢查。
+- 替換文字可以用 `$1`、`$<name>` 引用群組。完整規則見 [replacements/README.md](replacements/README.md#檔案格式)。
+
 ## 授權
 
 預設依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權，使用時請標示來源 translater_list。清單另有不同授權的，會在檔案的 `license` 欄位和該資料夾的 README 另外寫出，例如 [replacements/zh-Hant/cgroup/](replacements/zh-Hant/cgroup/README.md#授權) 依 CC BY-SA 4.0。完整說明見 [LICENSE](LICENSE)。
