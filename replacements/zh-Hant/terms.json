@@ -30,7 +30,10 @@
     {
       "find": "谷歌",
       "replace": "Google",
-      "sentence": "Google is an American technology company.",
+      "sentences": [
+        "Google is an American technology company.",
+        "She works at Google in Mountain View."
+      ],
       "example": "谷歌是一家美國科技公司。",
       "expected": "Google 是一家美國科技公司。",
       "note": "換成英文時會自動和中文隔一個空格"
