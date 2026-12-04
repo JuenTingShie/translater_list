@@ -1,0 +1,11 @@
+{
+  "name": "translater-list",
+  "private": true,
+  "description": "Glossaries and replacement lists for the translater Firefox add-on",
+  "scripts": {
+    "term-check": "translater-term-check"
+  },
+  "devDependencies": {
+    "@juentingshie/translater-term-check": "^0.2.0"
+  }
+}

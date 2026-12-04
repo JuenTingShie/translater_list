@@ -38,10 +38,10 @@ npm test    # 檢查所有清單（執行 check.mjs）
 2. 用 translater 的 `translater-term-check` 驗證，它會用真的翻譯模型翻每一筆的例句，判斷引擎是不是真的翻錯：
 
    ```sh
-   translater-term-check 暫存清單.json --out needed.json
+   npx translater-term-check 暫存清單.json --out needed.json
    ```
 
-   安裝和用法見 translater 的 `packages/term-check/README.md`。第一次執行會下載語言包。
+   安裝見[根目錄的 README](../../README.md#term-check)，用法見 translater 的 `packages/term-check/README.md`。第一次執行會下載語言包。
 3. 只把結果是 `needed`（引擎翻錯、規則改對了）的條目放進正式清單。`unneeded`（引擎本來就對，例如 `2 terabytes` 就是 `2TB`）的丟掉，`broken`、`untested`、`invalid` 的先修好。
 4. 跑 `npm test`。
 
