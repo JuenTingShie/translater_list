@@ -7,6 +7,7 @@
 | 檔案 | 內容 |
 |---|---|
 | [terms.json](terms.json) | OpenCC 台灣詞彙表沒有涵蓋、但繁中譯文常出現的大陸用語（14 筆），手動維護，CC BY 4.0 |
+| [opencc-it.json](opencc-it.json) | OpenCC 台灣詞彙表把資訊用詞轉錯的地方（例項→實例、許可權→權限、原文有 document 時檔案→文件），手動維護，CC BY 4.0 |
 | [cgroup/](cgroup/README.md) | 改編自中文維基百科轉換組的領域用語（資訊科技、數學、醫學等），每個模組一個檔案 |
 
 訂閱網址是 raw 網址加上檔案路徑：
@@ -14,6 +15,17 @@
 ```
 https://raw.githubusercontent.com/JuenTingShie/translater_list/main/replacements/zh-Hant/<檔案路徑>
 ```
+
+### opencc-it.json 修正的轉換
+
+擴充功能的繁中譯文最後都會經過 OpenCC 的台灣詞彙表（`twp`），它會把一些資訊用詞轉錯，簡中頁面和英文頁面都會遇到：
+
+- 「实例」「實例」被轉成「例項」，「权限」「權限」被轉成「許可權」。這兩筆無條件換回來。
+- 英文翻成繁中時，模型寫的「文件」（document）會被轉成「檔案」。這一筆只在原文有 document 時換回「文件」，所以原文是 file 的「檔案」不受影響；但同一段裡 document 和 file 都出現時，file 的「檔案」也會被換成「文件」。簡中頁面的「文档」本來就會轉成「文件」，不需要這一筆。
+
+沒有收「介面卡」：OpenCC 會把 adapter 的「適配器」轉成「介面卡」，但實測只有網路卡、Wi-Fi 這類會出現，而「網路介面卡」台灣本來就在用；電源、USB 的 adapter 模型本來就寫「變壓器」「轉接器」。想把它換成「配接器」的話，訂閱 `cgroup/it.json`。
+
+和 `cgroup/it.json` 一起訂閱時，把 `cgroup/it.json` 排在 `opencc-it.json` **上面**。`it.json` 有「類的例項」→「類別的實例」這類較長的詞組，排在下面時會先被這裡的「例項」→「實例」搶走，結果變成「類的實例」。
 
 ## 從舊版擴充功能升級
 
@@ -31,7 +43,7 @@ npm run update-cgroup-terms   # 重新產生 cgroup/ 的清單
 npm test                      # 檢查所有清單（執行 check.mjs）
 ```
 
-- `terms.json` 手動編輯。每一筆除了 `find`、`replace`，還要寫 `example`（含有 `find` 的例句）和 `expected`（套用後的句子），`note`（為什麼這樣換）可省略。擴充功能讀檔時會忽略 `sentences`、`sentence`、`example`、`expected`、`note`。
+- `terms.json`、`opencc-it.json` 手動編輯。每一筆除了 `find`、`replace`，還要寫 `example`（含有 `find` 的例句）和 `expected`（套用後的句子），`note`（為什麼這樣換）可省略。擴充功能讀檔時會忽略 `sentences`、`sentence`、`example`、`expected`、`note`。
   - `sentence`（或多句的 `sentences` 陣列）是會讓引擎翻出 `find` 的英文例句，給 [translater-term-check](https://github.com/JuenTingShie/translater/tree/main/packages/term-check) 用真的模型驗證這一筆有沒有必要。`example` 是翻譯後的中文，不能拿去翻。
   - 擴充功能的繁中譯文有兩條路徑，規則在兩條路徑的最後都會套用，`find` 要寫成其中一條最後輸出的寫法：
     - **簡中頁面 → 繁中**：不經過模型，只有 OpenCC `cn → twp`。例如簡體的「账户」會變成「賬戶」，所以要寫「賬」。可以用 `node -e "import('opencc-js').then(O => console.log(O.Converter({ from: 'cn', to: 'twp' })('登录您的账户')))"` 確認。要轉整句，不要只轉單詞：OpenCC 依句子斷詞，「回复」單獨轉是「回覆」，「请不要回复此邮件」卻會變成「請不要回復此郵件」。
@@ -40,10 +52,10 @@ npm test                      # 檢查所有清單（執行 check.mjs）
   - 規則會套用在所有譯文上、沒有語境判斷。一個詞有多種意思時，改用帶上下文的詞組，例如「第三季度」而不是「季度」；或加上 `when`，只在原文出現某個英文詞時才換。
   - `replace` 是英文時（例如「谷歌」→「Google」），擴充功能會自動和前後的中文隔一個空格，`expected` 要照這樣寫。
 - `cgroup/` 裡的清單由腳本產生，更新和新增的方法見 [cgroup/README.md](cgroup/README.md)。
-- `npm test` 檢查：每一筆都有必要的欄位，`terms.json` 的例句含有 `find`、`expected` 含有 `replace`，產生的清單每一筆都有 `when`。
+- `npm test` 檢查：每一筆都有必要的欄位，手動編輯的清單例句含有 `find`、`expected` 含有 `replace`，產生的清單每一筆都有 `when`。
 
 新增外部詞表時，先確認授權：CC BY-SA 的資料放在獨立檔案並沿用同一授權，寫一支產生腳本放在檔案旁邊（像 `cgroup/update.mjs`），不要手動複製貼上，並在那個資料夾的 README 寫明來源和授權。
 
 ## 授權
 
-預設是 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，見根目錄的 [LICENSE](../../LICENSE)：`terms.json` 屬於這一類。`cgroup/` 裡的清單例外，依 CC BY-SA 4.0，見 [cgroup/README.md](cgroup/README.md#授權)。
+預設是 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)，見根目錄的 [LICENSE](../../LICENSE)：`terms.json`、`opencc-it.json` 屬於這一類。`cgroup/` 裡的清單例外，依 CC BY-SA 4.0，見 [cgroup/README.md](cgroup/README.md#授權)。
