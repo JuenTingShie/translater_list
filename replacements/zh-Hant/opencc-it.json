@@ -1,0 +1,43 @@
+{
+  "name": "OpenCC 資訊用詞誤轉修正",
+  "license": "CC BY 4.0",
+  "homepage": "https://github.com/JuenTingShie/translater_list",
+  "description": "OpenCC 台灣詞彙表（twp）把資訊用詞轉錯的地方：實例被轉成例項、權限被轉成許可權，以及原文是 document 時文件被轉成檔案。",
+  "to": "zh-Hant",
+  "entries": [
+    {
+      "find": "例項",
+      "replace": "實例",
+      "sentences": [
+        "Create a new instance of the class.",
+        "This object is an instance of Array."
+      ],
+      "example": "建立一個新的例項。",
+      "expected": "建立一個新的實例。",
+      "note": "OpenCC 的詞彙表把「实例」「實例」都轉成「例項」"
+    },
+    {
+      "find": "許可權",
+      "replace": "權限",
+      "sentences": [
+        "You do not have permission to access this file.",
+        "The user does not have enough permissions."
+      ],
+      "example": "使用者許可權不足。",
+      "expected": "使用者權限不足。",
+      "note": "OpenCC 的詞彙表把「权限」「權限」都轉成「許可權」"
+    },
+    {
+      "find": "檔案",
+      "replace": "文件",
+      "when": "document",
+      "sentences": [
+        "Read the document for more details.",
+        "Open the document and save your changes."
+      ],
+      "example": "請參閱檔案了解詳情。",
+      "expected": "請參閱文件了解詳情。",
+      "note": "英文翻成繁中時，模型寫的「文件」會被 OpenCC 轉成「檔案」；只在原文有 document 時換回來，原文是 file 的「檔案」不動"
+    }
+  ]
+}
