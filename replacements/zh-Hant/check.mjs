@@ -7,12 +7,18 @@ const here = new URL('.', import.meta.url);
 const read = (path) => JSON.parse(readFileSync(new URL(path, here), 'utf8'));
 const problems = [];
 
-const terms = read('terms.json');
-for (const [i, e] of terms.entries.entries()) {
-  const at = `terms.json entry ${i + 1} (${e.find})`;
-  if (!e.find || typeof e.replace !== 'string') problems.push(`${at}: needs find and replace`);
-  if (!e.example?.includes(e.find)) problems.push(`${at}: example must contain find`);
-  if (!e.expected?.includes(e.replace)) problems.push(`${at}: expected must contain replace`);
+// The hand-edited lists: every .json file here except the npm ones.
+const handLists = readdirSync(here).filter((f) => f.endsWith('.json') && !f.startsWith('package'));
+let handCount = 0;
+for (const file of handLists) {
+  const list = read(file);
+  handCount += list.entries.length;
+  for (const [i, e] of list.entries.entries()) {
+    const at = `${file} entry ${i + 1} (${e.find})`;
+    if (!e.find || typeof e.replace !== 'string') problems.push(`${at}: needs find and replace`);
+    if (!e.example?.includes(e.find)) problems.push(`${at}: example must contain find`);
+    if (!e.expected?.includes(e.replace)) problems.push(`${at}: expected must contain replace`);
+  }
 }
 
 // The lists in cgroup/ are generated from Wikipedia's conversion groups and carry a source condition.
@@ -27,5 +33,5 @@ for (const file of generated) {
 }
 
 for (const p of problems) console.error(p);
-console.log(`terms.json ${terms.entries.length}, ${generated.length} generated lists ${generatedCount} entries: ${problems.length ? `${problems.length} problems` : 'ok'}`);
+console.log(`${handLists.length} hand-edited lists ${handCount} entries, ${generated.length} generated lists ${generatedCount} entries: ${problems.length ? `${problems.length} problems` : 'ok'}`);
 process.exit(problems.length ? 1 : 0);
