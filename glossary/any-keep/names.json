@@ -1,0 +1,116 @@
+{
+  "name": "程式工具與套件名稱（保留原文）",
+  "license": "CC BY 4.0",
+  "homepage": "https://github.com/JuenTingShie/translater_list",
+  "description": "離線模型會音譯或意譯的程式工具、套件和語言名稱，例如 axios、NumPy、Laravel、Grafana，以及寫在句子中間、首字大寫時的 Poetry、Pillow、Helm，翻譯時保留原文。",
+  "from": "any",
+  "to": "keep",
+  "entries": [
+    {
+      "source": "axios",
+      "example": "Send the request with axios and await it."
+    },
+    {
+      "source": "webpack",
+      "example": "Bundle the app with webpack for production."
+    },
+    {
+      "source": "NestJS",
+      "example": "NestJS organizes the code into modules."
+    },
+    {
+      "source": "Nuxt",
+      "example": "Nuxt renders the pages on the server."
+    },
+    {
+      "source": "Zustand",
+      "example": "Zustand creates a store with a hook."
+    },
+    {
+      "source": "Deno",
+      "example": "Deno ships with a built-in formatter."
+    },
+    {
+      "source": "Lerna",
+      "example": "Lerna publishes every package in the repository."
+    },
+    {
+      "source": "Sequelize",
+      "example": "Sequelize maps the tables to models."
+    },
+    {
+      "source": "NumPy",
+      "example": "NumPy stores the numbers in typed arrays."
+    },
+    {
+      "source": "SciPy",
+      "example": "SciPy solves the equation numerically."
+    },
+    {
+      "source": "Keras",
+      "example": "Keras stacks the layers into a model."
+    },
+    {
+      "source": "Conda",
+      "example": "Conda creates an isolated environment."
+    },
+    {
+      "source": "rustup",
+      "example": "Use rustup to install the nightly toolchain."
+    },
+    {
+      "source": "Laravel",
+      "example": "Laravel queues the emails for later."
+    },
+    {
+      "source": "Symfony",
+      "example": "Symfony wires the services together."
+    },
+    {
+      "source": "JUnit",
+      "example": "JUnit runs the test methods in each class."
+    },
+    {
+      "source": "RabbitMQ",
+      "example": "RabbitMQ delivers the messages to the queue."
+    },
+    {
+      "source": "Grafana",
+      "example": "Grafana draws the metrics on a dashboard."
+    },
+    {
+      "source": "Podman",
+      "example": "Podman runs containers without a daemon."
+    },
+    {
+      "source": "Lua",
+      "example": "Lua is often embedded in games."
+    },
+    {
+      "source": "(?<=[\\p{L}\\p{N},] )(?:Poetry|Celery|Pillow|Bundler|Helm|Vagrant)\\b",
+      "regex": true,
+      "note": "也是一般英文字的名稱：只在首字大寫、而且不在句首時保留，所以 Poetry is an art、a soft pillow 照常翻譯。Spring、Rust、Cargo 這類寫在句中時引擎本來就保留，不收",
+      "sentences": [
+        "Lock the dependency versions with Poetry before you deploy.",
+        "The slow jobs run in Celery workers in the background.",
+        "The image is resized with Pillow before upload.",
+        "Install the gems with Bundler before running the app.",
+        "Install the chart into the cluster with Helm.",
+        "The virtual machine is started with Vagrant."
+      ],
+      "matches": [
+        "Poetry",
+        "Celery",
+        "Pillow",
+        "Bundler",
+        "Helm",
+        "Vagrant"
+      ],
+      "nonMatches": [
+        "Poetry is a kind of art.",
+        "She bought a soft pillow.",
+        "We cut the celery into small pieces."
+      ]
+    }
+  ]
+}
