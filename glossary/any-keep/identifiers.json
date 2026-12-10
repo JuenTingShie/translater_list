@@ -1,0 +1,168 @@
+{
+  "name": "程式識別字（保留原文）",
+  "license": "CC BY 4.0",
+  "homepage": "https://github.com/JuenTingShie/translater_list",
+  "description": "技術文件內文裡沒有包在 code 標籤裡的程式名稱，例如 getElementById、read_csv、process.env、render()、std::vector、Promise<void>、:name、`strict`、git commit，翻譯時保留原文。",
+  "from": "any",
+  "to": "keep",
+  "entries": [
+    {
+      "source": "(?<![\\w$.])(?:[a-z]+|[A-Z][a-z0-9]+)(?:[A-Z][a-z0-9]*)+\\b",
+      "regex": true,
+      "note": "camelCase 和 PascalCase（至少兩段）；全大寫的縮寫（API、HTTPS）引擎本來就保留，不收",
+      "sentences": [
+        "Call getElementById to find the node.",
+        "The useState hook returns a pair.",
+        "Pass the onChange handler to the input.",
+        "The forEach method calls a function once for each element.",
+        "Wrap the tree in a ThemeProvider before rendering."
+      ],
+      "matches": [
+        "getElementById",
+        "useState",
+        "onChange",
+        "forEach",
+        "ThemeProvider"
+      ],
+      "nonMatches": [
+        "The API returns JSON over HTTPS.",
+        "Read the README first.",
+        "It is a well-known issue."
+      ]
+    },
+    {
+      "source": "(?<![\\w$.])[a-z][a-z0-9]*(?:_[a-z0-9]+)+\\b",
+      "regex": true,
+      "note": "snake_case；全大寫的常數（NODE_ENV）引擎本來就保留，不收",
+      "sentences": [
+        "The read_csv function loads the data."
+      ],
+      "matches": [
+        "read_csv"
+      ],
+      "nonMatches": [
+        "Set NODE_ENV to production.",
+        "Use a self-hosted runner."
+      ]
+    },
+    {
+      "source": "(?<![\\w$.-])[A-Za-z_$][\\w$-]*(?:(?:\\.[A-Za-z_$][\\w$-]+)+(?:\\(\\))?|\\(\\))",
+      "regex": true,
+      "note": "點連起來的名稱（process.env、Array.prototype.map、rust-lang.org）和函式呼叫（render()）；每一段至少兩個字，所以 e.g.、U.S. 不算",
+      "sentences": [
+        "Read the value from process.env first.",
+        "Call render() after the state changes.",
+        "The function returns early when init() fails.",
+        "The official site is rust-lang.org and it hosts the book."
+      ],
+      "matches": [
+        "process.env",
+        "render()",
+        "init()",
+        "rust-lang.org"
+      ],
+      "nonMatches": [
+        "Use a list, e.g. an array, here.",
+        "He moved to the U.S. in 2010.",
+        "It costs 3.50 dollars.",
+        "See Fig. 2 for details."
+      ]
+    },
+    {
+      "source": "`[^`\\n]+`",
+      "regex": true,
+      "note": "反引號包住的文字（沒有轉成 code 標籤的 Markdown）",
+      "sentences": [
+        "Set `strict` to true in the config."
+      ],
+      "matches": [
+        "`strict`"
+      ]
+    },
+    {
+      "source": "(?<![\\w:])[A-Za-z_]\\w*(?:::[A-Za-z_]\\w*)+(?:!|\\(\\))?",
+      "regex": true,
+      "note": "Rust、C++ 的 :: 路徑",
+      "sentences": [
+        "Use std::fs::read_to_string to load the file.",
+        "The std::vector container grows as needed."
+      ],
+      "matches": [
+        "std::fs::read_to_string",
+        "std::vector"
+      ],
+      "nonMatches": [
+        "Note: the value is cached.",
+        "The ratio is 16:9.",
+        "Meet at 10:30."
+      ]
+    },
+    {
+      "source": "(?<![\\w:])[A-Za-z_]\\w*(?:::\\w+)*<[\\w:*&<>]+(?:, ?[\\w:*&<>]+)*>",
+      "regex": true,
+      "note": "泛型（Promise<void>、Result<String, Error>、std::vector<int>）；角括號裡只能有逗號後的空白，所以 a<b and b>c 這種比較不算",
+      "sentences": [
+        "The function returns a Result<String, Error> value.",
+        "It returns a Promise<void> when done."
+      ],
+      "matches": [
+        "Result<String, Error>",
+        "Promise<void>"
+      ],
+      "nonMatches": [
+        "Use x < y when sorting.",
+        "It holds if a<b and b>c.",
+        "Press <Enter> to continue."
+      ]
+    },
+    {
+      "source": "(?<![\\w:]):[a-z_]\\w*",
+      "regex": true,
+      "note": "Ruby 的 symbol；冒號前面要是空白或標點，所以時間和網址不算。@user、$request 這類變數引擎本來就保留，不收",
+      "sentences": [
+        "Pass :name as the key."
+      ],
+      "matches": [
+        ":name"
+      ],
+      "nonMatches": [
+        "Note: the value is cached.",
+        "Meet at 10:30.",
+        "See https://example.com for more."
+      ]
+    },
+    {
+      "source": "\\bgit (?:clone|commit|push|pull|fetch|merge|rebase|checkout|switch|branch|stash|status|log|diff|add|reset|tag|init|remote|cherry-pick)\\b",
+      "regex": true,
+      "note": "git 指令，只收小寫的 git 加上已知的子指令",
+      "sentences": [
+        "After that, git commit your changes."
+      ],
+      "matches": [
+        "git commit"
+      ],
+      "nonMatches": [
+        "I use Git for everything.",
+        "The git history is long."
+      ]
+    },
+    {
+      "source": "\\b(?:npm|pnpm|yarn|npx|bun|deno|cargo|docker|kubectl|pip|brew|dotnet|gem|composer) (?:install|add|remove|run|build|test|start|init|exec|publish|update|compose|new)\\b",
+      "regex": true,
+      "note": "套件管理和建置工具的指令，只收小寫的工具名稱加上已知的子指令；go 會和一般的 go 混在一起，不收",
+      "sentences": [
+        "Use docker build to create the image.",
+        "Run cargo build to compile the crate."
+      ],
+      "matches": [
+        "docker build",
+        "cargo build"
+      ],
+      "nonMatches": [
+        "The cargo ship will leave soon.",
+        "Install the gem in your project.",
+        "Let us go build a house."
+      ]
+    }
+  ]
+}

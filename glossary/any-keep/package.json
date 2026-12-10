@@ -1,0 +1,9 @@
+{
+  "name": "translater-list-glossary-any-keep",
+  "private": true,
+  "type": "module",
+  "description": "Glossaries that keep code names and product names as written, for the translater Firefox add-on",
+  "scripts": {
+    "test": "node check.mjs"
+  }
+}
