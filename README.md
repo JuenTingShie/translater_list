@@ -32,6 +32,10 @@ npm install
 npx translater-term-check <清單.json>
 ```
 
+## 贊助
+
+喜歡這些清單嗎？可以在 [Ko-fi](https://ko-fi.com/sating00) 支持開發。
+
 ## 授權
 
 預設依 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) 授權，使用時請標示來源 translater_list。清單另有不同授權的，會在檔案的 `license` 欄位和該資料夾的 README 另外寫出，例如 [replacements/zh-Hant/cgroup/](replacements/zh-Hant/cgroup/README.md#授權) 依 CC BY-SA 4.0。完整說明見 [LICENSE](LICENSE)。
