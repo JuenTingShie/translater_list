@@ -34,7 +34,9 @@ npx translater-term-check <清單.json>
 
 ## 贊助
 
-喜歡這些清單嗎？可以在 [Ko-fi](https://ko-fi.com/sating00) 支持開發。
+喜歡這些清單嗎？可以在 Ko-fi 支持開發。
+
+<a href="https://ko-fi.com/sating00"><img src="assets/kofi-cup.png" alt="" height="22"> 前往 Ko-fi</a>
 
 ## 授權
 
