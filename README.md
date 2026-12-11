@@ -1,6 +1,6 @@
 # translater_list
 
-給 [translater](https://github.com/JuenTingShie/translater)（雙語離線翻譯 Firefox 擴充功能）用的對應表。在擴充功能設定頁的「自訂詞彙表」或「譯文取代」下方貼上檔案的 raw 網址即可訂閱；之後按「更新」才會重新抓取，不會在背景連網。
+給 [translater](https://github.com/JuenTingShie/translater)（雙語離線翻譯 Firefox 擴充功能）用的對應表。在擴充功能設定頁的「自訂詞彙表」或「譯文取代」下方貼上檔案的 raw 網址即可訂閱；之後按「更新」才會重新抓取，不會在背景連網。貼上 `index.json` 這類索引檔的網址，可以一次訂閱整組清單，例如 [replacements/zh-Hant/index.json](replacements/zh-Hant/README.md#一次訂閱整組)。
 
 ## 內容
 
