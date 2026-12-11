@@ -1,0 +1,26 @@
+{
+  "name": "繁體中文譯文取代（全部）",
+  "description": "一次訂閱 replacements/zh-Hant 的所有清單：terms、opencc-it 和 cgroup 的所有領域。",
+  "homepage": "https://github.com/JuenTingShie/translater_list/tree/main/replacements/zh-Hant",
+  "lists": [
+    "terms.json",
+    "opencc-it.json",
+    "cgroup/apple.json",
+    "cgroup/astronomy.json",
+    "cgroup/chemistry.json",
+    "cgroup/communication.json",
+    "cgroup/copyright.json",
+    "cgroup/economics.json",
+    "cgroup/electronics.json",
+    "cgroup/it.json",
+    "cgroup/lifesciences.json",
+    "cgroup/math.json",
+    "cgroup/medicine.json",
+    "cgroup/military.json",
+    "cgroup/philosophy.json",
+    "cgroup/physics.json",
+    "cgroup/psychology.json",
+    "cgroup/unit.json",
+    "cgroup/windows.json"
+  ]
+}

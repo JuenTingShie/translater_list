@@ -86,7 +86,7 @@ const here = new URL('.', import.meta.url);
 const targets = process.argv.length > 2
   ? process.argv.slice(2).map((arg) => ({ name: bareName(arg) }))
   : readdirSync(here)
-      .filter((f) => f.endsWith('.json'))
+      .filter((f) => f.endsWith('.json') && f !== 'index.json')
       .map((file) => ({ name: bareName(JSON.parse(readFileSync(new URL(file, here), 'utf8')).homepage.split(PAGE_PREFIX)[1]), file }));
 
 for (const target of targets) {

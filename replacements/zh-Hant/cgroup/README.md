@@ -14,6 +14,8 @@
 https://raw.githubusercontent.com/JuenTingShie/translater_list/main/replacements/zh-Hant/cgroup/it.json
 ```
 
+要全部訂閱，訂閱 [index.json](index.json) 就好；只想要部分領域時，訂閱後在群組裡停用不需要的，或改成個別訂閱。
+
 ## 更新與新增
 
 這裡的檔案不要手動修改，用腳本從維基百科重新抓取產生。以下指令在上一層資料夾（`replacements/zh-Hant`）執行，依賴和 `package.json` 在那裡：
@@ -24,6 +26,7 @@ npm run update-cgroup-terms                        # 重新產生這裡現有的
 npm run update-cgroup-terms -- Math Weather        # 新增或更新指定的模組
 ```
 
+- 新增模組後，要把產生的檔案加進這裡的 [index.json](index.json) 和上一層的 [index.json](../index.json)，`npm test` 會檢查。
 - 後面接模組名稱就會抓 `Module:CGroup/<名稱>`；`Math`、`CGroup/Math`、`Module:CGroup/Math` 都可以。輸出是 `<小寫名稱>.json`，檔案已存在就更新並保留原本的清單名稱。
 - 有些模組只是轉向另一個模組（例如 Medical），會自動跟過去。名稱打錯或模組沒有規則時會報錯，不會寫出空檔案。
 - 維基百科的 API 會限制連續請求，所以每個模組之間會等幾秒；重新產生全部要幾分鐘。
